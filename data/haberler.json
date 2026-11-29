@@ -1,16 +1,24 @@
 {
-  "olusturma_tarihi": "2026-11-28",
-  "olusturma_zamani": "2026-11-28T15:19:15.909459",
+  "olusturma_tarihi": "2026-11-29",
+  "olusturma_zamani": "2026-11-29T15:21:16.817421",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
         {
-          "baslik": "Asgari ücret maratonu için geri sayım başladı",
+          "baslik": "Vergi borçları için faiz indirimi",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/asgari-ucret-maratonu-icin-geri-sayim-basladi-964724.html",
-          "ozet": "Milyonlarca çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 10:08:00 +0300",
+          "url": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html",
+          "ozet": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesi için yeni bir adım atarken yapılandırmada tecil faiz oranı yıllık yüzde 29'dan yüzde 18'e düşürülüyor ve 72 aya kadar taksit imkanı sağlanıyor.",
+          "yayin_tarihi": "Sun, 29 Nov 2026 12:15:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Sıcaklıklar 6 ila 10 derece birden düşecek: 32 ile sarı kodlu uyarı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/turkiye/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-964811.html",
+          "ozet": "Hava sıcaklığı yarından itibaren yurt genelinde hissedilir derecede düşecek. Pazartesi günü 32 il için sarı kodlu uyarı yapılırken Doğu Anadolu Bölgesi'nde kar yağışının etkili olacağı belirtildi.",
+          "yayin_tarihi": "Sun, 29 Nov 2026 16:58:00 +0300",
           "dil": "Türkçe"
         },
         {
@@ -22,57 +30,57 @@
           "dil": "Türkçe"
         },
         {
+          "baslik": "Asgari ücret maratonu için geri sayım başladı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/asgari-ucret-maratonu-icin-geri-sayim-basladi-964724.html",
+          "ozet": "Milyonlarca çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
+          "yayin_tarihi": "Sat, 28 Nov 2026 10:08:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
           "baslik": "İstanbul için kuvvetli yağış uyarısı",
           "kaynak": "www.trthaber.com",
           "url": "https://www.trthaber.com/haber/turkiye/istanbul-icin-kuvvetli-yagis-uyarisi-964749.html",
           "ozet": "İstanbul Valiliği, gece saatlerinden itibaren etkili olması beklenen sağanak nedeniyle vatandaşları dikkatli olmaları konusunda uyardı.",
           "yayin_tarihi": "Sat, 28 Nov 2026 16:07:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Turistik ErzurumKars Bölgesel Treni için bilet satışları başladı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/turistik-erzurum-kars-bolgesel-treni-icin-bilet-satislari-basladi-964733.html",
-          "ozet": "Turistik Erzurum-Kars Bölgesel Treni'nin yeni sezon biletleri TCDD Taşımacılık e-bilet sistemi üzerinden satışa sunuldu.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 12:16:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "15 bin öğretmen adayı için kontenjanlar ve başvuru takvimi açıklandı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/15-bin-ogretmen-adayi-icin-kontenjanlar-ve-basvuru-takvimi-aciklandi-964617.html",
-          "ozet": "Milli Eğitim Akademisinde hazırlık eğitimine alınacak 15 bin öğretmen adayı için başvuru ve kayıt sürecine ilişkin duyuru ve alan bazında kontenjan dağılımları, açıklandı. 2026 MEB-AGS sonuçlarına göre yapılacak başvurular, 9-15 Aralık’ta elektronik ortamda alınacak.",
-          "yayin_tarihi": "Fri, 27 Nov 2026 10:22:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-11-28T15:19:15.909299"
+      "taranma_zamani": "2026-11-29T15:21:16.817278"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+          "ozet": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
+          "yayin_tarihi": "Sun, 29 Nov 2026 13:00:55 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+          "ozet": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+          "yayin_tarihi": "Sun, 29 Nov 2026 12:02:03 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
           "ozet": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 13:25:26 +0000",
+          "yayin_tarihi": "Sat, 28 Nov 2026 20:20:42 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+          "baslik": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-          "ozet": "Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.",
-          "yayin_tarihi": "Fri, 27 Nov 2026 13:33:49 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
-          "ozet": "The Kremlin’s rehabilitation of Stalin, who presided over the brutal labor camps of the Gulag, has accelerated during Russia’s war in Ukraine.",
-          "yayin_tarihi": "Fri, 27 Nov 2026 10:00:10 +0000",
+          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+          "ozet": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
+          "yayin_tarihi": "Sat, 28 Nov 2026 15:39:19 +0000",
           "dil": "İngilizce"
         },
         {
@@ -82,68 +90,60 @@
           "ozet": "Russian officials see artificial intelligence as a way to solve the country’s pressing problems. But Russia’s technological development has been held back.",
           "yayin_tarihi": "Fri, 27 Nov 2026 21:41:12 +0000",
           "dil": "İngilizce"
-        },
-        {
-          "baslik": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-          "ozet": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 15:09:10 +0000",
-          "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-11-28T15:19:15.909319"
+      "taranma_zamani": "2026-11-29T15:21:16.817291"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russia in talks to launch air service with Malaysia — transport minister",
+          "baslik": "IAEA cannot demand access to Iranian nuke sites until it condemns attacks — AEOI chief",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2226409",
-          "ozet": "In October, the Red Wings airline informed that it was considering charter flights from Moscow to the island of Langkawi in Malaysia in the summer of 2027",
-          "yayin_tarihi": "Sat, 28 Nov 2026 16:31:05 +0300",
+          "url": "https://tass.com/world/2226625",
+          "ozet": "According to chief of the Atomic Energy Organization of Iran Mohammad Eslami, the republic built its nuclear facilities underground not for the sake of secrecy, but because of their vulnerability",
+          "yayin_tarihi": "Sun, 29 Nov 2026 16:19:17 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Bodies of four people recovered from rubble of house hit by Ukrainian forces in Makeyevka",
+          "baslik": "Russian weapons very helpful for Myanmar — President",
           "kaynak": "tass.com",
-          "url": "https://tass.com/emergencies/2226407",
-          "ozet": "While clearing the rubble, Russian Emergencies Ministry personnel recovered the bodies of four victims - a 58-year-old woman, a 45-year-old man, a 23-year-old woman, and a 17-year-old girl",
-          "yayin_tarihi": "Sat, 28 Nov 2026 16:02:27 +0300",
+          "url": "https://tass.com/world/2226621",
+          "ozet": "Myanmar is proactively buying weapons to support national security, stated Ming Aung Hlaing",
+          "yayin_tarihi": "Sun, 29 Nov 2026 15:42:56 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Around 30 AI solutions registered in Russia",
+          "baslik": "Russia formed trend to use AI, robotization in tanks productions",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2226401",
-          "ozet": "Deputy Prime Minister Dmitry Chernyshenko emphasized the importance of these developments being rapidly transferred to the AI industry itself and incorporated into corporate operations and business solutions",
-          "yayin_tarihi": "Sat, 28 Nov 2026 15:38:36 +0300",
+          "url": "https://tass.com/economy/2226619",
+          "ozet": "Alexander Potapov, CEO of Uralvagonzavod, stated that the company’s new developments are being created based on a digital approach",
+          "yayin_tarihi": "Sun, 29 Nov 2026 15:01:21 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Pakistan plans to send first freight train to Russia by year-end",
+          "baslik": "Azerbaijani-Russian trade turnover down more than 1.4 times in 10M 2026",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2226399",
-          "ozet": "The parties intend to turn the pilot service into a permanent, regular service with stops in other countries and are inviting partners from third countries to join the project",
-          "yayin_tarihi": "Sat, 28 Nov 2026 15:11:00 +0300",
+          "url": "https://tass.com/economy/2226617",
+          "ozet": "It amounted to $3.008 bln",
+          "yayin_tarihi": "Sun, 29 Nov 2026 14:52:55 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukrainian armed forces lose around 1,100 troops in special military operation zone in day",
+          "baslik": "Dollar rate in Iran first time hit 3 mln rials — website",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2226395",
-          "ozet": "Since the start of the special military operation Russian air defenses have shot down over 300,000 Ukrainian unmanned aerial vehicles",
-          "yayin_tarihi": "Sat, 28 Nov 2026 14:20:08 +0300",
+          "url": "https://tass.com/economy/2226611",
+          "ozet": "Over the past week, the dollar gained nearly 12% on the open market",
+          "yayin_tarihi": "Sun, 29 Nov 2026 14:30:57 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-11-28T15:19:15.909338"
+      "taranma_zamani": "2026-11-29T15:21:16.817304"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-11-28T15:19:15.909340"
+      "taranma_zamani": "2026-11-29T15:21:16.817305"
     },
     "zh": {
       "dil": "Çince",
@@ -189,7 +189,7 @@
           "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-11-28T15:19:15.909345"
+      "taranma_zamani": "2026-11-29T15:21:16.817402"
     }
   }
 }
