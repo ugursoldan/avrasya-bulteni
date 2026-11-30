@@ -1,16 +1,16 @@
 {
-  "olusturma_tarihi": "2026-11-29",
-  "olusturma_zamani": "2026-11-29T15:21:16.817421",
+  "olusturma_tarihi": "2026-11-30",
+  "olusturma_zamani": "2026-11-30T18:51:41.014188",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
         {
-          "baslik": "Vergi borçları için faiz indirimi",
+          "baslik": "Sinemaya adanmış bir ömür: Ahmet Uluçay",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html",
-          "ozet": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesi için yeni bir adım atarken yapılandırmada tecil faiz oranı yıllık yüzde 29'dan yüzde 18'e düşürülüyor ve 72 aya kadar taksit imkanı sağlanıyor.",
-          "yayin_tarihi": "Sun, 29 Nov 2026 12:15:00 +0300",
+          "url": "https://www.trthaber.com/haber/kultur-sanat/sinemaya-adanmis-bir-omur-ahmet-ulucay-964846.html",
+          "ozet": "İlk uzun metrajlı filmi \"Karpuz Kabuğundan Gemiler Yapmak\" ve kısa filmleriyle yurt içinde ve yurt dışında çok sayıda ödül kazanan Ahmet Uluçay, vefatının 17. yılında anılıyor.",
+          "yayin_tarihi": "Mon, 30 Nov 2026 08:40:00 +0300",
           "dil": "Türkçe"
         },
         {
@@ -19,6 +19,14 @@
           "url": "https://www.trthaber.com/haber/turkiye/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-964811.html",
           "ozet": "Hava sıcaklığı yarından itibaren yurt genelinde hissedilir derecede düşecek. Pazartesi günü 32 il için sarı kodlu uyarı yapılırken Doğu Anadolu Bölgesi'nde kar yağışının etkili olacağı belirtildi.",
           "yayin_tarihi": "Sun, 29 Nov 2026 16:58:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Vergi borçları için faiz indirimi",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html",
+          "ozet": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesi için yeni bir adım atarken yapılandırmada tecil faiz oranı yıllık yüzde 29'dan yüzde 18'e düşürülüyor ve 72 aya kadar taksit imkanı sağlanıyor.",
+          "yayin_tarihi": "Sun, 29 Nov 2026 12:15:00 +0300",
           "dil": "Türkçe"
         },
         {
@@ -36,21 +44,29 @@
           "ozet": "Milyonlarca çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
           "yayin_tarihi": "Sat, 28 Nov 2026 10:08:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "İstanbul için kuvvetli yağış uyarısı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/istanbul-icin-kuvvetli-yagis-uyarisi-964749.html",
-          "ozet": "İstanbul Valiliği, gece saatlerinden itibaren etkili olması beklenen sağanak nedeniyle vatandaşları dikkatli olmaları konusunda uyardı.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 16:07:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-11-29T15:21:16.817278"
+      "taranma_zamani": "2026-11-30T18:51:41.013919"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
+        {
+          "baslik": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+          "ozet": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
+          "yayin_tarihi": "Mon, 30 Nov 2026 16:05:33 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "North Korean Leader Kim Jong Un to Visit China",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+          "ozet": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
+          "yayin_tarihi": "Mon, 30 Nov 2026 06:50:48 +0000",
+          "dil": "İngilizce"
+        },
         {
           "baslik": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
           "kaynak": "rss.nytimes.com",
@@ -64,15 +80,7 @@
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
           "ozet": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
-          "yayin_tarihi": "Sun, 29 Nov 2026 12:02:03 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-          "ozet": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 20:20:42 +0000",
+          "yayin_tarihi": "Sun, 29 Nov 2026 12:02:04 +0000",
           "dil": "İngilizce"
         },
         {
@@ -80,74 +88,74 @@
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
           "ozet": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 15:39:19 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-          "ozet": "Russian officials see artificial intelligence as a way to solve the country’s pressing problems. But Russia’s technological development has been held back.",
-          "yayin_tarihi": "Fri, 27 Nov 2026 21:41:12 +0000",
+          "yayin_tarihi": "Sat, 28 Nov 2026 15:39:20 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-11-29T15:21:16.817291"
+      "taranma_zamani": "2026-11-30T18:51:41.013937"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "IAEA cannot demand access to Iranian nuke sites until it condemns attacks — AEOI chief",
+          "baslik": "Almost 1,700 Palestinians, including 360 children, killed during Gaza ceasefire",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2226625",
-          "ozet": "According to chief of the Atomic Energy Organization of Iran Mohammad Eslami, the republic built its nuclear facilities underground not for the sake of secrecy, but because of their vulnerability",
-          "yayin_tarihi": "Sun, 29 Nov 2026 16:19:17 +0300",
+          "url": "https://tass.com/politics/2227165",
+          "ozet": "Russia's Permanent Representative to the United Nations Vasily Nebenzya added that that humanitarian workers are also coming under Israeli fire",
+          "yayin_tarihi": "Mon, 30 Nov 2026 21:31:47 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian weapons very helpful for Myanmar — President",
+          "baslik": "Russia-Oman tourist flow rises 8% in first nine months of 2026",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2226621",
-          "ozet": "Myanmar is proactively buying weapons to support national security, stated Ming Aung Hlaing",
-          "yayin_tarihi": "Sun, 29 Nov 2026 15:42:56 +0300",
+          "url": "https://tass.com/economy/2227163",
+          "ozet": "Russia has proposed setting up a bilateral working group on tourism",
+          "yayin_tarihi": "Mon, 30 Nov 2026 21:14:32 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia formed trend to use AI, robotization in tanks productions",
+          "baslik": "NATO Supreme Allied Commander Europe discusses security guarantees for Ukraine in Kiev",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2226619",
-          "ozet": "Alexander Potapov, CEO of Uralvagonzavod, stated that the company’s new developments are being created based on a digital approach",
-          "yayin_tarihi": "Sun, 29 Nov 2026 15:01:21 +0300",
+          "url": "https://tass.com/world/2227159",
+          "ozet": "The EU delegation’s visit included discussions on the prospects for peace talks and the so-called Ukraine Prosperity Plan, which envisages a strategy for the country’s post-war reconstruction",
+          "yayin_tarihi": "Mon, 30 Nov 2026 21:04:39 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Azerbaijani-Russian trade turnover down more than 1.4 times in 10M 2026",
+          "baslik": "Russian stock indices decline as main trading session closes on Moscow Exchange",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2226617",
-          "ozet": "It amounted to $3.008 bln",
-          "yayin_tarihi": "Sun, 29 Nov 2026 14:52:55 +0300",
+          "url": "https://tass.com/economy/2227155",
+          "ozet": "BCS World of Investments expects the MOEX Index to continue trading in the 2,300-2,400 point range",
+          "yayin_tarihi": "Mon, 30 Nov 2026 20:59:11 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Dollar rate in Iran first time hit 3 mln rials — website",
+          "baslik": "Top Russian, Turkmen diplomats discuss key issues of bilateral relations",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2226611",
-          "ozet": "Over the past week, the dollar gained nearly 12% on the open market",
-          "yayin_tarihi": "Sun, 29 Nov 2026 14:30:57 +0300",
+          "url": "https://tass.com/politics/2227157",
+          "ozet": "Sergey Lavrov and Rashid Meredov also touched upon a schedule for future contacts",
+          "yayin_tarihi": "Mon, 30 Nov 2026 20:58:14 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-11-29T15:21:16.817304"
+      "taranma_zamani": "2026-11-30T18:51:41.013963"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-11-29T15:21:16.817305"
+      "taranma_zamani": "2026-11-30T18:51:41.013964"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "金正恩将访中国与习近平会面",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/11/30/kimjongun-china-xijinping/",
+          "ozet": "中国与朝鲜在周一（30日）先后证实朝鲜领导人金正恩将应中国国家主席习近平的邀请，前往中国进行国是访问。",
+          "yayin_tarihi": "Mon, 30 Nov 2026 11:45:46 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "中共上海市委书记陈吉宁被查 上海市委召开扩大会议",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "美国商务部工业与安全局（BIS）11月16日发布先进芯片出口管制新规于19日正式生效，路透社引述知情人士消息指出，台积电下令，凡使用16纳米及以下制程技术的受影响订单，除非客户取得美国出口许可证，否则都必须暂停。",
           "yayin_tarihi": "Fri, 20 Nov 2026 08:01:55 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "美中俄元首三方会晤　将展开降低核风险对话",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/11/19/tri-party-summit-apec/",
-          "ozet": "美国总统特朗普、俄罗斯总统普京和中国国家主席习近平周四在深圳APEC峰会场边举行首次“三方会晤”。会后发布了《中俄美元首和平宣言》。",
-          "yayin_tarihi": "Thu, 19 Nov 2026 16:21:41 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-11-29T15:21:16.817402"
+      "taranma_zamani": "2026-11-30T18:51:41.013969"
     }
   }
 }
