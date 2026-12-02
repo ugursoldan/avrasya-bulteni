@@ -1,10 +1,42 @@
 {
-  "olusturma_tarihi": "2026-11-30",
-  "olusturma_zamani": "2026-11-30T18:51:41.014188",
+  "olusturma_tarihi": "2026-12-02",
+  "olusturma_zamani": "2026-12-02T01:50:22.342392",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Yeni nesil suç örgütlerine terör modeli infaz düzenlemesi yolda",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/yeni-nesil-suc-orgutlerine-teror-modeli-infaz-duzenlemesi-yolda-965034.html",
+          "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Yeni nesil suç örgütlerinin eylemlerinin münferit suçlar yerine örgütlü suç kapsamında değerlendirilebilmesi ve terör suçlarında olduğu gibi caydırıcı bir infaz rejimine tabi tutulabilmesi için kapsamlı bir yasal düzenleme üzerinde çalışıyoruz\" dedi.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 14:37:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "BM: İsrail, Mart 2026'dan bu yana Lübnan'da savaş suçu işlemiş olabilir",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/dunya/bm-israil-mart-2026dan-bu-yana-lubnanda-savas-sucu-islemis-olabilir-965014.html",
+          "ozet": "Birleşmiş Milletler, İsrail'in Lübnan'daki eylemlerinin muhtemelen savaş suçu ve insanlığa karşı suç teşkil ettiğini bildirdi. BM, cezasızlığın sona erdirilmesi için soruşturma başlatılması ve uluslararası toplumun harekete geçmesi çağrısında bulundu.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 12:19:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Bakanlık 5 soruda tapuda yeni ödeme sistemini açıkladı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/bakanlik-5-soruda-tapuda-yeni-odeme-sistemini-acikladi-964975.html",
+          "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Ticaret Bakanlığı iş birliği ile hazırlanan tapuda ödeme sistemini kolaylaştıracak yeni ödeme sistemi bugün itibarıyla devreye alınıyor. İlk aşamada isteğe bağlı olacak uygulama sayesinde taşınmaz satışlarında hem alıcı hem de satıcı taraflar için süreç kolaylaşacak.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 09:39:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Emekli maaşlarında yeni dönem",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/emekli-maaslarinda-yeni-donem-964977.html",
+          "ozet": "Emekli aylıklarına ilave artış getirecek kritik düzenlemede takvim netleşti. Enflasyonun yanı sıra yaş ve prim gün sayısının da dikkate alınacağı yasa teklifinin, bu ay içinde TBMM gündemine gelerek yılbaşından önce yasalaşması hedefleniyor.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 09:50:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Sinemaya adanmış bir ömür: Ahmet Uluçay",
           "kaynak": "www.trthaber.com",
@@ -12,142 +44,126 @@
           "ozet": "İlk uzun metrajlı filmi \"Karpuz Kabuğundan Gemiler Yapmak\" ve kısa filmleriyle yurt içinde ve yurt dışında çok sayıda ödül kazanan Ahmet Uluçay, vefatının 17. yılında anılıyor.",
           "yayin_tarihi": "Mon, 30 Nov 2026 08:40:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Sıcaklıklar 6 ila 10 derece birden düşecek: 32 ile sarı kodlu uyarı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-964811.html",
-          "ozet": "Hava sıcaklığı yarından itibaren yurt genelinde hissedilir derecede düşecek. Pazartesi günü 32 il için sarı kodlu uyarı yapılırken Doğu Anadolu Bölgesi'nde kar yağışının etkili olacağı belirtildi.",
-          "yayin_tarihi": "Sun, 29 Nov 2026 16:58:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Vergi borçları için faiz indirimi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html",
-          "ozet": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesi için yeni bir adım atarken yapılandırmada tecil faiz oranı yıllık yüzde 29'dan yüzde 18'e düşürülüyor ve 72 aya kadar taksit imkanı sağlanıyor.",
-          "yayin_tarihi": "Sun, 29 Nov 2026 12:15:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Özgür Özel ve 4 milletvekili için fezleke talebi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-4-milletvekili-icin-fezleke-talebi-964742.html",
-          "ozet": "İstanbul Cumhuriyet Başsavcılığı, Mustafa Sarıgül hakkında yürüttüğü suç örgütü soruşturmasında adı geçen Özgür Özel, Veli Ağbaba, Umut Akdoğan, Burhanettin Bulut ve Gökhan Zeybek'e ilişkin dosyayı, fezleke düzenlenmesi amacıyla Ankara Cumhuriyet Başsavcılığı'na gönderdi.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 13:22:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Asgari ücret maratonu için geri sayım başladı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/asgari-ucret-maratonu-icin-geri-sayim-basladi-964724.html",
-          "ozet": "Milyonlarca çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 10:08:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-11-30T18:51:41.013919"
+      "taranma_zamani": "2026-12-02T01:50:22.342188"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+          "baslik": "What Did North Korea’s Kim Jong-un Get in Beijing?",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-          "ozet": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
-          "yayin_tarihi": "Mon, 30 Nov 2026 16:05:33 +0000",
+          "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+          "ozet": "The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 15:06:26 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "North Korean Leader Kim Jong Un to Visit China",
+          "baslik": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-          "ozet": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
-          "yayin_tarihi": "Mon, 30 Nov 2026 06:50:48 +0000",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+          "ozet": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 16:59:22 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+          "baslik": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-          "ozet": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
-          "yayin_tarihi": "Sun, 29 Nov 2026 13:00:55 +0000",
+          "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+          "ozet": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 10:12:31 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "baslik": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-          "ozet": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
-          "yayin_tarihi": "Sun, 29 Nov 2026 12:02:04 +0000",
+          "url": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
+          "ozet": "Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 10:01:07 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+          "baslik": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-          "ozet": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
-          "yayin_tarihi": "Sat, 28 Nov 2026 15:39:20 +0000",
+          "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+          "ozet": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
+          "yayin_tarihi": "Tue, 01 Dec 2026 06:04:05 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-11-30T18:51:41.013937"
+      "taranma_zamani": "2026-12-02T01:50:22.342210"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Almost 1,700 Palestinians, including 360 children, killed during Gaza ceasefire",
+          "baslik": "Witkoff tells senators US never stopped sharing intelligence with Kiev — portal",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2227165",
-          "ozet": "Russia's Permanent Representative to the United Nations Vasily Nebenzya added that that humanitarian workers are also coming under Israeli fire",
-          "yayin_tarihi": "Mon, 30 Nov 2026 21:31:47 +0300",
+          "url": "https://tass.com/world/2227951",
+          "ozet": "Andrew Desiderio, a journalist with Punchbowl News, separately reported that Steve Witkoff and Jared Kushner insisted during the briefing that \"they weren’t parroting Russian talking points\"",
+          "yayin_tarihi": "Wed, 02 Dec 2026 04:14:07 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia-Oman tourist flow rises 8% in first nine months of 2026",
+          "baslik": "Talks with Russia on Ukraine settlement very substantive — US special envoy",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2227163",
-          "ozet": "Russia has proposed setting up a bilateral working group on tourism",
-          "yayin_tarihi": "Mon, 30 Nov 2026 21:14:32 +0300",
+          "url": "https://tass.com/world/2227947",
+          "ozet": "Jared Kushner added that these conversations \"have been very, very detailed\"",
+          "yayin_tarihi": "Wed, 02 Dec 2026 03:42:36 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "NATO Supreme Allied Commander Europe discusses security guarantees for Ukraine in Kiev",
+          "baslik": "US special envoy reports progress in talks on Ukraine settlement",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2227159",
-          "ozet": "The EU delegation’s visit included discussions on the prospects for peace talks and the so-called Ukraine Prosperity Plan, which envisages a strategy for the country’s post-war reconstruction",
-          "yayin_tarihi": "Mon, 30 Nov 2026 21:04:39 +0300",
+          "url": "https://tass.com/world/2227943",
+          "ozet": "Jared Kushner emphasized that US negotiators are \"very committed to trying to make progress on it\"",
+          "yayin_tarihi": "Wed, 02 Dec 2026 03:25:56 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian stock indices decline as main trading session closes on Moscow Exchange",
+          "baslik": "Senior Russian senator quotes Churchill in response to Tusk’s remarks on Baltic Sea",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2227155",
-          "ozet": "BCS World of Investments expects the MOEX Index to continue trading in the 2,300-2,400 point range",
-          "yayin_tarihi": "Mon, 30 Nov 2026 20:59:11 +0300",
+          "url": "https://tass.com/politics/2227941",
+          "ozet": "Konstantin Kosachev recalled a quote about Poland as a country of \"the bravest of the brave, too often led by the vilest of the vile\"",
+          "yayin_tarihi": "Wed, 02 Dec 2026 03:17:30 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Top Russian, Turkmen diplomats discuss key issues of bilateral relations",
+          "baslik": "French regulator orders social networks to block accounts of several Russian media outlets",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2227157",
-          "ozet": "Sergey Lavrov and Rashid Meredov also touched upon a schedule for future contacts",
-          "yayin_tarihi": "Mon, 30 Nov 2026 20:58:14 +0300",
+          "url": "https://tass.com/world/2227937",
+          "ozet": "The Regulatory Authority for Audiovisual and Digital Communication also ordered to block accounts of several individuals subject to EU sanctions",
+          "yayin_tarihi": "Wed, 02 Dec 2026 02:47:15 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-11-30T18:51:41.013963"
+      "taranma_zamani": "2026-12-02T01:50:22.342358"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-11-30T18:51:41.013964"
+      "taranma_zamani": "2026-12-02T01:50:22.342360"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/01/jensen-huang-congress-closed-door-hearing/",
+          "ozet": "美国英伟达（Nvidia）CEO黄仁勋（Jensen Huang）12月1日出席美国众议院外交事务委员会及中国问题特别委员会联合举行的闭门笔录听证会。",
+          "yayin_tarihi": "Tue, 01 Dec 2026 22:27:53 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "金正恩访华与习近平会面  各方盘算与对美博弈前瞻",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/01/kim-jong-un-xi-jinping-meeting/",
+          "ozet": "朝鲜官方媒体朝中社确认，朝鲜领导人金正恩应中国国家主席习近平的邀请，于当地时间11月30日晚间乘专列离开平壤，前往中国进行国事访问。",
+          "yayin_tarihi": "Tue, 01 Dec 2026 00:03:20 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "金正恩将访中国与习近平会面",
           "kaynak": "www.rfa.org",
@@ -171,25 +187,9 @@
           "ozet": "美国联邦通信委员会11月19日表决，禁止中国移动、中国电信和中国联通直接取得美国电话号码。同一天，美国众议院外交委员会公开文件，披露美国商务部截至今年5月11日已批准向中国相关企业出口、再出口或在境内转让近88万颗人工智能芯片。",
           "yayin_tarihi": "Sun, 22 Nov 2026 06:44:54 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "台湾议员候选人涉受中共资助和网军助选遭起诉 ",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/11/21/china-information-warfare-in-taiwan-local-election/",
-          "ozet": "台湾九合一选举投票倒数一周，台湾民众党桃园市议员候选人周晓芸11月20日遭新北地检署起诉。检方指控，她涉嫌接受中共官员资助，并获中国网军假冒台湾民众的脸书账号助选。",
-          "yayin_tarihi": "Sat, 21 Nov 2026 11:52:07 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "路透：美国新规堵住芯片制造漏洞 台积电收紧对中国AI芯片限制",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/11/20/tsmc-tightens-china-ai-chip-curbs-bis/",
-          "ozet": "美国商务部工业与安全局（BIS）11月16日发布先进芯片出口管制新规于19日正式生效，路透社引述知情人士消息指出，台积电下令，凡使用16纳米及以下制程技术的受影响订单，除非客户取得美国出口许可证，否则都必须暂停。",
-          "yayin_tarihi": "Fri, 20 Nov 2026 08:01:55 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-11-30T18:51:41.013969"
+      "taranma_zamani": "2026-12-02T01:50:22.342367"
     }
   }
 }
