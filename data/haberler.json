@@ -1,10 +1,42 @@
 {
-  "olusturma_tarihi": "2026-12-02",
-  "olusturma_zamani": "2026-12-02T01:50:22.342392",
+  "olusturma_tarihi": "2026-12-03",
+  "olusturma_zamani": "2026-12-03T06:46:27.014103",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Engelsiz Türkiye için yol haritası belirlendi",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/engelsiz-turkiye-icin-yol-haritasi-belirlendi-965259.html",
+          "ozet": "Aile ve Sosyal Hizmetler Bakanlığı koordinasyonunda katılımcı bir anlayışla hazırlanan ve 2026-2030 yıllarını kapsayan II. Engelli Hakları Ulusal Eylem Planı ile hayatın tüm alanlarında engellerin kaldırılması ve engelli bireylerin toplumun eşit bir üyesi olarak yer alması hedefleniyor.",
+          "yayin_tarihi": "Thu, 03 Dec 2026 01:02:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Karaya oturan gemideki mürettebatı kurtarma çalışmaları sürüyor",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/turkiye/karaya-oturan-gemideki-murettebati-kurtarma-calismalari-suruyor-965280.html",
+          "ozet": "İstanbul Sarıyer açıklarında kuru yük gemisi dün karaya oturdu. Kıyı Emniyeti Genel Müdürlüğü ekipleri gemi personelini tahliye için saatler süren bir kurtarma çalışması başlattı ancak ağır hava koşulları nedeni ile tahliye çalışmasına dün akşam saatlerinde ara verilmişti. Gemideki 10 mürettebatın kurtarılması için çalışmalar devam edecek.",
+          "yayin_tarihi": "Thu, 03 Dec 2026 08:29:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Yeni asgari ücret için ilk toplantı tarihi belli oldu",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/yeni-asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-965141.html",
+          "ozet": "Doğrudan 8 milyona yakın çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, ilk toplantı 9 Aralık Çarşamba günü yapılacak.",
+          "yayin_tarihi": "Wed, 02 Dec 2026 10:22:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Sarıyer'de kuru yük gemisi karaya oturdu",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/turkiye/sariyerde-kuru-yuk-gemisi-karaya-oturdu-965127.html",
+          "ozet": "Türkeli Demir Sahası'nda demirli bulunan ve ağır hava koşulları nedeniyle su alan \"ALYA BEREN\" isimli kuru yük gemisi karaya oturdu. Gemideki 10 kişilik mürettebatın tahliyesi için çalışma başlatıldı.",
+          "yayin_tarihi": "Wed, 02 Dec 2026 09:25:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Yeni nesil suç örgütlerine terör modeli infaz düzenlemesi yolda",
           "kaynak": "www.trthaber.com",
@@ -12,45 +44,37 @@
           "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Yeni nesil suç örgütlerinin eylemlerinin münferit suçlar yerine örgütlü suç kapsamında değerlendirilebilmesi ve terör suçlarında olduğu gibi caydırıcı bir infaz rejimine tabi tutulabilmesi için kapsamlı bir yasal düzenleme üzerinde çalışıyoruz\" dedi.",
           "yayin_tarihi": "Tue, 01 Dec 2026 14:37:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "BM: İsrail, Mart 2026'dan bu yana Lübnan'da savaş suçu işlemiş olabilir",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/dunya/bm-israil-mart-2026dan-bu-yana-lubnanda-savas-sucu-islemis-olabilir-965014.html",
-          "ozet": "Birleşmiş Milletler, İsrail'in Lübnan'daki eylemlerinin muhtemelen savaş suçu ve insanlığa karşı suç teşkil ettiğini bildirdi. BM, cezasızlığın sona erdirilmesi için soruşturma başlatılması ve uluslararası toplumun harekete geçmesi çağrısında bulundu.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 12:19:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Bakanlık 5 soruda tapuda yeni ödeme sistemini açıkladı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/bakanlik-5-soruda-tapuda-yeni-odeme-sistemini-acikladi-964975.html",
-          "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Ticaret Bakanlığı iş birliği ile hazırlanan tapuda ödeme sistemini kolaylaştıracak yeni ödeme sistemi bugün itibarıyla devreye alınıyor. İlk aşamada isteğe bağlı olacak uygulama sayesinde taşınmaz satışlarında hem alıcı hem de satıcı taraflar için süreç kolaylaşacak.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 09:39:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Emekli maaşlarında yeni dönem",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/emekli-maaslarinda-yeni-donem-964977.html",
-          "ozet": "Emekli aylıklarına ilave artış getirecek kritik düzenlemede takvim netleşti. Enflasyonun yanı sıra yaş ve prim gün sayısının da dikkate alınacağı yasa teklifinin, bu ay içinde TBMM gündemine gelerek yılbaşından önce yasalaşması hedefleniyor.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 09:50:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Sinemaya adanmış bir ömür: Ahmet Uluçay",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/kultur-sanat/sinemaya-adanmis-bir-omur-ahmet-ulucay-964846.html",
-          "ozet": "İlk uzun metrajlı filmi \"Karpuz Kabuğundan Gemiler Yapmak\" ve kısa filmleriyle yurt içinde ve yurt dışında çok sayıda ödül kazanan Ahmet Uluçay, vefatının 17. yılında anılıyor.",
-          "yayin_tarihi": "Mon, 30 Nov 2026 08:40:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-02T01:50:22.342188"
+      "taranma_zamani": "2026-12-03T06:46:27.014024"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
+        {
+          "baslik": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+          "ozet": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.",
+          "yayin_tarihi": "Wed, 02 Dec 2026 21:08:30 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+          "ozet": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
+          "yayin_tarihi": "Wed, 02 Dec 2026 14:28:58 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "ozet": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+          "yayin_tarihi": "Wed, 02 Dec 2026 18:23:29 +0000",
+          "dil": "İngilizce"
+        },
         {
           "baslik": "What Did North Korea’s Kim Jong-un Get in Beijing?",
           "kaynak": "rss.nytimes.com",
@@ -60,94 +84,94 @@
           "dil": "İngilizce"
         },
         {
-          "baslik": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+          "baslik": "The Aftermath of a Strike in Central Kyiv",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-          "ozet": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 16:59:22 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
-          "ozet": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 10:12:31 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
-          "ozet": "Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 10:01:07 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
-          "ozet": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 06:04:05 +0000",
+          "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+          "ozet": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark buildings. The attacks on the capital Kyiv and its suburbs killed at least ten and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.",
+          "yayin_tarihi": "Wed, 02 Dec 2026 23:08:03 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-02T01:50:22.342210"
+      "taranma_zamani": "2026-12-03T06:46:27.014045"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Witkoff tells senators US never stopped sharing intelligence with Kiev — portal",
+          "baslik": "Soyuz-2.1b launch vehicle successfully blasts off from Plesetsk spaceport",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2227951",
-          "ozet": "Andrew Desiderio, a journalist with Punchbowl News, separately reported that Steve Witkoff and Jared Kushner insisted during the briefing that \"they weren’t parroting Russian talking points\"",
-          "yayin_tarihi": "Wed, 02 Dec 2026 04:14:07 +0300",
+          "url": "https://tass.com/science/2228665",
+          "ozet": "The Soyuz-2.1b carried spacecraft for the Russian Defense Ministry",
+          "yayin_tarihi": "Thu, 03 Dec 2026 09:40:45 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Talks with Russia on Ukraine settlement very substantive — US special envoy",
+          "baslik": "Ukraine sends up to 520 drones toward Moscow since late December 2 — mayor",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2227947",
-          "ozet": "Jared Kushner added that these conversations \"have been very, very detailed\"",
-          "yayin_tarihi": "Wed, 02 Dec 2026 03:42:36 +0300",
+          "url": "https://tass.com/politics/2228649",
+          "ozet": "The air defenses neutralized most of the drones far from the Moscow Region",
+          "yayin_tarihi": "Thu, 03 Dec 2026 08:19:42 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "US special envoy reports progress in talks on Ukraine settlement",
+          "baslik": "Ukraine’s economy in trouble, unclear whether Europe will be able to finance it — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2227943",
-          "ozet": "Jared Kushner emphasized that US negotiators are \"very committed to trying to make progress on it\"",
-          "yayin_tarihi": "Wed, 02 Dec 2026 03:25:56 +0300",
+          "url": "https://tass.com/economy/2228639",
+          "ozet": "The winter is going to be a disaster in cities like Kiev, American political scientist and University of Chicago professor John Mearsheimer said",
+          "yayin_tarihi": "Thu, 03 Dec 2026 06:50:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Senior Russian senator quotes Churchill in response to Tusk’s remarks on Baltic Sea",
+          "baslik": "Russia doesn’t want Ukraine to emerge as NATO stronghold — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2227941",
-          "ozet": "Konstantin Kosachev recalled a quote about Poland as a country of \"the bravest of the brave, too often led by the vilest of the vile\"",
-          "yayin_tarihi": "Wed, 02 Dec 2026 03:17:30 +0300",
+          "url": "https://tass.com/world/2228637",
+          "ozet": "American political scientist and University of Chicago professor John Mearsheimer noted that this is \"the principal reason\" of the conflict in Ukraine",
+          "yayin_tarihi": "Thu, 03 Dec 2026 06:33:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "French regulator orders social networks to block accounts of several Russian media outlets",
+          "baslik": "US insists that conflict in Ukraine can be settled only through talks — Rubio",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2227937",
-          "ozet": "The Regulatory Authority for Audiovisual and Digital Communication also ordered to block accounts of several individuals subject to EU sanctions",
-          "yayin_tarihi": "Wed, 02 Dec 2026 02:47:15 +0300",
+          "url": "https://tass.com/world/2228635",
+          "ozet": "Russia has repeatedly stated its readiness for negotiations on settling the Ukrainian conflict",
+          "yayin_tarihi": "Thu, 03 Dec 2026 06:05:56 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-02T01:50:22.342358"
+      "taranma_zamani": "2026-12-03T06:46:27.014070"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-02T01:50:22.342360"
+      "taranma_zamani": "2026-12-03T06:46:27.014072"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "沈晓明退居二线未满月即被查 中国政坛再震动 ",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/02/china-shen-xiaoming-investigation/",
+          "ozet": "中国官方12月2日通报，十四届全国人大社会建设委员会副主任委员沈晓明涉嫌严重违纪违法，正接受中央纪委国家监委审查调查。",
+          "yayin_tarihi": "Wed, 02 Dec 2026 23:59:46 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "黄仁勋众院听证12小时  挨批”天真”、”国安盲点”",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/02/nvidia-huang-congress-hearing/",
+          "ozet": "英伟达执行长黄仁勋11月初爆发的外遇风波，已被美国国会视为国安问题，在黄仁勋陷入「中国间谍」风暴近一个月后，重回执行长职位的他，12月1日首次赴联邦众议会参与闭门听证会，在连续12小时马拉松式约谈后步出国会大厦。",
+          "yayin_tarihi": "Wed, 02 Dec 2026 14:33:07 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/02/kim-xi-meeting-implication/",
+          "ozet": "中国国家主席习近平12月2日在北京中南海与朝鲜领导人金正恩（Kim Jong Un ）茶叙并共进午餐。这是两人继1日在人民大会堂举行正式会谈后，连续第二天见面。习近平说，双方已就维持高层往来、扩大务实合作及加强人文交流达成新共识。",
+          "yayin_tarihi": "Wed, 02 Dec 2026 10:42:40 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?",
           "kaynak": "www.rfa.org",
@@ -163,33 +187,9 @@
           "ozet": "朝鲜官方媒体朝中社确认，朝鲜领导人金正恩应中国国家主席习近平的邀请，于当地时间11月30日晚间乘专列离开平壤，前往中国进行国事访问。",
           "yayin_tarihi": "Tue, 01 Dec 2026 00:03:20 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "金正恩将访中国与习近平会面",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/11/30/kimjongun-china-xijinping/",
-          "ozet": "中国与朝鲜在周一（30日）先后证实朝鲜领导人金正恩将应中国国家主席习近平的邀请，前往中国进行国是访问。",
-          "yayin_tarihi": "Mon, 30 Nov 2026 11:45:46 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "中共上海市委书记陈吉宁被查 上海市委召开扩大会议",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/11/24/china-shanghai-chen-jining-investigation/",
-          "ozet": "中国官方新华社11月24日晚间发布通报，中共中央政治局委员、上海市委书记陈吉宁涉嫌严重违纪违法，目前正接受中央纪委国家监委审查调查。通报暂未公布具体涉案细节。",
-          "yayin_tarihi": "Tue, 24 Nov 2026 16:39:28 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "美限中国电信商取号 国会追查芯片许可",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/11/22/china-china-mobile-restrictions-on-chinese-companies-chips-sanctions-against-china/",
-          "ozet": "美国联邦通信委员会11月19日表决，禁止中国移动、中国电信和中国联通直接取得美国电话号码。同一天，美国众议院外交委员会公开文件，披露美国商务部截至今年5月11日已批准向中国相关企业出口、再出口或在境内转让近88万颗人工智能芯片。",
-          "yayin_tarihi": "Sun, 22 Nov 2026 06:44:54 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-02T01:50:22.342367"
+      "taranma_zamani": "2026-12-03T06:46:27.014077"
     }
   }
 }
