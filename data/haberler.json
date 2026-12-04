@@ -1,24 +1,32 @@
 {
-  "olusturma_tarihi": "2026-12-03",
-  "olusturma_zamani": "2026-12-03T06:46:27.014103",
+  "olusturma_tarihi": "2026-12-04",
+  "olusturma_zamani": "2026-12-04T14:35:37.787609",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "MSB: F35 programı için temaslarımız sürecek",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/msb-f-35-programi-icin-temaslarimiz-surecek-965313.html",
+          "ozet": "Milli Savunma Bakanlığı, Milli Savunma Bakanı Yaşar Güler’in ABD temaslarına ilişkin \"Savunma sanayii alanındaki kısıtlamaların aşılması, CAATSA yaptırımlarının kaldırılması, F-35 programına ilişkin meselelerin hakkaniyetli bir şekilde çözüme kavuşturulması ve F-16 tedarik sürecinin ilerletilmesine yönelik temaslarımız sürecek\" açıklamasını yaptı.",
+          "yayin_tarihi": "Thu, 03 Dec 2026 12:00:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Türkiyenin yeni 'kızılelması': Senede 100 KIZILELMA üretmek",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/turkiyenin-yeni-kizilelmasi-senede-100-kizilelma-uretmek-965310.html",
+          "ozet": "Türk savunma sanayiinin en büyük meydan okumalarından olan insansız savaş uçağı KIZILELMA için yeni bir hedef var... BAYKAR Yönetim Kurulu Başkanı Selçuk Bayraktar, senede 100 KIZILELMA üretebilmekten bahsetti. Uzmanlar, hayli zorlu bir hedef olsa da BAYKAR’ın üretim anlayışı ve eldeki tecrübelerin bu hayali gerçeğe dönüştürebileceği görüşünde.",
+          "yayin_tarihi": "Thu, 03 Dec 2026 12:00:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Engelsiz Türkiye için yol haritası belirlendi",
           "kaynak": "www.trthaber.com",
           "url": "https://www.trthaber.com/haber/gundem/engelsiz-turkiye-icin-yol-haritasi-belirlendi-965259.html",
           "ozet": "Aile ve Sosyal Hizmetler Bakanlığı koordinasyonunda katılımcı bir anlayışla hazırlanan ve 2026-2030 yıllarını kapsayan II. Engelli Hakları Ulusal Eylem Planı ile hayatın tüm alanlarında engellerin kaldırılması ve engelli bireylerin toplumun eşit bir üyesi olarak yer alması hedefleniyor.",
           "yayin_tarihi": "Thu, 03 Dec 2026 01:02:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Karaya oturan gemideki mürettebatı kurtarma çalışmaları sürüyor",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/karaya-oturan-gemideki-murettebati-kurtarma-calismalari-suruyor-965280.html",
-          "ozet": "İstanbul Sarıyer açıklarında kuru yük gemisi dün karaya oturdu. Kıyı Emniyeti Genel Müdürlüğü ekipleri gemi personelini tahliye için saatler süren bir kurtarma çalışması başlattı ancak ağır hava koşulları nedeni ile tahliye çalışmasına dün akşam saatlerinde ara verilmişti. Gemideki 10 mürettebatın kurtarılması için çalışmalar devam edecek.",
-          "yayin_tarihi": "Thu, 03 Dec 2026 08:29:00 +0300",
           "dil": "Türkçe"
         },
         {
@@ -36,118 +44,134 @@
           "ozet": "Türkeli Demir Sahası'nda demirli bulunan ve ağır hava koşulları nedeniyle su alan \"ALYA BEREN\" isimli kuru yük gemisi karaya oturdu. Gemideki 10 kişilik mürettebatın tahliyesi için çalışma başlatıldı.",
           "yayin_tarihi": "Wed, 02 Dec 2026 09:25:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Yeni nesil suç örgütlerine terör modeli infaz düzenlemesi yolda",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/yeni-nesil-suc-orgutlerine-teror-modeli-infaz-duzenlemesi-yolda-965034.html",
-          "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Yeni nesil suç örgütlerinin eylemlerinin münferit suçlar yerine örgütlü suç kapsamında değerlendirilebilmesi ve terör suçlarında olduğu gibi caydırıcı bir infaz rejimine tabi tutulabilmesi için kapsamlı bir yasal düzenleme üzerinde çalışıyoruz\" dedi.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 14:37:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-03T06:46:27.014024"
+      "taranma_zamani": "2026-12-04T14:35:37.787391"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "baslik": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-          "ozet": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.",
-          "yayin_tarihi": "Wed, 02 Dec 2026 21:08:30 +0000",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+          "ozet": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
+          "yayin_tarihi": "Fri, 04 Dec 2026 11:19:33 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+          "baslik": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
-          "ozet": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
-          "yayin_tarihi": "Wed, 02 Dec 2026 14:28:58 +0000",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+          "ozet": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
+          "yayin_tarihi": "Fri, 04 Dec 2026 11:50:04 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+          "baslik": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-          "ozet": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
-          "yayin_tarihi": "Wed, 02 Dec 2026 18:23:29 +0000",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+          "ozet": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+          "yayin_tarihi": "Fri, 04 Dec 2026 12:50:15 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+          "baslik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
-          "ozet": "The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.",
-          "yayin_tarihi": "Tue, 01 Dec 2026 15:06:26 +0000",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "ozet": "The authorities said that the situation was under control.",
+          "yayin_tarihi": "Fri, 04 Dec 2026 13:53:15 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "The Aftermath of a Strike in Central Kyiv",
+          "baslik": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-          "ozet": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark buildings. The attacks on the capital Kyiv and its suburbs killed at least ten and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.",
-          "yayin_tarihi": "Wed, 02 Dec 2026 23:08:03 +0000",
+          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+          "ozet": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+          "yayin_tarihi": "Fri, 04 Dec 2026 12:38:52 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-03T06:46:27.014045"
+      "taranma_zamani": "2026-12-04T14:35:37.787418"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Soyuz-2.1b launch vehicle successfully blasts off from Plesetsk spaceport",
+          "baslik": "Iranian leader calls on ECO nations to create region-wide comprehensive security system",
           "kaynak": "tass.com",
-          "url": "https://tass.com/science/2228665",
-          "ozet": "The Soyuz-2.1b carried spacecraft for the Russian Defense Ministry",
-          "yayin_tarihi": "Thu, 03 Dec 2026 09:40:45 +0300",
+          "url": "https://tass.com/world/2229795",
+          "ozet": "Masoud Pezeshkian emphasized the inadmissibility of using the land, airspace and capabilities of some countries in the region against others",
+          "yayin_tarihi": "Fri, 04 Dec 2026 17:30:22 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukraine sends up to 520 drones toward Moscow since late December 2 — mayor",
+          "baslik": "Macron-Burnham leak could weaken Paris, London's leverage in Ukraine talks — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2228649",
-          "ozet": "The air defenses neutralized most of the drones far from the Moscow Region",
-          "yayin_tarihi": "Thu, 03 Dec 2026 08:19:42 +0300",
+          "url": "https://tass.com/world/2229793",
+          "ozet": "Abdullah Agar highlighted that the transcript indicates that Paris and London are interested in prolonging the Ukrainian conflict and preventing its settlement",
+          "yayin_tarihi": "Fri, 04 Dec 2026 17:29:05 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukraine’s economy in trouble, unclear whether Europe will be able to finance it — expert",
+          "baslik": "Poland scrambles fighter jets to escort Russian military plane flying over Baltic Sea",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2228639",
-          "ozet": "The winter is going to be a disaster in cities like Kiev, American political scientist and University of Chicago professor John Mearsheimer said",
-          "yayin_tarihi": "Thu, 03 Dec 2026 06:50:00 +0300",
+          "url": "https://tass.com/world/2229781",
+          "ozet": "This occurred in international waters 40 km north of the Polish coastal resort town of Jaroslawiec",
+          "yayin_tarihi": "Fri, 04 Dec 2026 17:10:16 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia doesn’t want Ukraine to emerge as NATO stronghold — expert",
+          "baslik": "Closure of Estonia’s border with Russia won’t impact international freight — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2228637",
-          "ozet": "American political scientist and University of Chicago professor John Mearsheimer noted that this is \"the principal reason\" of the conflict in Ukraine",
-          "yayin_tarihi": "Thu, 03 Dec 2026 06:33:00 +0300",
+          "url": "https://tass.com/economy/2229779",
+          "ozet": "Russian carriers and participants in foreign economic activity have long since adapted to the new conditions, Vladimir Matyagin said",
+          "yayin_tarihi": "Fri, 04 Dec 2026 17:09:09 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "US insists that conflict in Ukraine can be settled only through talks — Rubio",
+          "baslik": "Russian oil and gas sector improved financial standing — Central Bank",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2228635",
-          "ozet": "Russia has repeatedly stated its readiness for negotiations on settling the Ukrainian conflict",
-          "yayin_tarihi": "Thu, 03 Dec 2026 06:05:56 +0300",
+          "url": "https://tass.com/economy/2229777",
+          "ozet": "The regulator considers the debt burden level of big tech companies as acceptable",
+          "yayin_tarihi": "Fri, 04 Dec 2026 17:04:31 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-03T06:46:27.014070"
+      "taranma_zamani": "2026-12-04T14:35:37.787445"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-03T06:46:27.014072"
+      "taranma_zamani": "2026-12-04T14:35:37.787447"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/04/china-information-manipulation-in-taiwan-nine-in-one-local-election/",
+          "ozet": "台湾11月28日举行九合一地方选举。选举落幕后，三个民间团体12月4日公布信息操弄调查，发现有人冒充台湾民众发文，也有脸书专页先用宠物、旅游等内容吸引读者，再发布政治消息。部分账号的管理资料和广告出资记录指向中国。",
+          "yayin_tarihi": "Fri, 04 Dec 2026 08:58:21 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手 ",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/03/chinese-killing-japan/",
+          "ozet": "一名在日本语言学校念书的中国学生张雨轩，11月30日于东京JR马喰町月台上，涉嫌将19岁的簗濑遥（Haruka Yanase）推落铁轨，使她遭迎面而来的列车撞击致死。本案引爆日本民间激烈反华言论，也有政客及民众前往中国大使馆抗议。",
+          "yayin_tarihi": "Thu, 03 Dec 2026 15:48:22 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "黄仁勋国会听证之际 研究报告指中企在东南亚数据中心投资暴增",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/03/chinese-data-centers-surge-in-southeast-asia/",
+          "ozet": "美国研究机构荣鼎集团（Rhodium Group）发布报告指出，从2024年初到今年11月，中国企业在东南亚公布的数据中心投资金额，已超过此前八年总额的十倍。报告按项目公布时间统计，涵盖仍在规划和已投入运营的投资与合作项目。",
+          "yayin_tarihi": "Thu, 03 Dec 2026 13:45:45 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "沈晓明退居二线未满月即被查 中国政坛再震动 ",
           "kaynak": "www.rfa.org",
@@ -163,33 +187,9 @@
           "ozet": "英伟达执行长黄仁勋11月初爆发的外遇风波，已被美国国会视为国安问题，在黄仁勋陷入「中国间谍」风暴近一个月后，重回执行长职位的他，12月1日首次赴联邦众议会参与闭门听证会，在连续12小时马拉松式约谈后步出国会大厦。",
           "yayin_tarihi": "Wed, 02 Dec 2026 14:33:07 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "金正恩罕见对中国进行国事访问 为重启与特朗普对话增添契机",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/02/kim-xi-meeting-implication/",
-          "ozet": "中国国家主席习近平12月2日在北京中南海与朝鲜领导人金正恩（Kim Jong Un ）茶叙并共进午餐。这是两人继1日在人民大会堂举行正式会谈后，连续第二天见面。习近平说，双方已就维持高层往来、扩大务实合作及加强人文交流达成新共识。",
-          "yayin_tarihi": "Wed, 02 Dec 2026 10:42:40 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "绯闻、国安与出口管制：黄仁勋接受美国会超8小时闭门质询，说了什么?",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/01/jensen-huang-congress-closed-door-hearing/",
-          "ozet": "美国英伟达（Nvidia）CEO黄仁勋（Jensen Huang）12月1日出席美国众议院外交事务委员会及中国问题特别委员会联合举行的闭门笔录听证会。",
-          "yayin_tarihi": "Tue, 01 Dec 2026 22:27:53 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "金正恩访华与习近平会面  各方盘算与对美博弈前瞻",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/01/kim-jong-un-xi-jinping-meeting/",
-          "ozet": "朝鲜官方媒体朝中社确认，朝鲜领导人金正恩应中国国家主席习近平的邀请，于当地时间11月30日晚间乘专列离开平壤，前往中国进行国事访问。",
-          "yayin_tarihi": "Tue, 01 Dec 2026 00:03:20 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-03T06:46:27.014077"
+      "taranma_zamani": "2026-12-04T14:35:37.787454"
     }
   }
 }
