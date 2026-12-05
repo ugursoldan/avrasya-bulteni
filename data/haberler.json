@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-04",
-  "olusturma_zamani": "2026-12-04T14:35:37.787609",
+  "olusturma_tarihi": "2026-12-05",
+  "olusturma_zamani": "2026-12-05T15:26:23.219311",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Cumhurbaşkanı Erdoğan: Türkiye'yi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-kuresel-ekonominin-guclu-aktorlerinden-biri-haline-getirmek-icin-calisiyoruz-965520.html",
+          "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Türkiye Yüzyılı vizyonumuz doğrultusunda üretimi, yatırımı, istihdamı ve ihracatı merkeze alan politikalarımızla ülkemizi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz\" dedi.",
+          "yayin_tarihi": "Sat, 05 Dec 2026 12:00:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "MSB: F35 programı için temaslarımız sürecek",
           "kaynak": "www.trthaber.com",
@@ -36,23 +44,39 @@
           "ozet": "Doğrudan 8 milyona yakın çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, ilk toplantı 9 Aralık Çarşamba günü yapılacak.",
           "yayin_tarihi": "Wed, 02 Dec 2026 10:22:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Sarıyer'de kuru yük gemisi karaya oturdu",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/sariyerde-kuru-yuk-gemisi-karaya-oturdu-965127.html",
-          "ozet": "Türkeli Demir Sahası'nda demirli bulunan ve ağır hava koşulları nedeniyle su alan \"ALYA BEREN\" isimli kuru yük gemisi karaya oturdu. Gemideki 10 kişilik mürettebatın tahliyesi için çalışma başlatıldı.",
-          "yayin_tarihi": "Wed, 02 Dec 2026 09:25:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-04T14:35:37.787391"
+      "taranma_zamani": "2026-12-05T15:26:23.219099"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+          "baslik": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "ozet": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+          "yayin_tarihi": "Sat, 05 Dec 2026 13:03:12 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+          "ozet": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+          "yayin_tarihi": "Sat, 05 Dec 2026 05:01:08 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+          "ozet": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+          "yayin_tarihi": "Sat, 05 Dec 2026 09:55:43 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
           "ozet": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
@@ -60,90 +84,66 @@
           "dil": "İngilizce"
         },
         {
-          "baslik": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+          "baslik": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-          "ozet": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
-          "yayin_tarihi": "Fri, 04 Dec 2026 11:50:04 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-          "ozet": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
-          "yayin_tarihi": "Fri, 04 Dec 2026 12:50:15 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-          "ozet": "The authorities said that the situation was under control.",
-          "yayin_tarihi": "Fri, 04 Dec 2026 13:53:15 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-          "ozet": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
-          "yayin_tarihi": "Fri, 04 Dec 2026 12:38:52 +0000",
+          "ozet": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+          "yayin_tarihi": "Fri, 04 Dec 2026 16:33:03 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-04T14:35:37.787418"
+      "taranma_zamani": "2026-12-05T15:26:23.219126"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Iranian leader calls on ECO nations to create region-wide comprehensive security system",
+          "baslik": "IN BRIEF: Russian foreign minister outlines Moscow’s stance on Ukraine, nuclear security",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2229795",
-          "ozet": "Masoud Pezeshkian emphasized the inadmissibility of using the land, airspace and capabilities of some countries in the region against others",
-          "yayin_tarihi": "Fri, 04 Dec 2026 17:30:22 +0300",
+          "url": "https://tass.com/politics/2230131",
+          "ozet": "Russia is not seeking to restore \"an empire\" or achieve global domination, Sergey Lavrov said",
+          "yayin_tarihi": "Sat, 05 Dec 2026 18:04:48 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Macron-Burnham leak could weaken Paris, London's leverage in Ukraine talks — expert",
+          "baslik": "Putin takes part in Leningrad icebreaker launch ceremony",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2229793",
-          "ozet": "Abdullah Agar highlighted that the transcript indicates that Paris and London are interested in prolonging the Ukrainian conflict and preventing its settlement",
-          "yayin_tarihi": "Fri, 04 Dec 2026 17:29:05 +0300",
+          "url": "https://tass.com/politics/2230111",
+          "ozet": "Russia is confidently maintaining and strengthening its status as a leading Arctic power, Russian President said",
+          "yayin_tarihi": "Sat, 05 Dec 2026 17:52:07 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Poland scrambles fighter jets to escort Russian military plane flying over Baltic Sea",
+          "baslik": "Putin working in St. Petersburg today — Kremlin",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2229781",
-          "ozet": "This occurred in international waters 40 km north of the Polish coastal resort town of Jaroslawiec",
-          "yayin_tarihi": "Fri, 04 Dec 2026 17:10:16 +0300",
+          "url": "https://tass.com/politics/2230103",
+          "ozet": "Russian President would meet with young scientists at the Congress of Young Scientists and attend the launch of the nuclear-powered icebreaker Leningrad, which will join Russia’s nuclear-powered icebreaker fleet",
+          "yayin_tarihi": "Sat, 05 Dec 2026 16:20:40 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Closure of Estonia’s border with Russia won’t impact international freight — expert",
+          "baslik": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2229779",
-          "ozet": "Russian carriers and participants in foreign economic activity have long since adapted to the new conditions, Vladimir Matyagin said",
-          "yayin_tarihi": "Fri, 04 Dec 2026 17:09:09 +0300",
+          "url": "https://tass.com/politics/2230101",
+          "ozet": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly and openly, without any preconditions or ultimatums\"",
+          "yayin_tarihi": "Sat, 05 Dec 2026 16:17:43 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian oil and gas sector improved financial standing — Central Bank",
+          "baslik": "Lavrov says Russia never to allow Ukraine to join NATO",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2229777",
-          "ozet": "The regulator considers the debt burden level of big tech companies as acceptable",
-          "yayin_tarihi": "Fri, 04 Dec 2026 17:04:31 +0300",
+          "url": "https://tass.com/politics/2230099",
+          "ozet": "Russian Foreign Minister also said that Russia highly values the position of US President Donald Trump’s administration, which takes into account the root causes of the conflict around Ukraine",
+          "yayin_tarihi": "Sat, 05 Dec 2026 15:45:35 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-04T14:35:37.787445"
+      "taranma_zamani": "2026-12-05T15:26:23.219145"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-04T14:35:37.787447"
+      "taranma_zamani": "2026-12-05T15:26:23.219147"
     },
     "zh": {
       "dil": "Çince",
@@ -189,7 +189,7 @@
           "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-04T14:35:37.787454"
+      "taranma_zamani": "2026-12-05T15:26:23.219153"
     }
   }
 }
