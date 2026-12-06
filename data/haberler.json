@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-05",
-  "olusturma_zamani": "2026-12-05T15:26:23.219311",
+  "olusturma_tarihi": "2026-12-06",
+  "olusturma_zamani": "2026-12-06T15:28:23.696386",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "KKTC sandık başında",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/dunya/kktc-sandik-basinda-965581.html",
+          "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti'nde halk, milletvekilliği genel seçimi ve yerel yöneticileri belirlemek için sandık başında. Ülke tarihinde ilk kez iki seçim birlikte gerçekleştiriliyor.",
+          "yayin_tarihi": "Sun, 06 Dec 2026 06:05:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Ormanları koruma kalkanı daha da güçlendirilecek",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/ormanlari-koruma-kalkani-daha-da-guclendirilecek-965593.html",
+          "ozet": "Tarım ve Orman Bakanlığına bağlı Orman Genel Müdürlüğü (OGM), gelecek yıl için kuruma ayrılacak 89 milyar 255 milyon 812 bin lira ödeneğin büyük kısmını ormanların korunması ve yönetimi gibi alanlarda kullanacak.",
+          "yayin_tarihi": "Sun, 06 Dec 2026 11:20:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Cumhurbaşkanı Erdoğan: Türkiye'yi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz",
           "kaynak": "www.trthaber.com",
@@ -28,25 +44,9 @@
           "ozet": "Türk savunma sanayiinin en büyük meydan okumalarından olan insansız savaş uçağı KIZILELMA için yeni bir hedef var... BAYKAR Yönetim Kurulu Başkanı Selçuk Bayraktar, senede 100 KIZILELMA üretebilmekten bahsetti. Uzmanlar, hayli zorlu bir hedef olsa da BAYKAR’ın üretim anlayışı ve eldeki tecrübelerin bu hayali gerçeğe dönüştürebileceği görüşünde.",
           "yayin_tarihi": "Thu, 03 Dec 2026 12:00:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Engelsiz Türkiye için yol haritası belirlendi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/engelsiz-turkiye-icin-yol-haritasi-belirlendi-965259.html",
-          "ozet": "Aile ve Sosyal Hizmetler Bakanlığı koordinasyonunda katılımcı bir anlayışla hazırlanan ve 2026-2030 yıllarını kapsayan II. Engelli Hakları Ulusal Eylem Planı ile hayatın tüm alanlarında engellerin kaldırılması ve engelli bireylerin toplumun eşit bir üyesi olarak yer alması hedefleniyor.",
-          "yayin_tarihi": "Thu, 03 Dec 2026 01:02:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Yeni asgari ücret için ilk toplantı tarihi belli oldu",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/yeni-asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-965141.html",
-          "ozet": "Doğrudan 8 milyona yakın çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, ilk toplantı 9 Aralık Çarşamba günü yapılacak.",
-          "yayin_tarihi": "Wed, 02 Dec 2026 10:22:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-05T15:26:23.219099"
+      "taranma_zamani": "2026-12-06T15:28:23.696301"
     },
     "en": {
       "dil": "İngilizce",
@@ -56,7 +56,7 @@
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
           "ozet": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-          "yayin_tarihi": "Sat, 05 Dec 2026 13:03:12 +0000",
+          "yayin_tarihi": "Sat, 05 Dec 2026 23:31:49 +0000",
           "dil": "İngilizce"
         },
         {
@@ -84,70 +84,78 @@
           "dil": "İngilizce"
         },
         {
-          "baslik": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+          "baslik": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-          "ozet": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
-          "yayin_tarihi": "Fri, 04 Dec 2026 16:33:03 +0000",
+          "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+          "ozet": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
+          "yayin_tarihi": "Sat, 05 Dec 2026 15:13:11 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-05T15:26:23.219126"
+      "taranma_zamani": "2026-12-06T15:28:23.696316"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "IN BRIEF: Russian foreign minister outlines Moscow’s stance on Ukraine, nuclear security",
+          "baslik": "Russia respects European culture, is its integral part — Kremlin",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2230131",
-          "ozet": "Russia is not seeking to restore \"an empire\" or achieve global domination, Sergey Lavrov said",
-          "yayin_tarihi": "Sat, 05 Dec 2026 18:04:48 +0300",
+          "url": "https://tass.com/politics/2230381",
+          "ozet": "Özet oluşturulamadı.",
+          "yayin_tarihi": "Sun, 06 Dec 2026 18:26:06 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Putin takes part in Leningrad icebreaker launch ceremony",
+          "baslik": "Russia has one of strongest armies in world — Kremlin",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2230111",
-          "ozet": "Russia is confidently maintaining and strengthening its status as a leading Arctic power, Russian President said",
-          "yayin_tarihi": "Sat, 05 Dec 2026 17:52:07 +0300",
+          "url": "https://tass.com/politics/2230383",
+          "ozet": "Its military potential is well known, Kremlin Spokesman Dmitry Peskov said",
+          "yayin_tarihi": "Sun, 06 Dec 2026 18:25:38 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Putin working in St. Petersburg today — Kremlin",
+          "baslik": "Russia prepared to wait for Armenia to choose between EU, EAEU — Kremlin",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2230103",
-          "ozet": "Russian President would meet with young scientists at the Congress of Young Scientists and attend the launch of the nuclear-powered icebreaker Leningrad, which will join Russia’s nuclear-powered icebreaker fleet",
-          "yayin_tarihi": "Sat, 05 Dec 2026 16:20:40 +0300",
+          "url": "https://tass.com/politics/2230385",
+          "ozet": "Özet oluşturulamadı.",
+          "yayin_tarihi": "Sun, 06 Dec 2026 18:23:49 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
+          "baslik": "Macron, Burnham speak about Russians in same way as Nazi leaders of Third Reich — Kremlin",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2230101",
-          "ozet": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly and openly, without any preconditions or ultimatums\"",
-          "yayin_tarihi": "Sat, 05 Dec 2026 16:17:43 +0300",
+          "url": "https://tass.com/politics/2230399",
+          "ozet": "It turns out that the cause of these Nazis lives on in the minds of Europeans, specifically those Europeans who somehow manage to become presidents,Kremlin Spokesman Dmitry Peskov said",
+          "yayin_tarihi": "Sun, 06 Dec 2026 18:18:32 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Lavrov says Russia never to allow Ukraine to join NATO",
+          "baslik": "Kremlin describes attitude of Macron, Burnham to Asians as colonial snobbery",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2230099",
-          "ozet": "Russian Foreign Minister also said that Russia highly values the position of US President Donald Trump’s administration, which takes into account the root causes of the conflict around Ukraine",
-          "yayin_tarihi": "Sat, 05 Dec 2026 15:45:35 +0300",
+          "url": "https://tass.com/politics/2230397",
+          "ozet": "Russian Foreign Ministry Spokeswoman Maria Zakharova described the transcript as extreme chauvinism",
+          "yayin_tarihi": "Sun, 06 Dec 2026 18:06:01 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-05T15:26:23.219145"
+      "taranma_zamani": "2026-12-06T15:28:23.696336"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-05T15:26:23.219147"
+      "taranma_zamani": "2026-12-06T15:28:23.696338"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "新疆作家之子称父获刑七年半 赴挪威求庇护",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/shehui/shaoshuminzu/2026/12/06/china-xinjiang-kazakh-muslim-political-asylum/",
+          "ozet": "新疆哈萨克族作家杰恩斯·热斯汉的儿子那尔泰约在11月20日接到中国境内亲属转来的消息。一名律师口头告知亲属，杰恩斯被判刑七年六个月。家属至今没收到判决书，也不知道哪家法院在何时宣判、判的是什么罪。",
+          "yayin_tarihi": "Sun, 06 Dec 2026 05:50:25 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "中国官方12月2日通报，十四届全国人大社会建设委员会副主任委员沈晓明涉嫌严重违纪违法，正接受中央纪委国家监委审查调查。",
           "yayin_tarihi": "Wed, 02 Dec 2026 23:59:46 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "黄仁勋众院听证12小时  挨批”天真”、”国安盲点”",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/02/nvidia-huang-congress-hearing/",
-          "ozet": "英伟达执行长黄仁勋11月初爆发的外遇风波，已被美国国会视为国安问题，在黄仁勋陷入「中国间谍」风暴近一个月后，重回执行长职位的他，12月1日首次赴联邦众议会参与闭门听证会，在连续12小时马拉松式约谈后步出国会大厦。",
-          "yayin_tarihi": "Wed, 02 Dec 2026 14:33:07 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-05T15:26:23.219153"
+      "taranma_zamani": "2026-12-06T15:28:23.696342"
     }
   }
 }
