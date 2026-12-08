@@ -1,10 +1,34 @@
 {
-  "olusturma_tarihi": "2026-12-07",
-  "olusturma_zamani": "2026-12-07T18:55:12.619210",
+  "olusturma_tarihi": "2026-12-08",
+  "olusturma_zamani": "2026-12-08T17:58:19.034180",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-965772.html",
+          "ozet": "AK Parti Şanlıurfa Milletvekili ve eski Adalet Bakanı Bekir Bozdağ 61 yaşında hayatını kaybetti. Bozdağ için yarın saat 11.00’de önce TBMM’de daha sonra Ahmet Hamdi Akseki Camii’nde cenaze töreni düzenlenecek.",
+          "yayin_tarihi": "Tue, 08 Dec 2026 08:18:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Asgari ücret için ilk toplantı yarın: Tüm taraflara davet gönderdik",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-icin-ilk-toplanti-yarin-tum-taraflara-davet-gonderdik-965790.html",
+          "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu toplantısı için tüm taraflara yazılı davet gönderildiğini, sosyal diyalog sürecinin gerçekleştirileceğine inandığını söyledi.",
+          "yayin_tarihi": "Tue, 08 Dec 2026 11:00:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Gözler Merkez Bankası'nın faiz kararında olacak",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/gozler-merkez-bankasinin-faiz-kararinda-olacak-965775.html",
+          "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor.",
+          "yayin_tarihi": "Tue, 08 Dec 2026 08:22:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Kabine yoğun gündemle toplandı",
           "kaynak": "www.trthaber.com",
@@ -20,59 +44,43 @@
           "ozet": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle karaya oturan 115 metre uzunluğundaki Komorlar bayraklı kuru yük gemisinin 15 kişilik ekibi kurtarmak için süren çalışmalar sonucunda mürettebatın tamamı tahliye edildi.",
           "yayin_tarihi": "Mon, 07 Dec 2026 09:48:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "46 il için turuncu ve sarı uyarı: Kar ve fırtınaya dikkat",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/46-il-icin-turuncu-ve-sari-uyari-kar-ve-firtinaya-dikkat-965671.html",
-          "ozet": "Akdeniz, İç Anadolu'nun doğusu, Karadeniz, Doğu Anadolu, Marmara'nın doğusu ile Güneydoğu Anadolu'nun kuzeyinde beklenen Yoğun kar yağışı ve fırtına nedeniyle 46 il için \"turuncu\" ve \"sarı\" kodlu uyarıda bulunuldu.",
-          "yayin_tarihi": "Mon, 07 Dec 2026 09:29:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Ormanları koruma kalkanı daha da güçlendirilecek",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/ormanlari-koruma-kalkani-daha-da-guclendirilecek-965593.html",
-          "ozet": "Tarım ve Orman Bakanlığına bağlı Orman Genel Müdürlüğü (OGM), gelecek yıl için kuruma ayrılacak 89 milyar 255 milyon 812 bin lira ödeneğin büyük kısmını ormanların korunması ve yönetimi gibi alanlarda kullanacak.",
-          "yayin_tarihi": "Sun, 06 Dec 2026 11:20:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Cumhurbaşkanı Erdoğan: Türkiye'yi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-kuresel-ekonominin-guclu-aktorlerinden-biri-haline-getirmek-icin-calisiyoruz-965520.html",
-          "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Türkiye Yüzyılı vizyonumuz doğrultusunda üretimi, yatırımı, istihdamı ve ihracatı merkeze alan politikalarımızla ülkemizi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz\" dedi.",
-          "yayin_tarihi": "Sat, 05 Dec 2026 12:00:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-07T18:55:12.619108"
+      "taranma_zamani": "2026-12-08T17:58:19.033962"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "The Americans Who Believe They’ll Find a Better Life in Russia",
+          "baslik": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-          "ozet": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
-          "yayin_tarihi": "Mon, 07 Dec 2026 05:01:16 +0000",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+          "ozet": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
+          "yayin_tarihi": "Tue, 08 Dec 2026 17:23:03 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
+          "baslik": "Australian Arrested on Suspicion of Collecting Information for China",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-          "ozet": "Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.",
-          "yayin_tarihi": "Mon, 07 Dec 2026 05:04:36 +0000",
+          "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+          "ozet": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+          "yayin_tarihi": "Tue, 08 Dec 2026 08:37:19 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+          "baslik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-          "ozet": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
-          "yayin_tarihi": "Sun, 06 Dec 2026 23:09:18 +0000",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+          "ozet": "Federal prosecutors singled out Megaspeed in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+          "yayin_tarihi": "Tue, 08 Dec 2026 17:51:44 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "How A.I. Is Transforming Schools in China",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+          "ozet": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
+          "yayin_tarihi": "Tue, 08 Dec 2026 11:26:16 +0000",
           "dil": "İngilizce"
         },
         {
@@ -80,74 +88,74 @@
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
           "ozet": "Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch.",
-          "yayin_tarihi": "Mon, 07 Dec 2026 12:34:12 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Breaking Ukraine’s Will",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-          "ozet": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
-          "yayin_tarihi": "Mon, 07 Dec 2026 05:46:07 +0000",
+          "yayin_tarihi": "Tue, 08 Dec 2026 16:17:42 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-07T18:55:12.619131"
+      "taranma_zamani": "2026-12-08T17:58:19.033985"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "China open to cooperating, resolving differences with Germany, EU",
+          "baslik": "Russia concerned over Japan’s pullback from nuclear arms obligations — Shoigu",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2230923",
-          "ozet": "China consistently views Germany and Europe as partners for shared development, Chinese Foreign Minister Wang Yi said",
-          "yayin_tarihi": "Mon, 07 Dec 2026 21:48:39 +0300",
+          "url": "https://tass.com/politics/2231501",
+          "ozet": "The Russian Security Council secretary added that Russia \"will naturally develop and take appropriate steps in the event of additional new threats\"",
+          "yayin_tarihi": "Tue, 08 Dec 2026 20:53:55 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Germany's Hades signs agreement on uranium extraction in Ukraine",
+          "baslik": "Russian economy maintains steady growth in October-November — Central Bank analysts",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2230917",
-          "ozet": "The signing ceremony took place on Monday in a virtual format, with representatives from the Ministry of Energy of Ukraine and the German Federal Ministry for Economic Affairs and Climate Action attending",
-          "yayin_tarihi": "Mon, 07 Dec 2026 21:04:21 +0300",
+          "url": "https://tass.com/economy/2231489",
+          "ozet": "The production of investment goods has been rising in recent months, pointing to investments' return to sustainable growth over a horizon of several quarters",
+          "yayin_tarihi": "Tue, 08 Dec 2026 20:23:13 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian actor Yura Borisov earns Golden Globe nomination for role in Artificial",
+          "baslik": "US expert calls on Trump to state openly that Ukraine has no future in NATO",
           "kaynak": "tass.com",
-          "url": "https://tass.com/society/2230915",
-          "ozet": "Yura Borisov is among six nominees in the category",
-          "yayin_tarihi": "Mon, 07 Dec 2026 20:59:13 +0300",
+          "url": "https://tass.com/world/2231487",
+          "ozet": "Jeffrey Sachs believes that the United States still has a preeminent role in this to end the conflict and to return to the idea of indivisible security",
+          "yayin_tarihi": "Tue, 08 Dec 2026 20:20:05 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Rutte says NATO has no plans to withdraw troops from Eastern Europe — Reuters",
+          "baslik": "Russians buy less gold this year compared to last — Federal Assay Chamber",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2230913",
-          "ozet": "NATO Secretary General Mark Rutte said that this issue \"will not be on the table\" regarding Ukraine",
-          "yayin_tarihi": "Mon, 07 Dec 2026 20:57:44 +0300",
+          "url": "https://tass.com/economy/2231483",
+          "ozet": "Russians purchased 12.5 tons of gold bullion in January-October 2026",
+          "yayin_tarihi": "Tue, 08 Dec 2026 20:05:10 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian stocks close in the red on Monday",
+          "baslik": "Professor Sachs urges Europe to publicly respond to Russia’s security proposals",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2230911",
-          "ozet": "The MOEX Index fell by 1.07% to 2,247.59 points, while the RTS Index lost 0.92% to 850.49 points",
-          "yayin_tarihi": "Mon, 07 Dec 2026 20:43:04 +0300",
+          "url": "https://tass.com/world/2231481",
+          "ozet": "Russia’s position is strong because Russia’s proposal is actually for peace, Jeffrey Sachs said",
+          "yayin_tarihi": "Tue, 08 Dec 2026 19:59:28 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-07T18:55:12.619158"
+      "taranma_zamani": "2026-12-08T17:58:19.034012"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-07T18:55:12.619160"
+      "taranma_zamani": "2026-12-08T17:58:19.034014"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "张国清兼任上海市委书记 政治前途受瞩目",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/2026/12/08/cpc-zhang-guoqing-secretary-of-the-shanghai-municipal-committee-21st-national-congress/",
+          "ozet": "中国国务院副总理张国清兼任中共上海市委书记。新华社12月7日公布这项人事决定，距前任上海市委书记陈吉宁被通报接受调查13天。当天，中共中央组织部部长石泰峰在上海市领导干部会议上宣布这项决定，上海市长朱忠明表示将配合张国清工作。",
+          "yayin_tarihi": "Tue, 08 Dec 2026 09:52:38 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "全美多地游行集会要求严惩凶手 华裔厨师遇袭12天后北京首表态",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "台湾11月28日举行九合一地方选举。选举落幕后，三个民间团体12月4日公布信息操弄调查，发现有人冒充台湾民众发文，也有脸书专页先用宠物、旅游等内容吸引读者，再发布政治消息。部分账号的管理资料和广告出资记录指向中国。",
           "yayin_tarihi": "Fri, 04 Dec 2026 08:58:21 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "日本女大学生遭推落轨　中国留学生：理解日人愤怒，应严惩凶手 ",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/03/chinese-killing-japan/",
-          "ozet": "一名在日本语言学校念书的中国学生张雨轩，11月30日于东京JR马喰町月台上，涉嫌将19岁的簗濑遥（Haruka Yanase）推落铁轨，使她遭迎面而来的列车撞击致死。本案引爆日本民间激烈反华言论，也有政客及民众前往中国大使馆抗议。",
-          "yayin_tarihi": "Thu, 03 Dec 2026 15:48:22 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-07T18:55:12.619182"
+      "taranma_zamani": "2026-12-08T17:58:19.034019"
     }
   }
 }
