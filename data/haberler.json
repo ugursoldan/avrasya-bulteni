@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-08",
-  "olusturma_zamani": "2026-12-08T17:58:19.034180",
+  "olusturma_tarihi": "2026-12-09",
+  "olusturma_zamani": "2026-12-09T20:22:26.152518",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/anayasa-mahkemesinin-yeni-baskani-muhterem-ince-oldu-965931.html",
+          "ozet": "Anayasa Mahkemesi (AYM) Başkanlığı için yapılan seçimde 9 oy alan Muhterem İnce, Yüksek Mahkemenin yeni başkanı oldu.",
+          "yayin_tarihi": "Wed, 09 Dec 2026 10:21:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "ABD Kongresi'nden İsrail'e şok",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/dunya/abd-kongresinden-israile-sok-965918.html",
+          "ozet": "Katil Netanyanu’nun desteklediği ABD-İsrail savunma ortaklığını ilerletme planı ABD 2027 Savunma Bütçe yasa tasarısından çıkarıldı. Trump yönetimi ABD-İsrail savunma endüstrilerini entegre etmeyi ve istihbarat paylaşımını pekiştirmeyi öngören planı savunma yasasına eklemek istiyordu. Yasa için Netanyahu’nun ısrarcı olduğu biliniyordu.",
+          "yayin_tarihi": "Wed, 09 Dec 2026 08:01:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
           "kaynak": "www.trthaber.com",
@@ -28,126 +44,126 @@
           "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor.",
           "yayin_tarihi": "Tue, 08 Dec 2026 08:22:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Kabine yoğun gündemle toplandı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/kabine-yogun-gundemle-toplandi-965656.html",
-          "ozet": "Kabine, Cumhurbaşkanı Recep Tayyip Erdoğan'ın başkanlığında Beştepe'de toplandı. Toplantının öncelikli gündemi Terörsüz Türkiye ve bölge hedefi için atılan adımlar olacak. Bölgesel ve küresel gelişmeler ile fon meselesi kapsamında yürütülen çalışmalar da Kabinede ele alınacak.",
-          "yayin_tarihi": "Mon, 07 Dec 2026 05:02:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Kilyos'ta karaya oturan gemideki mürettebatın tamamı kurtarıldı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/kilyosta-karaya-oturan-gemideki-murettebatin-tamami-kurtarildi-965673.html",
-          "ozet": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle karaya oturan 115 metre uzunluğundaki Komorlar bayraklı kuru yük gemisinin 15 kişilik ekibi kurtarmak için süren çalışmalar sonucunda mürettebatın tamamı tahliye edildi.",
-          "yayin_tarihi": "Mon, 07 Dec 2026 09:48:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-08T17:58:19.033962"
+      "taranma_zamani": "2026-12-09T20:22:26.152277"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+          "ozet": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+          "yayin_tarihi": "Wed, 09 Dec 2026 12:17:18 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+          "ozet": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
+          "yayin_tarihi": "Wed, 09 Dec 2026 17:46:33 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+          "ozet": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+          "yayin_tarihi": "Wed, 09 Dec 2026 16:46:34 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
           "ozet": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 17:23:03 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Australian Arrested on Suspicion of Collecting Information for China",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-          "ozet": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 08:37:19 +0000",
+          "yayin_tarihi": "Wed, 09 Dec 2026 03:38:55 +0000",
           "dil": "İngilizce"
         },
         {
           "baslik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "ozet": "Federal prosecutors singled out Megaspeed in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 17:51:44 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "How A.I. Is Transforming Schools in China",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
-          "ozet": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 11:26:16 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "The Deadly Business of Fishing in Yemen",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-          "ozet": "Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 16:17:42 +0000",
+          "ozet": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+          "yayin_tarihi": "Wed, 09 Dec 2026 13:54:25 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-08T17:58:19.033985"
+      "taranma_zamani": "2026-12-09T20:22:26.152295"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russia concerned over Japan’s pullback from nuclear arms obligations — Shoigu",
+          "baslik": "Russia’s national swimming coach lauds team for great showing in China",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2231501",
-          "ozet": "The Russian Security Council secretary added that Russia \"will naturally develop and take appropriate steps in the event of additional new threats\"",
-          "yayin_tarihi": "Tue, 08 Dec 2026 20:53:55 +0300",
+          "url": "https://tass.com/sports/2232161",
+          "ozet": "The team can't be complacent, and has to get better, Andrey Shishin said",
+          "yayin_tarihi": "Wed, 09 Dec 2026 22:42:32 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian economy maintains steady growth in October-November — Central Bank analysts",
+          "baslik": "Ukraine would not exist without Washington’s support — top US diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2231489",
-          "ozet": "The production of investment goods has been rising in recent months, pointing to investments' return to sustainable growth over a horizon of several quarters",
-          "yayin_tarihi": "Tue, 08 Dec 2026 20:23:13 +0300",
+          "url": "https://tass.com/world/2232159",
+          "ozet": "The United States has provided more assistance to Ukraine than any country in the world, US Secretary of State Marco Rubio said",
+          "yayin_tarihi": "Wed, 09 Dec 2026 22:37:47 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "US expert calls on Trump to state openly that Ukraine has no future in NATO",
+          "baslik": "FBI chief visited Russia on December 6 — media",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2231487",
-          "ozet": "Jeffrey Sachs believes that the United States still has a preeminent role in this to end the conflict and to return to the idea of indivisible security",
-          "yayin_tarihi": "Tue, 08 Dec 2026 20:20:05 +0300",
+          "url": "https://tass.com/world/2232147",
+          "ozet": "According to the report, Kash Patel particularly met with Alexander Bortnikov, director of Russia’s Federal Security Service",
+          "yayin_tarihi": "Wed, 09 Dec 2026 21:25:52 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russians buy less gold this year compared to last — Federal Assay Chamber",
+          "baslik": "West’s plans to deploy military in Ukraine become more tangible — diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2231483",
-          "ozet": "Russians purchased 12.5 tons of gold bullion in January-October 2026",
-          "yayin_tarihi": "Tue, 08 Dec 2026 20:05:10 +0300",
+          "url": "https://tass.com/politics/2232139",
+          "ozet": "According to Yulia Zhdanova, the plenary session of the European Parliament in Strasbourg has once again focused on the expansion of the mandate of the EU mission to provide military assistance to Ukraine",
+          "yayin_tarihi": "Wed, 09 Dec 2026 21:10:49 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Professor Sachs urges Europe to publicly respond to Russia’s security proposals",
+          "baslik": "Any French personnel operating in Ukraine become legitimate targets — Russian diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2231481",
-          "ozet": "Russia’s position is strong because Russia’s proposal is actually for peace, Jeffrey Sachs said",
-          "yayin_tarihi": "Tue, 08 Dec 2026 19:59:28 +0300",
+          "url": "https://tass.com/politics/2232133",
+          "ozet": "Yulia Zhdanova referred to French media reports that the country’s military personnel were present in Ukraine as part of the so-called Mission Volia",
+          "yayin_tarihi": "Wed, 09 Dec 2026 21:05:39 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-08T17:58:19.034012"
+      "taranma_zamani": "2026-12-09T20:22:26.152324"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-08T17:58:19.034014"
+      "taranma_zamani": "2026-12-09T20:22:26.152326"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "美英日13国批中共跨境镇压 民运人士：对新西兰没跟进谴责很失望",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/podcasts/yataibaodao/2026/12/09/13-nation-criticize-ccp-transnational-repression/",
+          "ozet": "美国、日本、英国等13国12月5日发布联合声明，称对中国侵犯与践踏人权，以及跨国镇压手段日益恶化表达关切。",
+          "yayin_tarihi": "Wed, 09 Dec 2026 11:18:54 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "美国起诉中国籍商人 指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/09/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technology-to-china/",
+          "ozet": "美国司法部12月8日指控一名中国籍商人与新加坡云服务公司Megaspeed合作，将搭载英伟达（Nvidia）技术的计算机服务器转运至中国，涉嫌违反美国出口管制法规。",
+          "yayin_tarihi": "Wed, 09 Dec 2026 09:42:19 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "张国清兼任上海市委书记 政治前途受瞩目",
           "kaynak": "www.rfa.org",
@@ -171,25 +187,9 @@
           "ozet": "德国外长瓦德富尔12月7日访问中国，他将在北京与中国外长王毅举行第九轮中德外交与安全战略对话。此前，德国驻台代表表示“台湾有事也是欧洲有事”，中国驻德国使馆随后表示，已就有关言论向德方提出严正抗议。",
           "yayin_tarihi": "Mon, 07 Dec 2026 07:57:51 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "新疆作家之子称父获刑七年半 赴挪威求庇护",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/shehui/shaoshuminzu/2026/12/06/china-xinjiang-kazakh-muslim-political-asylum/",
-          "ozet": "新疆哈萨克族作家杰恩斯·热斯汉的儿子那尔泰约在11月20日接到中国境内亲属转来的消息。一名律师口头告知亲属，杰恩斯被判刑七年六个月。家属至今没收到判决书，也不知道哪家法院在何时宣判、判的是什么罪。",
-          "yayin_tarihi": "Sun, 06 Dec 2026 05:50:25 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "AI假账号、政治迷因、广告投放 中国介入台湾地方选举多管齐下",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/04/china-information-manipulation-in-taiwan-nine-in-one-local-election/",
-          "ozet": "台湾11月28日举行九合一地方选举。选举落幕后，三个民间团体12月4日公布信息操弄调查，发现有人冒充台湾民众发文，也有脸书专页先用宠物、旅游等内容吸引读者，再发布政治消息。部分账号的管理资料和广告出资记录指向中国。",
-          "yayin_tarihi": "Fri, 04 Dec 2026 08:58:21 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-08T17:58:19.034019"
+      "taranma_zamani": "2026-12-09T20:22:26.152490"
     }
   }
 }
