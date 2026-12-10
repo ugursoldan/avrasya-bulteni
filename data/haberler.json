@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-09",
-  "olusturma_zamani": "2026-12-09T20:22:26.152518",
+  "olusturma_tarihi": "2026-12-10",
+  "olusturma_zamani": "2026-12-10T22:15:31.158756",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "4 Türk fizikçi dünya listesinde ilk 100'e girdi",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/bilim-teknoloji/4-turk-fizikci-dunya-listesinde-ilk-100e-girdi-966097.html",
+          "ozet": "Yükseköğretim Kurulu (YÖK), AD Scientific Index 2027 tarafından hazırlanan \"World's Top 100 Women Scientists 2027\" listesinde Türkiye'den 4 kadın fizikçinin ilk 100'e girdiğini açıkladı.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 13:47:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "İBB soruşturmasında Murat Gülibrahimoğlu için kırmızı bülten talebi",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/ibb-sorusturmasinda-murat-gulibrahimoglu-icin-kirmizi-bulten-talebi-966086.html",
+          "ozet": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen İBB soruşturması dosyası kapsamında, 41,6 milyar liralık kripto para iddiasının yanı sıra şüpheli Murat Gülibrahimoğlu hakkında kırmızı bülten talebinde bulunuldu.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 12:09:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
           "kaynak": "www.trthaber.com",
@@ -28,126 +44,118 @@
           "ozet": "AK Parti Şanlıurfa Milletvekili ve eski Adalet Bakanı Bekir Bozdağ 61 yaşında hayatını kaybetti. Bozdağ için yarın saat 11.00’de önce TBMM’de daha sonra Ahmet Hamdi Akseki Camii’nde cenaze töreni düzenlenecek.",
           "yayin_tarihi": "Tue, 08 Dec 2026 08:18:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Asgari ücret için ilk toplantı yarın: Tüm taraflara davet gönderdik",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-icin-ilk-toplanti-yarin-tum-taraflara-davet-gonderdik-965790.html",
-          "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu toplantısı için tüm taraflara yazılı davet gönderildiğini, sosyal diyalog sürecinin gerçekleştirileceğine inandığını söyledi.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 11:00:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Gözler Merkez Bankası'nın faiz kararında olacak",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/gozler-merkez-bankasinin-faiz-kararinda-olacak-965775.html",
-          "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 08:22:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-09T20:22:26.152277"
+      "taranma_zamani": "2026-12-10T22:15:31.158678"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+          "baslik": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-          "ozet": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
-          "yayin_tarihi": "Wed, 09 Dec 2026 12:17:18 +0000",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+          "ozet": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 20:40:48 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+          "baslik": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
-          "ozet": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
-          "yayin_tarihi": "Wed, 09 Dec 2026 17:46:33 +0000",
+          "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+          "ozet": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 12:35:38 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+          "baslik": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-          "ozet": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
-          "yayin_tarihi": "Wed, 09 Dec 2026 16:46:34 +0000",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+          "ozet": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 16:43:10 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+          "baslik": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-          "ozet": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
-          "yayin_tarihi": "Wed, 09 Dec 2026 03:38:55 +0000",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+          "ozet": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 16:58:00 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "baslik": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "ozet": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
-          "yayin_tarihi": "Wed, 09 Dec 2026 13:54:25 +0000",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+          "ozet": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 19:22:50 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-09T20:22:26.152295"
+      "taranma_zamani": "2026-12-10T22:15:31.158700"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russia’s national swimming coach lauds team for great showing in China",
+          "baslik": "This year has shown how quickly oil market can shift into deficit — Novak",
           "kaynak": "tass.com",
-          "url": "https://tass.com/sports/2232161",
-          "ozet": "The team can't be complacent, and has to get better, Andrey Shishin said",
-          "yayin_tarihi": "Wed, 09 Dec 2026 22:42:32 +0300",
+          "url": "https://tass.com/politics/2233321",
+          "ozet": "Russian Deputy Prime Minister Alexander Novak emphasized that the existence of a coordination mechanism makes it possible to limit the duration of such imbalances and reduce the risks of them intensifying further",
+          "yayin_tarihi": "Fri, 11 Dec 2026 00:40:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukraine would not exist without Washington’s support — top US diplomat",
+          "baslik": "Russian LNG plant modules could be delivered to Alaska by sea in a month — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2232159",
-          "ozet": "The United States has provided more assistance to Ukraine than any country in the world, US Secretary of State Marco Rubio said",
-          "yayin_tarihi": "Wed, 09 Dec 2026 22:37:47 +0300",
+          "url": "https://tass.com/economy/2233287",
+          "ozet": "According to the expert and member of the Expert Council of the Arctic Development Project Office Alexey Fadeyev, Russia already has experience in transporting LNG plant process train modules by sea from the Murmansk Region to the Gydan Peninsula",
+          "yayin_tarihi": "Thu, 10 Dec 2026 23:24:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "FBI chief visited Russia on December 6 — media",
+          "baslik": "Countries who violate Russian athletes’ rights can't be allowed to host events",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2232147",
-          "ozet": "According to the report, Kash Patel particularly met with Alexander Bortnikov, director of Russia’s Federal Security Service",
-          "yayin_tarihi": "Wed, 09 Dec 2026 21:25:52 +0300",
+          "url": "https://tass.com/sports/2233285",
+          "ozet": "Earlier in the day, Russian President Vladimir Putin suggested speaking at his year-end conference that that International Olympic Committee should relocate sports tournaments from countries that do not allow Russian athletes to participate",
+          "yayin_tarihi": "Thu, 10 Dec 2026 23:23:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "West’s plans to deploy military in Ukraine become more tangible — diplomat",
+          "baslik": "Arctic climate could reduce data center operating costs by up to 40% — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2232139",
-          "ozet": "According to Yulia Zhdanova, the plenary session of the European Parliament in Strasbourg has once again focused on the expansion of the mandate of the EU mission to provide military assistance to Ukraine",
-          "yayin_tarihi": "Wed, 09 Dec 2026 21:10:49 +0300",
+          "url": "https://tass.com/economy/2233283",
+          "ozet": "Overall costs are reduced by approximately 30-40%, associate professor at the Russian Presidential Academy of National Economy and Public Administration Alexander Vorotnikov said",
+          "yayin_tarihi": "Thu, 10 Dec 2026 23:22:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Any French personnel operating in Ukraine become legitimate targets — Russian diplomat",
+          "baslik": "Iran receives assurances that there are no threats from Iraqi Kurdistan — top diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2232133",
-          "ozet": "Yulia Zhdanova referred to French media reports that the country’s military personnel were present in Ukraine as part of the so-called Mission Volia",
-          "yayin_tarihi": "Wed, 09 Dec 2026 21:05:39 +0300",
+          "url": "https://tass.com/world/2233281",
+          "ozet": "Iranian Foreign Minister Abbas Araghchi stressed that Tehran is committed to preserving the neighboring country’s unity and territorial integrity and stands for settling any disputes through dialogue",
+          "yayin_tarihi": "Thu, 10 Dec 2026 23:20:00 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-09T20:22:26.152324"
+      "taranma_zamani": "2026-12-10T22:15:31.158724"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-09T20:22:26.152326"
+      "taranma_zamani": "2026-12-10T22:15:31.158726"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "李卓人阮晓寰在狱中获民主奖",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/10/china-dissidents-hong-kong-lee-cheuk-yan-ruan-xiaohuan-democracy-award/",
+          "ozet": "香港支联会前主席李卓人与中国大陆独立博主“编程随想”阮晓寰，获中国民主教育基金会第40届“杰出民主人士奖”。颁奖典礼12月6日在美国旧金山举行。两人均被判刑七年，目前仍在狱中服刑，分别由陈国禧和李亚辉代为领奖。",
+          "yayin_tarihi": "Thu, 10 Dec 2026 02:58:34 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "美英日13国批中共跨境镇压 民运人士：对新西兰没跟进谴责很失望",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "12月5日，美国纽约、旧金山、芝加哥等地大批民众举行游行及烛光悼念集会，要求严惩涉嫌在地铁内围殴致死42岁中国籍厨师梁杰财的三名青少年。案发12天后，中国外交部于12月7日首次公开回应，证实中国驻纽约总领馆已就此案向美方提出交涉。",
           "yayin_tarihi": "Mon, 07 Dec 2026 17:16:32 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "中德外长北京对话 台海议题受关注",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/07/chinese-and-german-foreign-ministers-wang-yi-situation-regarding-taiwan/",
-          "ozet": "德国外长瓦德富尔12月7日访问中国，他将在北京与中国外长王毅举行第九轮中德外交与安全战略对话。此前，德国驻台代表表示“台湾有事也是欧洲有事”，中国驻德国使馆随后表示，已就有关言论向德方提出严正抗议。",
-          "yayin_tarihi": "Mon, 07 Dec 2026 07:57:51 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-09T20:22:26.152490"
+      "taranma_zamani": "2026-12-10T22:15:31.158735"
     }
   }
 }
