@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-10",
-  "olusturma_zamani": "2026-12-10T22:15:31.158756",
+  "olusturma_tarihi": "2026-12-11",
+  "olusturma_zamani": "2026-12-11T23:07:51.166339",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Oto servisleri araç içi kamerayı kapatabilir mi?",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/oto-servisleri-arac-ici-kamerayi-kapatabilir-mi-966197.html",
+          "ozet": "Son dönemlerde özellikle oto servislerinde araç içi kameraya yansıyan usulsüzlükler ‘benim de başıma benzeri gelir mi?’ tedirginliğine yol açıyor. Öte yandan kimi oto servisleri tamir için gelen araçta bulunan kamerayı devre dışı bırakmaya başladı. Bunun hukuk dışı olduğunu söyleyen uzmanlar müşterin önemli hakları olduğu bilgisini paylaşıyor.",
+          "yayin_tarihi": "Fri, 11 Dec 2026 10:30:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "4 Türk fizikçi dünya listesinde ilk 100'e girdi",
           "kaynak": "www.trthaber.com",
@@ -36,118 +44,126 @@
           "ozet": "Katil Netanyanu’nun desteklediği ABD-İsrail savunma ortaklığını ilerletme planı ABD 2027 Savunma Bütçe yasa tasarısından çıkarıldı. Trump yönetimi ABD-İsrail savunma endüstrilerini entegre etmeyi ve istihbarat paylaşımını pekiştirmeyi öngören planı savunma yasasına eklemek istiyordu. Yasa için Netanyahu’nun ısrarcı olduğu biliniyordu.",
           "yayin_tarihi": "Wed, 09 Dec 2026 08:01:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-965772.html",
-          "ozet": "AK Parti Şanlıurfa Milletvekili ve eski Adalet Bakanı Bekir Bozdağ 61 yaşında hayatını kaybetti. Bozdağ için yarın saat 11.00’de önce TBMM’de daha sonra Ahmet Hamdi Akseki Camii’nde cenaze töreni düzenlenecek.",
-          "yayin_tarihi": "Tue, 08 Dec 2026 08:18:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-10T22:15:31.158678"
+      "taranma_zamani": "2026-12-11T23:07:51.166085"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+          "baslik": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-          "ozet": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
-          "yayin_tarihi": "Thu, 10 Dec 2026 20:40:48 +0000",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+          "ozet": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+          "yayin_tarihi": "Fri, 11 Dec 2026 21:05:26 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+          "baslik": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-          "ozet": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-          "yayin_tarihi": "Thu, 10 Dec 2026 12:35:38 +0000",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+          "ozet": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
+          "yayin_tarihi": "Fri, 11 Dec 2026 18:52:52 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+          "baslik": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
-          "ozet": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
-          "yayin_tarihi": "Thu, 10 Dec 2026 16:43:10 +0000",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+          "ozet": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
+          "yayin_tarihi": "Fri, 11 Dec 2026 10:14:19 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+          "baslik": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-          "ozet": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
-          "yayin_tarihi": "Thu, 10 Dec 2026 16:58:00 +0000",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+          "ozet": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+          "yayin_tarihi": "Fri, 11 Dec 2026 07:48:07 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
+          "baslik": "Anarchy in the U.K. … and Everywhere Else",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-          "ozet": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
-          "yayin_tarihi": "Thu, 10 Dec 2026 19:22:50 +0000",
+          "url": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
+          "ozet": "Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.",
+          "yayin_tarihi": "Fri, 11 Dec 2026 12:22:28 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-10T22:15:31.158700"
+      "taranma_zamani": "2026-12-11T23:07:51.166126"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "This year has shown how quickly oil market can shift into deficit — Novak",
+          "baslik": "Europe offers no peace initiatives on Ukraine, Russian envoy says",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2233321",
-          "ozet": "Russian Deputy Prime Minister Alexander Novak emphasized that the existence of a coordination mechanism makes it possible to limit the duration of such imbalances and reduce the risks of them intensifying further",
-          "yayin_tarihi": "Fri, 11 Dec 2026 00:40:01 +0300",
+          "url": "https://tass.com/politics/2233973",
+          "ozet": "Russian Ambassador to Germany Sergey Nechayev also added that European countries continue to issue demands and ultimatums to Russia",
+          "yayin_tarihi": "Sat, 12 Dec 2026 01:33:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian LNG plant modules could be delivered to Alaska by sea in a month — expert",
+          "baslik": "Presidential envoy stresses importance of continued Russia-US dialogue for global security",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2233287",
-          "ozet": "According to the expert and member of the Expert Council of the Arctic Development Project Office Alexey Fadeyev, Russia already has experience in transporting LNG plant process train modules by sea from the Murmansk Region to the Gydan Peninsula",
-          "yayin_tarihi": "Thu, 10 Dec 2026 23:24:01 +0300",
+          "url": "https://tass.com/politics/2233969",
+          "ozet": "Kirill Dmitriev was commenting on a post by US President Donald Trump, who said that he and Russian President Vladimir Putin had agreed on a ceasefire in Ukraine from December 31, 2026, to January 2, 2027, and from January 6 to 8, 2027",
+          "yayin_tarihi": "Sat, 12 Dec 2026 01:06:38 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Countries who violate Russian athletes’ rights can't be allowed to host events",
+          "baslik": "Russian presidential envoy hails proposed holiday ceasefire, prisoner swap",
           "kaynak": "tass.com",
-          "url": "https://tass.com/sports/2233285",
-          "ozet": "Earlier in the day, Russian President Vladimir Putin suggested speaking at his year-end conference that that International Olympic Committee should relocate sports tournaments from countries that do not allow Russian athletes to participate",
-          "yayin_tarihi": "Thu, 10 Dec 2026 23:23:00 +0300",
+          "url": "https://tass.com/politics/2233967",
+          "ozet": "Kirill Dmitriev described the proposed Christmas and New Year ceasefire and a large-scale prisoner exchange between Russia and Ukraine as \"major humanitarian breakthroughs\"",
+          "yayin_tarihi": "Sat, 12 Dec 2026 00:57:52 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Arctic climate could reduce data center operating costs by up to 40% — expert",
+          "baslik": "Zelensky says Ukraine supports ceasefire proposals discussed by Putin, Trump",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2233283",
-          "ozet": "Overall costs are reduced by approximately 30-40%, associate professor at the Russian Presidential Academy of National Economy and Public Administration Alexander Vorotnikov said",
-          "yayin_tarihi": "Thu, 10 Dec 2026 23:22:00 +0300",
+          "url": "https://tass.com/world/2233965",
+          "ozet": "Vladimir Zelensky said the discussions covered three possible ceasefire periods: December 24-26 and December 31, 2026-January 2, 2027, as well as January 6-8, 2027",
+          "yayin_tarihi": "Sat, 12 Dec 2026 00:41:51 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Iran receives assurances that there are no threats from Iraqi Kurdistan — top diplomat",
+          "baslik": "Unlike European leaders, Trump wants to resolve conflict in Ukraine — Medvedev",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2233281",
-          "ozet": "Iranian Foreign Minister Abbas Araghchi stressed that Tehran is committed to preserving the neighboring country’s unity and territorial integrity and stands for settling any disputes through dialogue",
-          "yayin_tarihi": "Thu, 10 Dec 2026 23:20:00 +0300",
+          "url": "https://tass.com/politics/2233959",
+          "ozet": "Deputy Chairman of the Security Council Dmitry Medvedev pointed out that the role of the United States in resolving the Ukrainian conflict is generally constructive",
+          "yayin_tarihi": "Fri, 11 Dec 2026 23:47:00 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-10T22:15:31.158724"
+      "taranma_zamani": "2026-12-11T23:07:51.166151"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-10T22:15:31.158726"
+      "taranma_zamani": "2026-12-11T23:07:51.166153"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "书市寒冬  一本台湾小说在中国起风",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2026/12/11/book-literature-taiwan-china/",
+          "ozet": "今年的书市很冷，摘下国际布克的《台湾漫游录》却在国际出版市场一波波浪，中国也迅速起风。中国读者看完后想在豆瓣“标记”，却发现这本书的条目莫名消失。",
+          "yayin_tarihi": "Fri, 11 Dec 2026 10:28:05 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "美警告中国不断扩大的武器库 对区域稳定构成“不断演变的挑战”",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/11/us-warns-chinas-expanding-arsenal-poses-evolving-challenge-to-stability/",
+          "ozet": "美国太平洋司令部周五表示，中国正在发展的先进武器系统，“对美国国家安全及区域稳定构成不断演变的挑战”。而就在本周一，美国空军准将泰德．克拉克（Tad Clark）和其他美军现役军官一同出席了珠海航展开幕。",
+          "yayin_tarihi": "Fri, 11 Dec 2026 08:13:51 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "李卓人阮晓寰在狱中获民主奖",
           "kaynak": "www.rfa.org",
@@ -171,25 +187,9 @@
           "ozet": "美国司法部12月8日指控一名中国籍商人与新加坡云服务公司Megaspeed合作，将搭载英伟达（Nvidia）技术的计算机服务器转运至中国，涉嫌违反美国出口管制法规。",
           "yayin_tarihi": "Wed, 09 Dec 2026 09:42:19 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "张国清兼任上海市委书记 政治前途受瞩目",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/2026/12/08/cpc-zhang-guoqing-secretary-of-the-shanghai-municipal-committee-21st-national-congress/",
-          "ozet": "中国国务院副总理张国清兼任中共上海市委书记。新华社12月7日公布这项人事决定，距前任上海市委书记陈吉宁被通报接受调查13天。当天，中共中央组织部部长石泰峰在上海市领导干部会议上宣布这项决定，上海市长朱忠明表示将配合张国清工作。",
-          "yayin_tarihi": "Tue, 08 Dec 2026 09:52:38 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "全美多地游行集会要求严惩凶手 华裔厨师遇袭12天后北京首表态",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/07/us-protests-chinese-american-chef-attack-beijing-response/",
-          "ozet": "12月5日，美国纽约、旧金山、芝加哥等地大批民众举行游行及烛光悼念集会，要求严惩涉嫌在地铁内围殴致死42岁中国籍厨师梁杰财的三名青少年。案发12天后，中国外交部于12月7日首次公开回应，证实中国驻纽约总领馆已就此案向美方提出交涉。",
-          "yayin_tarihi": "Mon, 07 Dec 2026 17:16:32 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-10T22:15:31.158735"
+      "taranma_zamani": "2026-12-11T23:07:51.166314"
     }
   }
 }
