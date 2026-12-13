@@ -1,26 +1,10 @@
 {
-  "olusturma_tarihi": "2026-12-12",
-  "olusturma_zamani": "2026-12-12T21:53:41.943218",
+  "olusturma_tarihi": "2026-12-13",
+  "olusturma_zamani": "2026-12-13T21:10:37.442172",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
-        {
-          "baslik": "Çağla Tuğaltay cinayetinde 2 tutuklama",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/cagla-tugaltay-cinayetinde-2-tutuklama-966368.html",
-          "ozet": "Çağla Tuğaltay cinayetiyle ilgili adliyeye sevk edilen şüphelilerden 2'si tutuklandı, 5'i için adli kontrol tedbiri uygulandı.",
-          "yayin_tarihi": "Sat, 12 Dec 2026 19:33:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Meteoroloji'den 30 il için sarı kodlu uyarı verildi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/meteorolojiden-30-il-icin-sari-kodlu-uyari-verildi-966370.html",
-          "ozet": "İçişleri Bakanı Mustafa Çiftçi, \"Vatandaşlarımızın meteorolojik bilgilendirmeleri takip etmelerini, yetkili merciler tarafından yapılan uyarıları dikkate almalarını, alınan tedbirlere uymalarını önemle hatırlatıyoruz.\" ifadesini kullandı.",
-          "yayin_tarihi": "Sat, 12 Dec 2026 20:18:00 +0300",
-          "dil": "Türkçe"
-        },
         {
           "baslik": "18 il için sarı uyarı: Sağanak ve kar yağışına dikkat",
           "kaynak": "www.trthaber.com",
@@ -44,19 +28,51 @@
           "ozet": "Yükseköğretim Kurulu (YÖK), AD Scientific Index 2027 tarafından hazırlanan \"World's Top 100 Women Scientists 2027\" listesinde Türkiye'den 4 kadın fizikçinin ilk 100'e girdiğini açıkladı.",
           "yayin_tarihi": "Thu, 10 Dec 2026 13:47:00 +0300",
           "dil": "Türkçe"
+        },
+        {
+          "baslik": "İBB soruşturmasında Murat Gülibrahimoğlu için kırmızı bülten talebi",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/ibb-sorusturmasinda-murat-gulibrahimoglu-icin-kirmizi-bulten-talebi-966086.html",
+          "ozet": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen İBB soruşturması dosyası kapsamında, 41,6 milyar liralık kripto para iddiasının yanı sıra şüpheli Murat Gülibrahimoğlu hakkında kırmızı bülten talebinde bulunuldu.",
+          "yayin_tarihi": "Thu, 10 Dec 2026 12:09:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/anayasa-mahkemesinin-yeni-baskani-muhterem-ince-oldu-965931.html",
+          "ozet": "Anayasa Mahkemesi (AYM) Başkanlığı için yapılan seçimde 9 oy alan Muhterem İnce, Yüksek Mahkemenin yeni başkanı oldu.",
+          "yayin_tarihi": "Wed, 09 Dec 2026 10:21:00 +0300",
+          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-12T21:53:41.943154"
+      "taranma_zamani": "2026-12-13T21:10:37.441980"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+          "ozet": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
+          "yayin_tarihi": "Sun, 13 Dec 2026 12:24:11 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
           "ozet": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
-          "yayin_tarihi": "Sat, 12 Dec 2026 13:38:58 +0000",
+          "yayin_tarihi": "Sun, 13 Dec 2026 11:03:41 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+          "ozet": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+          "yayin_tarihi": "Sun, 13 Dec 2026 20:07:05 +0000",
           "dil": "İngilizce"
         },
         {
@@ -74,80 +90,72 @@
           "ozet": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
           "yayin_tarihi": "Sat, 12 Dec 2026 10:01:38 +0000",
           "dil": "İngilizce"
-        },
-        {
-          "baslik": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-          "ozet": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
-          "yayin_tarihi": "Fri, 11 Dec 2026 21:05:26 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-          "ozet": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
-          "yayin_tarihi": "Fri, 11 Dec 2026 18:52:53 +0000",
-          "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-12T21:53:41.943171"
+      "taranma_zamani": "2026-12-13T21:10:37.442001"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "TASS receives special Runet Award for its project devoted to first man in space",
+          "baslik": "Iran shoots down another US MQ-1 drone near Strait of Hormuz",
           "kaynak": "tass.com",
-          "url": "https://tass.com/society/2234151",
-          "ozet": "The Runet Award has been presented annually since 2004 to celebrate the most outstanding companies, projects, and mobile applications in the Russian-language segment of the Internet",
-          "yayin_tarihi": "Sun, 13 Dec 2026 00:07:35 +0300",
+          "url": "https://tass.com/world/2234335",
+          "ozet": "According to a statement by the IRGC, this was the 21st US MQ-1 reconnaissance and attack drone destroyed by the Iranian army",
+          "yayin_tarihi": "Mon, 14 Dec 2026 00:05:27 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian Film Festival in Paris is important diplomatic event, says Russian embassy",
+          "baslik": "Five oil tankers strike mines in Strait of Hormuz during day — IRGC",
           "kaynak": "tass.com",
-          "url": "https://tass.com/society/2234149",
-          "ozet": "Charge d'Affaires in France Alexander Zezyulin added that the festival aims to uplift spirits ahead of Christmas and New Year",
-          "yayin_tarihi": "Sat, 12 Dec 2026 23:47:24 +0300",
+          "url": "https://tass.com/world/2234329",
+          "ozet": "The Iranian military reiterated that the entire Strait of Hormuz is controlled by the IRGC Navy",
+          "yayin_tarihi": "Sun, 13 Dec 2026 23:26:06 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Initiative for New Year truce confirms Russia’s readiness to end conflict — expert",
+          "baslik": "Three Turkish ships bound to Russia attacked by drones in Black Sea in past week",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2234147",
-          "ozet": "Dieter Reinisch added that \"even if it is only for a short term,\" the initiative should be welcomed from a humanitarian perspective",
-          "yayin_tarihi": "Sat, 12 Dec 2026 23:22:59 +0300",
+          "url": "https://tass.com/emergencies/2234319",
+          "ozet": "Three Mira crew members, Azeri citizens, received minor injuries",
+          "yayin_tarihi": "Sun, 13 Dec 2026 22:05:35 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Dmitriev to participate in G20 summit events as part of Russian delegation",
+          "baslik": "IRGC says they seized another US MMGM-170 drone",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2234143",
-          "ozet": "It will be led by Foreign Minister Sergey Lavrov",
-          "yayin_tarihi": "Sat, 12 Dec 2026 22:28:42 +0300",
+          "url": "https://tass.com/world/2234313",
+          "ozet": "The IRGC pledged that the Iranian military will continue ensuring security in Iran’s airspace and territorial waters",
+          "yayin_tarihi": "Sun, 13 Dec 2026 21:21:52 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian ambassador does not rule out Moldova could be drawn into conflict with Russia",
+          "baslik": "USAID planned to reduce Russian-language content’s share in Kyrgyzstan — GFCN",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2234141",
-          "ozet": "Oleg Ozerov commented on a statement from the diplomatic mission that warned of the risk of provocations",
-          "yayin_tarihi": "Sat, 12 Dec 2026 22:21:25 +0300",
+          "url": "https://tass.com/world/2234311",
+          "ozet": "According to the GFCN, the new program was preceded by the Media-K Interview program that had been effective from October 2017 through September 2022",
+          "yayin_tarihi": "Sun, 13 Dec 2026 21:13:43 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-12T21:53:41.943183"
+      "taranma_zamani": "2026-12-13T21:10:37.442019"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-12T21:53:41.943184"
+      "taranma_zamani": "2026-12-13T21:10:37.442020"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "习近平再赴美　特习热络美中互疑 ",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/13/china-us-xi-jinping-trump-leaders-summit-g20-summit/",
+          "ozet": "中国国家主席习近平本周日（12月13日）将启程前往美国佛罗里达州迈阿密，出席二十国集团（G20）领导人峰会。美国白宫星期六宣布，总统特朗普将于15日晚设宴款待习近平，但预计此次会面不会宣布重大成果。",
+          "yayin_tarihi": "Sun, 13 Dec 2026 11:28:44 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "书市寒冬  一本台湾小说在中国起风",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "美国、日本、英国等13国12月5日发布联合声明，称对中国侵犯与践踏人权，以及跨国镇压手段日益恶化表达关切。",
           "yayin_tarihi": "Wed, 09 Dec 2026 11:18:54 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "美国起诉中国籍商人 指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/09/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technology-to-china/",
-          "ozet": "美国司法部12月8日指控一名中国籍商人与新加坡云服务公司Megaspeed合作，将搭载英伟达（Nvidia）技术的计算机服务器转运至中国，涉嫌违反美国出口管制法规。",
-          "yayin_tarihi": "Wed, 09 Dec 2026 09:42:19 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-12T21:53:41.943190"
+      "taranma_zamani": "2026-12-13T21:10:37.442027"
     }
   }
 }
