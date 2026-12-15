@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-13",
-  "olusturma_zamani": "2026-12-13T21:10:37.442172",
+  "olusturma_tarihi": "2026-12-15",
+  "olusturma_zamani": "2026-12-15T01:09:57.968747",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Cumhurbaşkanı Erdoğan: Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-belirsizliklere-ragmen-turkiye-ekonomisi-son-25-ceyrektir-buyumesini-surduruyor-966540.html",
+          "ozet": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi kapsamındaki Büyüme ve Deregülasyon Oturumu'nda yaptığı konuşmasında, \"Bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz\" dedi.",
+          "yayin_tarihi": "Mon, 14 Dec 2026 22:27:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Bakan Kurum: Deprem bölgesinde indirimli ödeme için süre uzatılıyor",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-kurum-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor-966530.html",
+          "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, \"Afetzede kardeşlerimizin talebi doğrultusunda indirimli ödemelerin süresini uzatmak için hazırladığımız kanun maddesini Meclis’e gönderdik, inşallah sizlerin de desteğiyle hayata geçireceğiz\" dedi.",
+          "yayin_tarihi": "Mon, 14 Dec 2026 19:55:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "18 il için sarı uyarı: Sağanak ve kar yağışına dikkat",
           "kaynak": "www.trthaber.com",
@@ -28,126 +44,142 @@
           "ozet": "Yükseköğretim Kurulu (YÖK), AD Scientific Index 2027 tarafından hazırlanan \"World's Top 100 Women Scientists 2027\" listesinde Türkiye'den 4 kadın fizikçinin ilk 100'e girdiğini açıkladı.",
           "yayin_tarihi": "Thu, 10 Dec 2026 13:47:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "İBB soruşturmasında Murat Gülibrahimoğlu için kırmızı bülten talebi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/ibb-sorusturmasinda-murat-gulibrahimoglu-icin-kirmizi-bulten-talebi-966086.html",
-          "ozet": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen İBB soruşturması dosyası kapsamında, 41,6 milyar liralık kripto para iddiasının yanı sıra şüpheli Murat Gülibrahimoğlu hakkında kırmızı bülten talebinde bulunuldu.",
-          "yayin_tarihi": "Thu, 10 Dec 2026 12:09:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/anayasa-mahkemesinin-yeni-baskani-muhterem-ince-oldu-965931.html",
-          "ozet": "Anayasa Mahkemesi (AYM) Başkanlığı için yapılan seçimde 9 oy alan Muhterem İnce, Yüksek Mahkemenin yeni başkanı oldu.",
-          "yayin_tarihi": "Wed, 09 Dec 2026 10:21:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-13T21:10:37.441980"
+      "taranma_zamani": "2026-12-15T01:09:57.968548"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+          "baslik": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-          "ozet": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
-          "yayin_tarihi": "Sun, 13 Dec 2026 12:24:11 +0000",
+          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+          "ozet": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+          "yayin_tarihi": "Tue, 15 Dec 2026 01:03:41 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+          "baslik": "Earthquake in Northwest China Kills at Least 62",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-          "ozet": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
-          "yayin_tarihi": "Sun, 13 Dec 2026 11:03:41 +0000",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+          "ozet": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+          "yayin_tarihi": "Mon, 14 Dec 2026 13:28:09 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
+          "baslik": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-          "ozet": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
-          "yayin_tarihi": "Sun, 13 Dec 2026 20:07:05 +0000",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+          "ozet": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+          "yayin_tarihi": "Mon, 14 Dec 2026 10:24:59 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+          "baslik": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-          "ozet": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-          "yayin_tarihi": "Sat, 12 Dec 2026 16:03:04 +0000",
+          "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+          "ozet": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+          "yayin_tarihi": "Tue, 15 Dec 2026 00:22:50 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+          "baslik": "Xi Warns Europe Not to Try to Cut China Out",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-          "ozet": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-          "yayin_tarihi": "Sat, 12 Dec 2026 10:01:38 +0000",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+          "ozet": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
+          "yayin_tarihi": "Mon, 14 Dec 2026 12:40:46 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-13T21:10:37.442001"
+      "taranma_zamani": "2026-12-15T01:09:57.968563"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Iran shoots down another US MQ-1 drone near Strait of Hormuz",
+          "baslik": "West ready for Ukraine peace talks with Russia on neutral ground — German chancellor",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2234335",
-          "ozet": "According to a statement by the IRGC, this was the 21st US MQ-1 reconnaissance and attack drone destroyed by the Iranian army",
-          "yayin_tarihi": "Mon, 14 Dec 2026 00:05:27 +0300",
+          "url": "https://tass.com/world/2235037",
+          "ozet": "Friedrich Merz also welcomed the prospect of a temporary halt to hostilities over the holidays, crediting US President Donald Trump with helping arrange it",
+          "yayin_tarihi": "Tue, 15 Dec 2026 01:40:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Five oil tankers strike mines in Strait of Hormuz during day — IRGC",
+          "baslik": "Kiev kills journalists as international officials turn a blind eye — diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2234329",
-          "ozet": "The Iranian military reiterated that the entire Strait of Hormuz is controlled by the IRGC Navy",
-          "yayin_tarihi": "Sun, 13 Dec 2026 23:26:06 +0300",
+          "url": "https://tass.com/politics/2235033",
+          "ozet": "According to the Russian Foreign Ministry Spokeswoman Maria Zakharova, the Kiev regime commits crimes against journalists with the tacit consent of international officials who are supposed to serve the cause of press freedom and the safety of media workers",
+          "yayin_tarihi": "Tue, 15 Dec 2026 00:53:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Three Turkish ships bound to Russia attacked by drones in Black Sea in past week",
+          "baslik": "Russia to keep memory of slain journalists alive at international forums — diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/emergencies/2234319",
-          "ozet": "Three Mira crew members, Azeri citizens, received minor injuries",
-          "yayin_tarihi": "Sun, 13 Dec 2026 22:05:35 +0300",
+          "url": "https://tass.com/politics/2235027",
+          "ozet": "On December 15, Russia commemorates media workers who died in the line of duty",
+          "yayin_tarihi": "Tue, 15 Dec 2026 00:16:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "IRGC says they seized another US MMGM-170 drone",
+          "baslik": "Work with Europe, Kiev’s legitimacy confirmation, Miami signal: Putin’s comment",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2234313",
-          "ozet": "The IRGC pledged that the Iranian military will continue ensuring security in Iran’s airspace and territorial waters",
-          "yayin_tarihi": "Sun, 13 Dec 2026 21:21:52 +0300",
+          "url": "https://tass.com/politics/2235025",
+          "ozet": "Russian President Vladimir Putin noted that the authorities in Kiev need to confirm their legitimacy, without which a peace treaty is impossible",
+          "yayin_tarihi": "Tue, 15 Dec 2026 00:02:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "USAID planned to reduce Russian-language content’s share in Kyrgyzstan — GFCN",
+          "baslik": "Iran calls on US to decide on its negotiator at talks — senior security official",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2234311",
-          "ozet": "According to the GFCN, the new program was preceded by the Media-K Interview program that had been effective from October 2017 through September 2022",
-          "yayin_tarihi": "Sun, 13 Dec 2026 21:13:43 +0300",
+          "url": "https://tass.com/world/2235023",
+          "ozet": "Mohsen Rezaei stressed that the Strait of Hormuz will remain closed and talks between Tehran and Washington will not resume until the latter implement’s Tehran’s conditions",
+          "yayin_tarihi": "Tue, 15 Dec 2026 00:00:41 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-13T21:10:37.442019"
+      "taranma_zamani": "2026-12-15T01:09:57.968581"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-13T21:10:37.442020"
+      "taranma_zamani": "2026-12-15T01:09:57.968583"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "G20开幕 特朗普提原油送中精炼  习近平将“民族伟大复兴”连接MAGA",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/14/g20-summit-trump-xijinping/",
+          "ozet": "二十国集团（G20）领导人峰会在美国迈阿密开幕。美国总统特朗普在首场全体会议上提议，希望将美国原油运往中国炼制。习近平发言时则将“中华民族的伟大复兴”与特朗普提出的“让美国再次伟大”连在一起。",
+          "yayin_tarihi": "Mon, 14 Dec 2026 22:01:34 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "美中元首会晤前夕 美参议员提“最严”对华AI芯片禁令",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/14/us-china-ai-chip-ban-hawley/",
+          "ozet": "美中元首即将举行会晤之际，美国密苏里州共和党联邦参议员乔什·霍利（Josh Hawley）周一（12月14日）提出法案，要求禁止向中国出口人工智能（AI）芯片，并将限制范围扩大至技术研发、数据中心服务及投资等领域。",
+          "yayin_tarihi": "Mon, 14 Dec 2026 21:19:31 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "G20登场前 习近平见欧盟领导人 分歧难解",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/14/g20-china-eu-us-relations-xi-jinping-trump-trade-war/",
+          "ozet": "中国国家主席习近平抵达美国迈阿密当天，会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。欧方在12月13日会后发表的联合声明中，要求解决中欧贸易失衡问题，并敦促双方在市场准入、公平竞争及供应链等方面尽快取得实际成果。",
+          "yayin_tarihi": "Mon, 14 Dec 2026 05:46:46 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "习近平抵达迈阿密出席G20下榻处成谜",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/14/g20-xijinping-miami/",
+          "ozet": "2026年二十国集团（G20）高峰会将在周一(14日)于美国佛罗里达州迈阿密开幕。中国国家主席习近平在周日（13日）抵达美国，但确实下榻的地点却讳莫如深。",
+          "yayin_tarihi": "Mon, 14 Dec 2026 03:52:43 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "习近平再赴美　特习热络美中互疑 ",
           "kaynak": "www.rfa.org",
@@ -155,41 +187,9 @@
           "ozet": "中国国家主席习近平本周日（12月13日）将启程前往美国佛罗里达州迈阿密，出席二十国集团（G20）领导人峰会。美国白宫星期六宣布，总统特朗普将于15日晚设宴款待习近平，但预计此次会面不会宣布重大成果。",
           "yayin_tarihi": "Sun, 13 Dec 2026 11:28:44 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "书市寒冬  一本台湾小说在中国起风",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2026/12/11/book-literature-taiwan-china/",
-          "ozet": "今年的书市很冷，摘下国际布克的《台湾漫游录》却在国际出版市场一波波浪，中国也迅速起风。中国读者看完后想在豆瓣“标记”，却发现这本书的条目莫名消失。",
-          "yayin_tarihi": "Fri, 11 Dec 2026 10:28:05 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "美警告中国不断扩大的武器库 对区域稳定构成“不断演变的挑战”",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/11/us-warns-chinas-expanding-arsenal-poses-evolving-challenge-to-stability/",
-          "ozet": "美国太平洋司令部周五表示，中国正在发展的先进武器系统，“对美国国家安全及区域稳定构成不断演变的挑战”。而就在本周一，美国空军准将泰德．克拉克（Tad Clark）和其他美军现役军官一同出席了珠海航展开幕。",
-          "yayin_tarihi": "Fri, 11 Dec 2026 08:13:51 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "李卓人阮晓寰在狱中获民主奖",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/10/china-dissidents-hong-kong-lee-cheuk-yan-ruan-xiaohuan-democracy-award/",
-          "ozet": "香港支联会前主席李卓人与中国大陆独立博主“编程随想”阮晓寰，获中国民主教育基金会第40届“杰出民主人士奖”。颁奖典礼12月6日在美国旧金山举行。两人均被判刑七年，目前仍在狱中服刑，分别由陈国禧和李亚辉代为领奖。",
-          "yayin_tarihi": "Thu, 10 Dec 2026 02:58:34 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "美英日13国批中共跨境镇压 民运人士：对新西兰没跟进谴责很失望",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/podcasts/yataibaodao/2026/12/09/13-nation-criticize-ccp-transnational-repression/",
-          "ozet": "美国、日本、英国等13国12月5日发布联合声明，称对中国侵犯与践踏人权，以及跨国镇压手段日益恶化表达关切。",
-          "yayin_tarihi": "Wed, 09 Dec 2026 11:18:54 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-13T21:10:37.442027"
+      "taranma_zamani": "2026-12-15T01:09:57.968610"
     }
   }
 }
