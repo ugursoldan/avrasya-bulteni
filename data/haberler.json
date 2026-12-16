@@ -1,16 +1,24 @@
 {
-  "olusturma_tarihi": "2026-12-15",
-  "olusturma_zamani": "2026-12-15T01:09:57.968747",
+  "olusturma_tarihi": "2026-12-16",
+  "olusturma_zamani": "2026-12-16T02:07:25.759333",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
         {
-          "baslik": "Cumhurbaşkanı Erdoğan: Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor",
+          "baslik": "Trump: F35ler ve F16lar gönderime hazır",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-belirsizliklere-ragmen-turkiye-ekonomisi-son-25-ceyrektir-buyumesini-surduruyor-966540.html",
-          "ozet": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi kapsamındaki Büyüme ve Deregülasyon Oturumu'nda yaptığı konuşmasında, \"Bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz\" dedi.",
-          "yayin_tarihi": "Mon, 14 Dec 2026 22:27:00 +0300",
+          "url": "https://www.trthaber.com/haber/dunya/trump-f-35ler-ve-f-16lar-gonderime-hazir-966667.html",
+          "ozet": "ABD Başkanı Donald Trump, Türkiye ile F-35 anlaşması için \"F-35'leriniz ve F-16'larınız tamamen hazır durumda. Tüm koşulları tam olarak karşılıyorsunuz, uçaklarınız hızlı bir şekilde teslim edilecek.\" dedi.",
+          "yayin_tarihi": "Tue, 15 Dec 2026 17:54:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Gazzeli Emel bebek tedavi için İstanbul'da",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/gazzeli-emel-bebek-tedavi-icin-istanbulda-966663.html",
+          "ozet": "Kafatasında sıvı birikmesi bulunan Gazzeli Emel Ebu Arar ve babası, Dışişleri ile Sağlık bakanlıklarının koordinasyonunda Ürdün üzerinden THY uçağıyla İstanbul'a ulaştı. Minik bebek, Başakşehir Çam Sakura Şehir Hastanesi'ne sevk edildi.",
+          "yayin_tarihi": "Tue, 15 Dec 2026 16:45:00 +0300",
           "dil": "Türkçe"
         },
         {
@@ -22,41 +30,49 @@
           "dil": "Türkçe"
         },
         {
+          "baslik": "Cumhurbaşkanı Erdoğan: Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-belirsizliklere-ragmen-turkiye-ekonomisi-son-25-ceyrektir-buyumesini-surduruyor-966540.html",
+          "ozet": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi kapsamındaki Büyüme ve Deregülasyon Oturumu'nda yaptığı konuşmasında, \"Bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz\" dedi.",
+          "yayin_tarihi": "Mon, 14 Dec 2026 22:27:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
           "baslik": "18 il için sarı uyarı: Sağanak ve kar yağışına dikkat",
           "kaynak": "www.trthaber.com",
           "url": "https://www.trthaber.com/haber/turkiye/18-il-icin-sari-uyari-saganak-ve-kar-yagisina-dikkat-966304.html",
           "ozet": "Marmara, Batı Akdeniz ile  Kıyı Ege'de beklenen sağanak ve kuvvetli kar yağışı nedeniyle 18 il için \"sarı\" kodlu uyarıda bulunuldu.",
           "yayin_tarihi": "Sat, 12 Dec 2026 08:50:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Oto servisleri araç içi kamerayı kapatabilir mi?",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/oto-servisleri-arac-ici-kamerayi-kapatabilir-mi-966197.html",
-          "ozet": "Son dönemlerde özellikle oto servislerinde araç içi kameraya yansıyan usulsüzlükler ‘benim de başıma benzeri gelir mi?’ tedirginliğine yol açıyor. Öte yandan kimi oto servisleri tamir için gelen araçta bulunan kamerayı devre dışı bırakmaya başladı. Bunun hukuk dışı olduğunu söyleyen uzmanlar müşterin önemli hakları olduğu bilgisini paylaşıyor.",
-          "yayin_tarihi": "Fri, 11 Dec 2026 10:30:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "4 Türk fizikçi dünya listesinde ilk 100'e girdi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/bilim-teknoloji/4-turk-fizikci-dunya-listesinde-ilk-100e-girdi-966097.html",
-          "ozet": "Yükseköğretim Kurulu (YÖK), AD Scientific Index 2027 tarafından hazırlanan \"World's Top 100 Women Scientists 2027\" listesinde Türkiye'den 4 kadın fizikçinin ilk 100'e girdiğini açıkladı.",
-          "yayin_tarihi": "Thu, 10 Dec 2026 13:47:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-15T01:09:57.968548"
+      "taranma_zamani": "2026-12-16T02:07:25.759128"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+          "baslik": "Russia and Ukraine Swap Record Number of POWs",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-          "ozet": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
-          "yayin_tarihi": "Tue, 15 Dec 2026 01:03:41 +0000",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "ozet": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+          "yayin_tarihi": "Tue, 15 Dec 2026 21:50:06 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+          "ozet": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+          "yayin_tarihi": "Tue, 15 Dec 2026 21:15:38 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+          "ozet": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
+          "yayin_tarihi": "Tue, 15 Dec 2026 21:01:20 +0000",
           "dil": "İngilizce"
         },
         {
@@ -68,86 +84,86 @@
           "dil": "İngilizce"
         },
         {
-          "baslik": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-          "ozet": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-          "yayin_tarihi": "Mon, 14 Dec 2026 10:24:59 +0000",
-          "dil": "İngilizce"
-        },
-        {
           "baslik": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
           "ozet": "As China bites into European industry, Brussels is racing to keep the continent in business.",
-          "yayin_tarihi": "Tue, 15 Dec 2026 00:22:50 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Xi Warns Europe Not to Try to Cut China Out",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-          "ozet": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
-          "yayin_tarihi": "Mon, 14 Dec 2026 12:40:46 +0000",
+          "yayin_tarihi": "Tue, 15 Dec 2026 00:22:51 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-15T01:09:57.968563"
+      "taranma_zamani": "2026-12-16T02:07:25.759149"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "West ready for Ukraine peace talks with Russia on neutral ground — German chancellor",
+          "baslik": "Russian Strategic Missile Forces held about 200 training events in 2026 — commander",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2235037",
-          "ozet": "Friedrich Merz also welcomed the prospect of a temporary halt to hostilities over the holidays, crediting US President Donald Trump with helping arrange it",
-          "yayin_tarihi": "Tue, 15 Dec 2026 01:40:01 +0300",
+          "url": "https://tass.com/defense/2235869",
+          "ozet": "Among them, perhaps the largest-scale events during the winter and summer training periods were command-and-staff exercises on managing the Strategic Missile Forces and command-and-staff drills with the Barnaul and Kozelsk missile formations",
+          "yayin_tarihi": "Wed, 16 Dec 2026 04:38:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Kiev kills journalists as international officials turn a blind eye — diplomat",
+          "baslik": "Russia, US notify each other 24 hours in advance of missile launches — commander",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2235033",
-          "ozet": "According to the Russian Foreign Ministry Spokeswoman Maria Zakharova, the Kiev regime commits crimes against journalists with the tacit consent of international officials who are supposed to serve the cause of press freedom and the safety of media workers",
-          "yayin_tarihi": "Tue, 15 Dec 2026 00:53:00 +0300",
+          "url": "https://tass.com/defense/2235867",
+          "ozet": "Strategic Missile Forces Commander Colonel General Sergey Karakayev also said that the share of modern missile systems in Russia’s Strategic Missile Forces has reached 92%",
+          "yayin_tarihi": "Wed, 16 Dec 2026 04:00:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia to keep memory of slain journalists alive at international forums — diplomat",
+          "baslik": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2235027",
-          "ozet": "On December 15, Russia commemorates media workers who died in the line of duty",
-          "yayin_tarihi": "Tue, 15 Dec 2026 00:16:00 +0300",
+          "url": "https://tass.com/world/2235863",
+          "ozet": "The document published by the White House noted that conflicts and wars directly affect the global economy, while highlighting the importance of uninterrupted energy supply chains and freedom of navigation",
+          "yayin_tarihi": "Wed, 16 Dec 2026 03:02:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Work with Europe, Kiev’s legitimacy confirmation, Miami signal: Putin’s comment",
+          "baslik": "Trump criticizes Zelensky’s leadership, says Kiev not seeking peace despite losing ground",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2235025",
-          "ozet": "Russian President Vladimir Putin noted that the authorities in Kiev need to confirm their legitimacy, without which a peace treaty is impossible",
-          "yayin_tarihi": "Tue, 15 Dec 2026 00:02:01 +0300",
+          "url": "https://tass.com/world/2235861",
+          "ozet": "The US leader stressed that Ukraine had lost a quarter of its territory under Vladimir Zelensky’s rule and that perhaps a million Ukrainians had died",
+          "yayin_tarihi": "Wed, 16 Dec 2026 02:40:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Iran calls on US to decide on its negotiator at talks — senior security official",
+          "baslik": "Trump defends relationship with Putin, says he seeks peace rather than to criticize Moscow",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2235023",
-          "ozet": "Mohsen Rezaei stressed that the Strait of Hormuz will remain closed and talks between Tehran and Washington will not resume until the latter implement’s Tehran’s conditions",
-          "yayin_tarihi": "Tue, 15 Dec 2026 00:00:41 +0300",
+          "url": "https://tass.com/world/2235857",
+          "ozet": "Donald Trump also pointed out that Russia \"could knock out Kiev\" because it \"got a lot of missiles\"",
+          "yayin_tarihi": "Wed, 16 Dec 2026 02:20:01 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-15T01:09:57.968581"
+      "taranma_zamani": "2026-12-16T02:07:25.759167"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-15T01:09:57.968583"
+      "taranma_zamani": "2026-12-16T02:07:25.759168"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "断供升级！英伟达暂停四款对华芯片 美议员盯上“海外租算力”漏洞",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/15/nvidia-china-ai-chip-shipments-compute-rentals/",
+          "ozet": "据路透社12月15日报道，英伟达已通知中国客户，暂停供应四款符合美国出口规定的AI芯片。美国联邦众议员穆勒纳尔已致信商务部，敦促特朗普政府进一步限制中国企业通过海外数据中心获取先进算力，包括租用美国境内的AI算力。",
+          "yayin_tarihi": "Tue, 15 Dec 2026 21:20:38 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "特朗普盼美国原油运往中国加工 北京能源采购陷两难",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/15/us-china-crude-oil-purchases-trump-xi-jinping-g20-summit-trade-war/",
+          "ozet": "美国总统特朗普本周一（12月14日）在佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会上表示，正寻求与北京达成一项石油交易，将美国原油运往中国炼制。美国对华原油出口已中断近两年。",
+          "yayin_tarihi": "Tue, 15 Dec 2026 05:00:31 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "G20开幕 特朗普提原油送中精炼  习近平将“民族伟大复兴”连接MAGA",
           "kaynak": "www.rfa.org",
@@ -171,25 +187,9 @@
           "ozet": "中国国家主席习近平抵达美国迈阿密当天，会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。欧方在12月13日会后发表的联合声明中，要求解决中欧贸易失衡问题，并敦促双方在市场准入、公平竞争及供应链等方面尽快取得实际成果。",
           "yayin_tarihi": "Mon, 14 Dec 2026 05:46:46 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "习近平抵达迈阿密出席G20下榻处成谜",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/14/g20-xijinping-miami/",
-          "ozet": "2026年二十国集团（G20）高峰会将在周一(14日)于美国佛罗里达州迈阿密开幕。中国国家主席习近平在周日（13日）抵达美国，但确实下榻的地点却讳莫如深。",
-          "yayin_tarihi": "Mon, 14 Dec 2026 03:52:43 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "习近平再赴美　特习热络美中互疑 ",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/13/china-us-xi-jinping-trump-leaders-summit-g20-summit/",
-          "ozet": "中国国家主席习近平本周日（12月13日）将启程前往美国佛罗里达州迈阿密，出席二十国集团（G20）领导人峰会。美国白宫星期六宣布，总统特朗普将于15日晚设宴款待习近平，但预计此次会面不会宣布重大成果。",
-          "yayin_tarihi": "Sun, 13 Dec 2026 11:28:44 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-15T01:09:57.968610"
+      "taranma_zamani": "2026-12-16T02:07:25.759173"
     }
   }
 }
