@@ -1,16 +1,16 @@
 {
-  "olusturma_tarihi": "2026-12-16",
-  "olusturma_zamani": "2026-12-16T16:56:23.411923",
+  "olusturma_tarihi": "2026-12-17",
+  "olusturma_zamani": "2026-12-17T12:43:32.474209",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
         {
-          "baslik": "Cumhurbaşkanı Erdoğan: Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz",
+          "baslik": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html",
-          "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Made in EU\" tasarısına ilişkin, söz konusu tasarının Gümrük Birliği'nin esasına, ekonomik gerçeklere ve ortaklık hukukuna aykırı olduğunu ifade etti. \"Bu konu bizim için olduğu kadar Avrupa Birliği üyesi ülkeler için de önemlidir. Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz\" dedi.",
-          "yayin_tarihi": "Wed, 16 Dec 2026 17:00:00 +0300",
+          "url": "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
+          "ozet": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini, ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti.",
+          "yayin_tarihi": "Thu, 17 Dec 2026 00:52:00 +0300",
           "dil": "Türkçe"
         },
         {
@@ -46,108 +46,116 @@
           "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-16T16:56:23.411647"
+      "taranma_zamani": "2026-12-17T12:43:32.473995"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+          "ozet": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+          "yayin_tarihi": "Thu, 17 Dec 2026 12:09:36 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
           "ozet": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-          "yayin_tarihi": "Wed, 16 Dec 2026 14:54:06 +0000",
+          "yayin_tarihi": "Wed, 16 Dec 2026 14:54:07 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "baslik": "Iran War Pushed Global Coal Use to a Record High",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-          "ozet": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-          "yayin_tarihi": "Wed, 16 Dec 2026 15:38:52 +0000",
+          "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+          "ozet": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+          "yayin_tarihi": "Thu, 17 Dec 2026 06:00:06 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+          "baslik": "Witnessing a Russia-Ukraine Prisoner Swap",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
-          "ozet": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
-          "yayin_tarihi": "Wed, 16 Dec 2026 00:01:27 +0000",
+          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+          "ozet": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
+          "yayin_tarihi": "Thu, 17 Dec 2026 03:04:41 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Russia and Ukraine Swap Record Number of POWs",
+          "baslik": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-          "ozet": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-          "yayin_tarihi": "Tue, 15 Dec 2026 21:50:06 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
-          "ozet": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
-          "yayin_tarihi": "Tue, 15 Dec 2026 19:56:31 +0000",
+          "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+          "ozet": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
+          "yayin_tarihi": "Wed, 16 Dec 2026 22:23:28 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-16T16:56:23.411668"
+      "taranma_zamani": "2026-12-17T12:43:32.474013"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Annual inflation in Russia reached 7.29% in November — statistics",
+          "baslik": "EU imposes export restrictions on 19 companies from six countries",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2236453",
-          "ozet": "In monthly terms, consumer prices edged up by 0.81%",
-          "yayin_tarihi": "Wed, 16 Dec 2026 19:54:01 +0300",
+          "url": "https://tass.com/world/2236891",
+          "ozet": "The list includes entities from Russia, Turkey, Thailand, the UAE, India and Serbia",
+          "yayin_tarihi": "Thu, 17 Dec 2026 15:26:52 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Inflation in Russia total 0.25% from December 8 to 14 — statistics",
+          "baslik": "EU expanded anti-Russian sanction list, added 163 positions",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2236449",
-          "ozet": "Consumer prices in Russia edged up by 0.56% from the start of December and by 7.54% year-to-date",
-          "yayin_tarihi": "Wed, 16 Dec 2026 19:53:35 +0300",
+          "url": "https://tass.com/world/2236877",
+          "ozet": "The European Council decided to extend the validity of economic sanctions until the end of December 2029",
+          "yayin_tarihi": "Thu, 17 Dec 2026 15:24:09 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia meets all of South Ossetia’s energy, food needs — Putin",
+          "baslik": "French generals may have been killed in Russian strike near Odessa — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2236445",
-          "ozet": "South Ossetian President Marat Kambolov assured the Russian leader that South Ossetia had always been a reliable partner",
-          "yayin_tarihi": "Wed, 16 Dec 2026 19:51:15 +0300",
+          "url": "https://tass.com/world/2236871",
+          "ozet": "Xavier Moreau noted that French military specialists sent to Ukraine are technically on unpaid leave",
+          "yayin_tarihi": "Thu, 17 Dec 2026 15:12:44 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Meeting between Russia, US, Ukraine, Belarus officials during POW swap: statements",
+          "baslik": "Ukraine uses transport warfare, double strikes in terror play — Russian envoy to OSCE",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2236433",
-          "ozet": "US Presidential Special Envoy Steve Witkoff called the prisoner exchange a factor in building trust between the parties to the conflict",
-          "yayin_tarihi": "Wed, 16 Dec 2026 19:45:40 +0300",
+          "url": "https://tass.com/politics/2236869",
+          "ozet": "As an example, Dmitry Polansky cited the May 22 attack on a dormitory in Starobelsk, which killed 21 students",
+          "yayin_tarihi": "Thu, 17 Dec 2026 15:10:36 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Tourist flow between Russia, Mongolia exceeds 400,000 year-to-date — ministry",
+          "baslik": "Belarusian president comments on Ukraine conflict, attempts to open front in Kaliningrad",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2236441",
-          "ozet": "Tourist exchanges mainly take place through border regions: the Republic of Buryatia, the Irkutsk Region and the Trans-Baikal Territory",
-          "yayin_tarihi": "Wed, 16 Dec 2026 19:42:10 +0300",
+          "url": "https://tass.com/world/2236867",
+          "ozet": "Alexander Lukashenko emphasized that attempts to prepare Belarus for annexation or intervention would be harshly suppressed",
+          "yayin_tarihi": "Thu, 17 Dec 2026 15:06:20 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-16T16:56:23.411696"
+      "taranma_zamani": "2026-12-17T12:43:32.474036"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-16T16:56:23.411698"
+      "taranma_zamani": "2026-12-17T12:43:32.474038"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "特朗普称与习近平会谈时“台湾议题谈得很少”",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/17/trump-says-taiwan-was-very-little-discussed-actually-with-china-xi/",
+          "ozet": "美国总统特朗普接受路透社访问时表示，他与中国国家主席习近平会面时，“事实上，台湾议题谈得很少”。这与中国的说法有出入。新华社报道： “特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。”",
+          "yayin_tarihi": "Thu, 17 Dec 2026 08:33:25 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "特习今年四度会晤 美中战略稳定仍待检验",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "美国总统特朗普本周一（12月14日）在佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会上表示，正寻求与北京达成一项石油交易，将美国原油运往中国炼制。美国对华原油出口已中断近两年。",
           "yayin_tarihi": "Tue, 15 Dec 2026 05:00:31 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "G20开幕 特朗普提原油送中精炼  习近平将“民族伟大复兴”连接MAGA",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/14/g20-summit-trump-xijinping/",
-          "ozet": "二十国集团（G20）领导人峰会在美国迈阿密开幕。美国总统特朗普在首场全体会议上提议，希望将美国原油运往中国炼制。习近平发言时则将“中华民族的伟大复兴”与特朗普提出的“让美国再次伟大”连在一起。",
-          "yayin_tarihi": "Mon, 14 Dec 2026 22:01:34 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-16T16:56:23.411898"
+      "taranma_zamani": "2026-12-17T12:43:32.474046"
     }
   }
 }
