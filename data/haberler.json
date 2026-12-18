@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-17",
-  "olusturma_zamani": "2026-12-17T12:43:32.474209",
+  "olusturma_tarihi": "2026-12-18",
+  "olusturma_zamani": "2026-12-18T12:21:06.666283",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Taksiler için mali cihaz uygulamasında ayrıntılar netleşti",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/taksiler-icin-mali-cihaz-uygulamasinda-ayrintilar-netlesti-967027.html",
+          "ozet": "Taksiler için \"mali cihaz\" uygulamasında gerekli şartları taşıyan mükelleflerin hasılat esaslı kazanç tespiti uygulamasından yararlanabilmesine ilişkin düzenlemenin usul ve esaslarına dair ayrıntılar netleşti.",
+          "yayin_tarihi": "Fri, 18 Dec 2026 08:52:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
           "kaynak": "www.trthaber.com",
@@ -36,118 +44,118 @@
           "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, \"Afetzede kardeşlerimizin talebi doğrultusunda indirimli ödemelerin süresini uzatmak için hazırladığımız kanun maddesini Meclis’e gönderdik, inşallah sizlerin de desteğiyle hayata geçireceğiz\" dedi.",
           "yayin_tarihi": "Mon, 14 Dec 2026 19:55:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Cumhurbaşkanı Erdoğan: Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-belirsizliklere-ragmen-turkiye-ekonomisi-son-25-ceyrektir-buyumesini-surduruyor-966540.html",
-          "ozet": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi kapsamındaki Büyüme ve Deregülasyon Oturumu'nda yaptığı konuşmasında, \"Bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz\" dedi.",
-          "yayin_tarihi": "Mon, 14 Dec 2026 22:27:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-17T12:43:32.473995"
+      "taranma_zamani": "2026-12-18T12:21:06.666242"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+          "ozet": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+          "yayin_tarihi": "Fri, 18 Dec 2026 09:02:25 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Why Europe Struggles to Stop Russia’s Shadow War",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+          "ozet": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
+          "yayin_tarihi": "Fri, 18 Dec 2026 09:41:58 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+          "ozet": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
+          "yayin_tarihi": "Fri, 18 Dec 2026 09:59:30 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+          "ozet": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
+          "yayin_tarihi": "Fri, 18 Dec 2026 10:57:16 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
           "ozet": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
-          "yayin_tarihi": "Thu, 17 Dec 2026 12:09:36 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-          "ozet": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-          "yayin_tarihi": "Wed, 16 Dec 2026 14:54:07 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Iran War Pushed Global Coal Use to a Record High",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-          "ozet": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-          "yayin_tarihi": "Thu, 17 Dec 2026 06:00:06 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Witnessing a Russia-Ukraine Prisoner Swap",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-          "ozet": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
-          "yayin_tarihi": "Thu, 17 Dec 2026 03:04:41 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-          "ozet": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
-          "yayin_tarihi": "Wed, 16 Dec 2026 22:23:28 +0000",
+          "yayin_tarihi": "Thu, 17 Dec 2026 17:17:26 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-17T12:43:32.474013"
+      "taranma_zamani": "2026-12-18T12:21:06.666250"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "EU imposes export restrictions on 19 companies from six countries",
+          "baslik": "Russian diplomat dismisses UK claims of FSB cyberattacks as speculation",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2236891",
-          "ozet": "The list includes entities from Russia, Turkey, Thailand, the UAE, India and Serbia",
-          "yayin_tarihi": "Thu, 17 Dec 2026 15:26:52 +0300",
+          "url": "https://tass.com/politics/2237779",
+          "ozet": "According to Maria Zakharova, London makes such \"sweeping allegations\" to \"justify militarization, support for the Kiev regime, outrageous military spending and its own destructive activities\" in the eyes of ordinary Britons",
+          "yayin_tarihi": "Fri, 18 Dec 2026 15:17:46 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "EU expanded anti-Russian sanction list, added 163 positions",
+          "baslik": "IN BRIEF: What is known about Bank of Russia’s decision to keep key rate at 14%",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2236877",
-          "ozet": "The European Council decided to extend the validity of economic sanctions until the end of December 2029",
-          "yayin_tarihi": "Thu, 17 Dec 2026 15:24:09 +0300",
+          "url": "https://tass.com/economy/2237755",
+          "ozet": "The Bank of Russia will consider raising the key rate at its next meetings",
+          "yayin_tarihi": "Fri, 18 Dec 2026 14:50:58 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "French generals may have been killed in Russian strike near Odessa — expert",
+          "baslik": "Torture of Russian prisoners of war in Ukraine is systemic, says Foreign Ministry envoy",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2236871",
-          "ozet": "Xavier Moreau noted that French military specialists sent to Ukraine are technically on unpaid leave",
-          "yayin_tarihi": "Thu, 17 Dec 2026 15:12:44 +0300",
+          "url": "https://tass.com/politics/2237753",
+          "ozet": "Rodion Miroshnik said Kiev’s Western sponsors were aware of the alleged crimes against prisoners of war",
+          "yayin_tarihi": "Fri, 18 Dec 2026 14:47:17 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukraine uses transport warfare, double strikes in terror play — Russian envoy to OSCE",
+          "baslik": "Russian troops deliver 14 precision strikes on Ukrainian military sites over week",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2236869",
-          "ozet": "As an example, Dmitry Polansky cited the May 22 attack on a dormitory in Starobelsk, which killed 21 students",
-          "yayin_tarihi": "Thu, 17 Dec 2026 15:10:36 +0300",
+          "url": "https://tass.com/politics/2237751",
+          "ozet": "Russian troops struck 15 ships involved in the delivery of weapons and military hardware to the Ukrainian army over the week",
+          "yayin_tarihi": "Fri, 18 Dec 2026 14:36:21 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Belarusian president comments on Ukraine conflict, attempts to open front in Kaliningrad",
+          "baslik": "Russia's Uralvagonzavod delivers batch of Spiridon tank support combat vehicles to troops",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2236867",
-          "ozet": "Alexander Lukashenko emphasized that attempts to prepare Belarus for annexation or intervention would be harshly suppressed",
-          "yayin_tarihi": "Thu, 17 Dec 2026 15:06:20 +0300",
+          "url": "https://tass.com/defense/2237749",
+          "ozet": "The manufacturer noted that the vehicles had been sent to the troops along with special gifts",
+          "yayin_tarihi": "Fri, 18 Dec 2026 14:33:10 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-17T12:43:32.474036"
+      "taranma_zamani": "2026-12-18T12:21:06.666259"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-17T12:43:32.474038"
+      "taranma_zamani": "2026-12-18T12:21:06.666260"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "美国会中国委员会发表2026年度报告：指北京将政治控制写入法律与日常  香港自由在国安机制下遭持续侵蚀",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/2026/12/17/cecc-2026-report-china-human-rights-hong-kong/",
+          "ozet": "美国国会及行政当局中国委员会（CECC）星期四（12月17日）发表《2026年度报告》。报告指出，过去二十五年来中国的人权与法治状况持续恶化，中共不仅将全面监控与民族同化纳入法律体系，还将镇压手段延伸到海外社区与香港日常治理之中。",
+          "yayin_tarihi": "Thu, 17 Dec 2026 17:10:09 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "特朗普称与习近平会谈时“台湾议题谈得很少”",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "据路透社12月15日报道，英伟达已通知中国客户，暂停供应四款符合美国出口规定的AI芯片。美国联邦众议员穆勒纳尔已致信商务部，敦促特朗普政府进一步限制中国企业通过海外数据中心获取先进算力，包括租用美国境内的AI算力。",
           "yayin_tarihi": "Tue, 15 Dec 2026 21:20:38 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "特朗普盼美国原油运往中国加工 北京能源采购陷两难",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/15/us-china-crude-oil-purchases-trump-xi-jinping-g20-summit-trade-war/",
-          "ozet": "美国总统特朗普本周一（12月14日）在佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会上表示，正寻求与北京达成一项石油交易，将美国原油运往中国炼制。美国对华原油出口已中断近两年。",
-          "yayin_tarihi": "Tue, 15 Dec 2026 05:00:31 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-17T12:43:32.474046"
+      "taranma_zamani": "2026-12-18T12:21:06.666263"
     }
   }
 }
