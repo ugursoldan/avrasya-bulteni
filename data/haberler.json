@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-19",
-  "olusturma_zamani": "2026-12-19T11:45:19.442642",
+  "olusturma_tarihi": "2026-12-20",
+  "olusturma_zamani": "2026-12-20T11:52:39.125515",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html",
+          "ozet": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü.",
+          "yayin_tarihi": "Sat, 19 Dec 2026 22:21:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Yıkanmak üzere firmaya gönderilen halının içinden altın çıktı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/turkiye/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-967180.html",
+          "ozet": "Diyarbakır'da yıkanmak üzere firmaya gönderilen halının içinde 330 gram altın bulundu. Altını bulan çalışan, halının sahibi tarafından ödüllendirilirken firma sahibi de duyarlı davranışları dolayısıyla tüm çalışanlarını yemeğe götürdü.",
+          "yayin_tarihi": "Sat, 19 Dec 2026 17:57:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Bakan Fidan: Bölgesel krizler birbirini tetikliyor",
           "kaynak": "www.trthaber.com",
@@ -28,29 +44,37 @@
           "ozet": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini, ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti.",
           "yayin_tarihi": "Thu, 17 Dec 2026 00:52:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Yapay zeka çağının kaygıları 2026'nın yılın kelimelerine yön verdi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/dunya/yapay-zeka-caginin-kaygilari-2026nin-yilin-kelimelerine-yon-verdi-966750.html",
-          "ozet": "Dünyanın önde gelen sözlük kurumlarının 2026 yılı için belirlediği \"yılın kelimeleri\", yapay zeka teknolojilerinin hızla yaygınlaşmasıyla birlikte artan toplumsal endişeleri ve insanın teknoloji karşısındaki konumuna dair arayışları yansıttı.",
-          "yayin_tarihi": "Wed, 16 Dec 2026 11:03:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Gazzeli Emel bebek tedavi için İstanbul'da",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/gazzeli-emel-bebek-tedavi-icin-istanbulda-966663.html",
-          "ozet": "Kafatasında sıvı birikmesi bulunan Gazzeli Emel Ebu Arar ve babası, Dışişleri ile Sağlık bakanlıklarının koordinasyonunda Ürdün üzerinden THY uçağıyla İstanbul'a ulaştı. Minik bebek, Başakşehir Çam Sakura Şehir Hastanesi'ne sevk edildi.",
-          "yayin_tarihi": "Tue, 15 Dec 2026 16:45:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-19T11:45:19.442392"
+      "taranma_zamani": "2026-12-20T11:52:39.125332"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
+        {
+          "baslik": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+          "ozet": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+          "yayin_tarihi": "Sun, 20 Dec 2026 10:00:16 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "ozet": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+          "yayin_tarihi": "Sat, 19 Dec 2026 20:04:12 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+          "ozet": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+          "yayin_tarihi": "Sat, 19 Dec 2026 18:17:53 +0000",
+          "dil": "İngilizce"
+        },
         {
           "baslik": "Germany Gives Vast New Powers to Intelligence Agencies",
           "kaynak": "rss.nytimes.com",
@@ -60,94 +84,86 @@
           "dil": "İngilizce"
         },
         {
-          "baslik": "Why Europe Struggles to Stop Russia’s Shadow War",
+          "baslik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-          "ozet": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
-          "yayin_tarihi": "Fri, 18 Dec 2026 09:41:58 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-          "ozet": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
-          "yayin_tarihi": "Fri, 18 Dec 2026 09:59:30 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-          "ozet": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
-          "yayin_tarihi": "Fri, 18 Dec 2026 18:51:46 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-          "ozet": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-          "yayin_tarihi": "Thu, 17 Dec 2026 17:33:46 +0000",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "ozet": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
+          "yayin_tarihi": "Sun, 20 Dec 2026 11:34:16 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-19T11:45:19.442406"
+      "taranma_zamani": "2026-12-20T11:52:39.125350"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
+          "baslik": "Russia views Canada as neighbor, not independent military adversary — envoy",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2238279",
-          "ozet": "The Ukrainian army lost roughly 1,030 troops in battles with Russian forces in all the frontline areas over the past 24 hours",
-          "yayin_tarihi": "Sat, 19 Dec 2026 13:57:56 +0300",
+          "url": "https://tass.com/politics/2238477",
+          "ozet": "According to Oleg Stepanov, \"Ottawa continues to regard Russia as one of the key areas of focus in its military and foreign policy strategy, including within the framework of cooperation with the United States\"",
+          "yayin_tarihi": "Sun, 20 Dec 2026 14:42:56 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Latest Kamerton hypersonic missile system to shield Russia’s Arctic, Baltic areas — expert",
+          "baslik": "Russia-Canada trade declining, to fall below $94 mln this year — ambassador",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2238259",
-          "ozet": "These hypersonic missile systems can be eventually exported to other countries to create competitive advantages for Russia’s allies, military expert of the Institute of Law and National Security at the Russian Presidential Academy of National Economy and Public Administration  Alexander Stepanov said",
-          "yayin_tarihi": "Sat, 19 Dec 2026 12:40:08 +0300",
+          "url": "https://tass.com/economy/2238475",
+          "ozet": "Canada ranked 59th among Russia’s foreign trade partners, Oleg Stepanov said",
+          "yayin_tarihi": "Sun, 20 Dec 2026 14:40:32 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+          "baslik": "Ukraine loses around $8.5 bln in five months of port inactivity",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2238257",
-          "ozet": "Energy remans a key component of Russia-China trade and economic relations, Russian Ambassador to China Igor Morgulov stressed",
-          "yayin_tarihi": "Sat, 19 Dec 2026 10:27:10 +0300",
+          "url": "https://tass.com/economy/2238471",
+          "ozet": "Commercial merchant vessels continue to boycott the ports of Odessa, Chernomorsk, and Yuzhny",
+          "yayin_tarihi": "Sun, 20 Dec 2026 14:00:31 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Putin-Xi-Trump meeting lays basis for strategic dialogue — Russian envoy",
+          "baslik": "Ukraine’s public debt situation has passed point of no return",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2238251",
-          "ozet": "As the host, the Chinese side created the necessary conditions and fostered an atmosphere conducive to open and frank discussions, allowing the three leaders to exchange views in depth on a wide range of issues, Russian Ambassador to China Igor Morgulov said",
-          "yayin_tarihi": "Sat, 19 Dec 2026 09:54:44 +0300",
+          "url": "https://tass.com/economy/2238469",
+          "ozet": "Meanwhile, Kiev continues to borrow funds \"because tax revenues are insufficient to cover budget expenditures",
+          "yayin_tarihi": "Sun, 20 Dec 2026 13:28:14 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Air defenses intercept 180 Ukrainian UAVs over Russian regions overnight",
+          "baslik": "China increases fertilizer imports from Russia by almost 30% in January-November",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2238249",
-          "ozet": "UAVs also destroyed over the Republic of Crimea and the waters of the Sea of Azov and the Black Sea, Defense Ministry reported",
-          "yayin_tarihi": "Sat, 19 Dec 2026 09:08:42 +0300",
+          "url": "https://tass.com/economy/2238463",
+          "ozet": "It reached $1.9 bln",
+          "yayin_tarihi": "Sun, 20 Dec 2026 13:20:32 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-19T11:45:19.442434"
+      "taranma_zamani": "2026-12-20T11:52:39.125365"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-19T11:45:19.442436"
+      "taranma_zamani": "2026-12-20T11:52:39.125366"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "四千公里飞到迈阿密  抗议习近平两秒钟 -- 一位G20场边抗议者的速写",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/20/g20-protester-chinademocracyparty/",
+          "ozet": "是什么原因，让姜晓明，连同他中国民主党的战友们，从美国西岸飞行四千公里，准备各种道具，在路边站等大半天，还要面对极可能是中国官方组织的”爱国侨胞”的干扰甚至暴力推挤，只为了习近平车队通过时对它喊两秒钟口号？",
+          "yayin_tarihi": "Sun, 20 Dec 2026 05:17:03 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "哈尔滨病猪案　业内人士揭跨省收购链",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/shehui/2026/12/19/china-harbin-dead-pigs-investigative-report-pork-food-safety/",
+          "ozet": "哈尔滨市一家定点屠宰企业被揭发长期违规屠宰濒死病猪，但该厂上报的每批肉品均取得检验合格证。中国食安办等四部门12月19日约谈哈尔滨市政府主要负责人。一名山东业内人士向本台披露，收购病死猪并跨省运往肉品加工厂的产业链已存在多年。",
+          "yayin_tarihi": "Sat, 19 Dec 2026 16:31:47 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "效仿中国：越南使用人工智能摄像头分析全民行为  安全机构“中国化”进程仍在继续",
           "kaynak": "www.rfa.org",
@@ -171,25 +187,9 @@
           "ozet": "美国总统特朗普接受路透社访问时表示，他与中国国家主席习近平会面时，“事实上，台湾议题谈得很少”。这与中国的说法有出入。新华社报道： “特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。”",
           "yayin_tarihi": "Thu, 17 Dec 2026 08:33:25 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "特习今年四度会晤 美中战略稳定仍待检验",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/16/us-china-relations-trump-xi-jinping-trade-war-strategic-stability-g20-leaders-summit/",
-          "ozet": "美国总统特朗普与中国国家主席习近平当地时间12月15日晚在佛罗里达州迈阿密举行今年第四次面对面会晤。白宫透露，两人的晚宴及会谈持续约两个半小时。特朗普在会前表示，两人将讨论如何避免出现问题。",
-          "yayin_tarihi": "Wed, 16 Dec 2026 07:15:29 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "美中元首G20晚宴后  AI护栏、贸易休战均未见发布",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/16/g20-china-usa-summit/",
-          "ozet": "二十国集团（G20）迈阿密峰会12月15日闭幕。美国总统特朗普以晚宴接待中国国家主席习近平。但晚宴之后，原本外界预期可能获得进展的AI护栏及贸易休战延长，截至美东时间16日凌晨，都没有发布。",
-          "yayin_tarihi": "Wed, 16 Dec 2026 06:23:51 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-19T11:45:19.442444"
+      "taranma_zamani": "2026-12-20T11:52:39.125373"
     }
   }
 }
