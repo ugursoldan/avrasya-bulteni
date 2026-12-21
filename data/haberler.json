@@ -1,10 +1,34 @@
 {
-  "olusturma_tarihi": "2026-12-20",
-  "olusturma_zamani": "2026-12-20T11:52:39.125515",
+  "olusturma_tarihi": "2026-12-21",
+  "olusturma_zamani": "2026-12-21T14:44:50.544776",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "1 Ocak'ta Galata Köprüsü'nde tarihi buluşma",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html",
+          "ozet": "1 Ocak sabahı binlerce kişi Filistin için Galata Köprüsü’nde buluşacak. TÜGVA Yüksek İstişare Kurulu Üyesi Necmeddin Bilal Erdoğan, \"1 Ocak'ta bütün dünyaya Türkiye'nin bu konudaki liderliğini, insanlık ittifakını genişletmek için gayret ettiğini göstereceğiz\" dedi.",
+          "yayin_tarihi": "Mon, 21 Dec 2026 11:48:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "AB, Made in EU için yine uzlaşamadı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/dunya/ab-made-in-eu-icin-yine-uzlasamadi-967330.html",
+          "ozet": "Avrupa Birliği üyesi ülkeler 'Made in EU' düzenlemesinde uzlaşamadı. Brüksel'deki AB Daimi Temsilciler Komitesi toplantısından da sonuç çıkmadı. Müzakerelerin Litvanya dönem başkanlığında 2027 yılına kalması bekleniyor.",
+          "yayin_tarihi": "Mon, 21 Dec 2026 13:02:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "ABDnin savaş gemisi ihtiyacı: Türk tersaneleri bu işi başarabilir",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-967290.html",
+          "ozet": "Türkiye-ABD hattında gözler her ne kadar F-35 meselesinde olsa da arka planda savaş gemileri için de ciddi bir süreç yürütülüyor… ABD’nin savaş gemisi ihtiyacına işaret eden uzmanlar gerek yeni inşa gerek bakım/onarım/donatım faaliyetleri için en doğru adresin Türk tersaneleri olabileceği görüşünde.",
+          "yayin_tarihi": "Mon, 21 Dec 2026 10:00:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
           "kaynak": "www.trthaber.com",
@@ -20,134 +44,126 @@
           "ozet": "Diyarbakır'da yıkanmak üzere firmaya gönderilen halının içinde 330 gram altın bulundu. Altını bulan çalışan, halının sahibi tarafından ödüllendirilirken firma sahibi de duyarlı davranışları dolayısıyla tüm çalışanlarını yemeğe götürdü.",
           "yayin_tarihi": "Sat, 19 Dec 2026 17:57:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Bakan Fidan: Bölgesel krizler birbirini tetikliyor",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html",
-          "ozet": "Bakan Fidan, R4 ve E4 dışişleri bakanları toplantılarında bölgesel krizlerin birbirini tetiklediğine dikkati çekti. Fidan, \"Ukrayna-Rusya savaşı, İran-Amerika savaşı, Gazze'de ve Filistin'de devam eden İsrail zulmü, bunlar sürekli bulundukları yerlerle sınırlı kalmıyor, başka fay hatlarını da tetikliyor\" dedi.",
-          "yayin_tarihi": "Sat, 19 Dec 2026 00:48:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Taksiler için mali cihaz uygulamasında ayrıntılar netleşti",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/taksiler-icin-mali-cihaz-uygulamasinda-ayrintilar-netlesti-967027.html",
-          "ozet": "Taksiler için \"mali cihaz\" uygulamasında gerekli şartları taşıyan mükelleflerin hasılat esaslı kazanç tespiti uygulamasından yararlanabilmesine ilişkin düzenlemenin usul ve esaslarına dair ayrıntılar netleşti.",
-          "yayin_tarihi": "Fri, 18 Dec 2026 08:52:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
-          "ozet": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini, ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti.",
-          "yayin_tarihi": "Thu, 17 Dec 2026 00:52:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-20T11:52:39.125332"
+      "taranma_zamani": "2026-12-21T14:44:50.544665"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+          "ozet": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+          "yayin_tarihi": "Mon, 21 Dec 2026 10:10:48 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+          "ozet": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+          "yayin_tarihi": "Mon, 21 Dec 2026 10:01:18 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "What We Know About Iran’s Military Budget",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+          "ozet": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+          "yayin_tarihi": "Mon, 21 Dec 2026 10:11:10 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
           "ozet": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
-          "yayin_tarihi": "Sun, 20 Dec 2026 10:00:16 +0000",
+          "yayin_tarihi": "Sun, 20 Dec 2026 18:41:30 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "baslik": "Ukraine Launches New Strikes on Key Crimean Bridge",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-          "ozet": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-          "yayin_tarihi": "Sat, 19 Dec 2026 20:04:12 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-          "ozet": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-          "yayin_tarihi": "Sat, 19 Dec 2026 18:17:53 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Germany Gives Vast New Powers to Intelligence Agencies",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-          "ozet": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
-          "yayin_tarihi": "Fri, 18 Dec 2026 13:58:02 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-          "ozet": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
-          "yayin_tarihi": "Sun, 20 Dec 2026 11:34:16 +0000",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+          "ozet": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+          "yayin_tarihi": "Mon, 21 Dec 2026 10:14:39 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-20T11:52:39.125350"
+      "taranma_zamani": "2026-12-21T14:44:50.544683"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russia views Canada as neighbor, not independent military adversary — envoy",
+          "baslik": "Russia jams 60-70% of Starlink terminals in southern Ukraine — former defense minister",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2238477",
-          "ozet": "According to Oleg Stepanov, \"Ottawa continues to regard Russia as one of the key areas of focus in its military and foreign policy strategy, including within the framework of cooperation with the United States\"",
-          "yayin_tarihi": "Sun, 20 Dec 2026 14:42:56 +0300",
+          "url": "https://tass.com/world/2238887",
+          "ozet": "The Starlink satellite communication system is provided to Ukraine by Elon Musk's SpaceX",
+          "yayin_tarihi": "Mon, 21 Dec 2026 17:40:49 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia-Canada trade declining, to fall below $94 mln this year — ambassador",
+          "baslik": "Trade turnover between Georgia, Russia up 9.3% in January-November",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2238475",
-          "ozet": "Canada ranked 59th among Russia’s foreign trade partners, Oleg Stepanov said",
-          "yayin_tarihi": "Sun, 20 Dec 2026 14:40:32 +0300",
+          "url": "https://tass.com/economy/2238881",
+          "ozet": "Russia's share in the republic’s total external trade volume equaled 10.2% in the reporting period",
+          "yayin_tarihi": "Mon, 21 Dec 2026 17:34:20 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukraine loses around $8.5 bln in five months of port inactivity",
+          "baslik": "Serbian minister rejects claims Russia behind factory blast",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2238471",
-          "ozet": "Commercial merchant vessels continue to boycott the ports of Odessa, Chernomorsk, and Yuzhny",
-          "yayin_tarihi": "Sun, 20 Dec 2026 14:00:31 +0300",
+          "url": "https://tass.com/world/2238873",
+          "ozet": "Throughout its history, the Serbian people have had no closer friend and no more reliable ally than Russia, Nenad Popovic said",
+          "yayin_tarihi": "Mon, 21 Dec 2026 17:12:42 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukraine’s public debt situation has passed point of no return",
+          "baslik": "West transformed Ukraine, Moldova into anti-Russian battering ram, SVR chief says",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2238469",
-          "ozet": "Meanwhile, Kiev continues to borrow funds \"because tax revenues are insufficient to cover budget expenditures",
-          "yayin_tarihi": "Sun, 20 Dec 2026 13:28:14 +0300",
+          "url": "https://tass.com/politics/2238869",
+          "ozet": "\"Westerners have already torn Ukraine and Moldova out of the CIS contour,\" Sergey Naryshkin said",
+          "yayin_tarihi": "Mon, 21 Dec 2026 17:11:22 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "China increases fertilizer imports from Russia by almost 30% in January-November",
+          "baslik": "Kremlin spokesman comments on possibility of ceasefire extension, EU sanctions",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2238463",
-          "ozet": "It reached $1.9 bln",
-          "yayin_tarihi": "Sun, 20 Dec 2026 13:20:32 +0300",
+          "url": "https://tass.com/politics/2238867",
+          "ozet": "Russia hopes that trilateral talks on Ukraine will continue after the New Year holidays, Dmitry Peskov said",
+          "yayin_tarihi": "Mon, 21 Dec 2026 17:07:39 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-20T11:52:39.125365"
+      "taranma_zamani": "2026-12-21T14:44:50.544706"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-20T11:52:39.125366"
+      "taranma_zamani": "2026-12-21T14:44:50.544708"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "台湾网红在云南穿藏服拍照引发论战　学者：恐掩盖藏文化被抹灭事实",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/21/tibet-costume-dispute/",
+          "ozet": "有台湾网红在云南穿藏族服饰拍照于社群平台发布，引发网民对于游客赴藏区穿藏服拍照的所谓“文化体验”的论战。学者指出，中国政府高度管控游客进入藏区，而且对于藏区实施汉化政策，所谓的文化体验”正是要掩盖藏人文化宗教和语言遭抹灭的事实。",
+          "yayin_tarihi": "Mon, 21 Dec 2026 11:19:06 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "《沙丘3》“甜茶”戏服灵感源自达赖喇嘛 中国首映礼取消",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/21/dune-3-costume-for-timothee-chalamet-inspired-by-dalailama-china-premiere-cancelled/",
+          "ozet": "电影《沙丘3》官方微博12月19日宣布，原定于12月21日及22日举办的中国首映礼及相关观影活动，因活动安排调整，决定全部取消。官宣未说明具体原因，但此前，该片服装设计师在采访中透露，片中男主角穿的一件长袍戏服灵感源自达赖喇嘛。",
+          "yayin_tarihi": "Mon, 21 Dec 2026 06:45:02 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "四千公里飞到迈阿密  抗议习近平两秒钟 -- 一位G20场边抗议者的速写",
           "kaynak": "www.rfa.org",
@@ -171,25 +187,9 @@
           "ozet": "据本台越南语组报道，越南首都河内是最早将集成于公共摄像头中的人工智能（AI）技术大规模应用于分析和识别市民各项行为的地方之一。",
           "yayin_tarihi": "Fri, 18 Dec 2026 18:58:04 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "美国会中国委员会发表2026年度报告：指北京将政治控制写入法律与日常  香港自由在国安机制下遭持续侵蚀",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/2026/12/17/cecc-2026-report-china-human-rights-hong-kong/",
-          "ozet": "美国国会及行政当局中国委员会（CECC）星期四（12月17日）发表《2026年度报告》。报告指出，过去二十五年来中国的人权与法治状况持续恶化，中共不仅将全面监控与民族同化纳入法律体系，还将镇压手段延伸到海外社区与香港日常治理之中。",
-          "yayin_tarihi": "Thu, 17 Dec 2026 17:10:09 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "特朗普称与习近平会谈时“台湾议题谈得很少”",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/17/trump-says-taiwan-was-very-little-discussed-actually-with-china-xi/",
-          "ozet": "美国总统特朗普接受路透社访问时表示，他与中国国家主席习近平会面时，“事实上，台湾议题谈得很少”。这与中国的说法有出入。新华社报道： “特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。”",
-          "yayin_tarihi": "Thu, 17 Dec 2026 08:33:25 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-20T11:52:39.125373"
+      "taranma_zamani": "2026-12-21T14:44:50.544715"
     }
   }
 }
