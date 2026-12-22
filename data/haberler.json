@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-21",
-  "olusturma_zamani": "2026-12-21T14:44:50.544776",
+  "olusturma_tarihi": "2026-12-22",
+  "olusturma_zamani": "2026-12-22T13:46:15.995420",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html",
+          "ozet": "Türkiye'de 2025 yılında 15-24 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı yüzde 14,8; 15-29 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı ise yüzde 22,5 olarak belirlendi.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 10:12:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "1 Ocak'ta Galata Köprüsü'nde tarihi buluşma",
           "kaynak": "www.trthaber.com",
@@ -36,27 +44,27 @@
           "ozet": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü.",
           "yayin_tarihi": "Sat, 19 Dec 2026 22:21:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Yıkanmak üzere firmaya gönderilen halının içinden altın çıktı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/turkiye/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-967180.html",
-          "ozet": "Diyarbakır'da yıkanmak üzere firmaya gönderilen halının içinde 330 gram altın bulundu. Altını bulan çalışan, halının sahibi tarafından ödüllendirilirken firma sahibi de duyarlı davranışları dolayısıyla tüm çalışanlarını yemeğe götürdü.",
-          "yayin_tarihi": "Sat, 19 Dec 2026 17:57:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-21T14:44:50.544665"
+      "taranma_zamani": "2026-12-22T13:46:15.995221"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+          "ozet": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 13:04:17 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
           "ozet": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-          "yayin_tarihi": "Mon, 21 Dec 2026 10:10:48 +0000",
+          "yayin_tarihi": "Tue, 22 Dec 2026 08:46:11 +0000",
           "dil": "İngilizce"
         },
         {
@@ -68,82 +76,74 @@
           "dil": "İngilizce"
         },
         {
+          "baslik": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+          "ozet": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 10:40:42 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "What We Know About Iran’s Military Budget",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
           "ozet": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-          "yayin_tarihi": "Mon, 21 Dec 2026 10:11:10 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-          "ozet": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
-          "yayin_tarihi": "Sun, 20 Dec 2026 18:41:30 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Ukraine Launches New Strikes on Key Crimean Bridge",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-          "ozet": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
-          "yayin_tarihi": "Mon, 21 Dec 2026 10:14:39 +0000",
+          "yayin_tarihi": "Tue, 22 Dec 2026 08:46:47 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-21T14:44:50.544683"
+      "taranma_zamani": "2026-12-22T13:46:15.995246"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russia jams 60-70% of Starlink terminals in southern Ukraine — former defense minister",
+          "baslik": "Lavrov, Tunisian foreign minister discuss settlement in Middle East and North Africa",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2238887",
-          "ozet": "The Starlink satellite communication system is provided to Ukraine by Elon Musk's SpaceX",
-          "yayin_tarihi": "Mon, 21 Dec 2026 17:40:49 +0300",
+          "url": "https://tass.com/politics/2239393",
+          "ozet": "The sides also discussed \"current issues in traditionally friendly Russian-Tunisian relations and their further steady development,\" the Russian Foreign Ministry said",
+          "yayin_tarihi": "Tue, 22 Dec 2026 16:27:16 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Trade turnover between Georgia, Russia up 9.3% in January-November",
+          "baslik": "Deliveries of air defense missiles, EW systems to Russian troops increased — deputy PM",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2238881",
-          "ozet": "Russia's share in the republic’s total external trade volume equaled 10.2% in the reporting period",
-          "yayin_tarihi": "Mon, 21 Dec 2026 17:34:20 +0300",
+          "url": "https://tass.com/defense/2239391",
+          "ozet": "According to Denis Manturov, individual body armor supplies have also grown significantly",
+          "yayin_tarihi": "Tue, 22 Dec 2026 16:18:38 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Serbian minister rejects claims Russia behind factory blast",
+          "baslik": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2238873",
-          "ozet": "Throughout its history, the Serbian people have had no closer friend and no more reliable ally than Russia, Nenad Popovic said",
-          "yayin_tarihi": "Mon, 21 Dec 2026 17:12:42 +0300",
+          "url": "https://tass.com/politics/2239383",
+          "ozet": "Russia’s Battlegroup East inflicted more than 180 casualties on Ukrainian troops and destroyed four enemy motor vehicles in its area of responsibility over the past 24 hours, the Defense Ministry reported",
+          "yayin_tarihi": "Tue, 22 Dec 2026 16:09:14 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "West transformed Ukraine, Moldova into anti-Russian battering ram, SVR chief says",
+          "baslik": "Russian foreign minister, Arab League secretary general discuss situation in Persian Gulf",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2238869",
-          "ozet": "\"Westerners have already torn Ukraine and Moldova out of the CIS contour,\" Sergey Naryshkin said",
-          "yayin_tarihi": "Mon, 21 Dec 2026 17:11:22 +0300",
+          "url": "https://tass.com/politics/2239373",
+          "ozet": "The sides highly praised the progress in developing cooperation between Russia and Arab League member states",
+          "yayin_tarihi": "Tue, 22 Dec 2026 15:57:53 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Kremlin spokesman comments on possibility of ceasefire extension, EU sanctions",
+          "baslik": "Islamabad hails Moscow’s proposal to mediate in Pakistani-Afghani disputes — diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2238867",
-          "ozet": "Russia hopes that trilateral talks on Ukraine will continue after the New Year holidays, Dmitry Peskov said",
-          "yayin_tarihi": "Mon, 21 Dec 2026 17:07:39 +0300",
+          "url": "https://tass.com/politics/2239375",
+          "ozet": "According to Russian Ambassador to Pakistan Albert Khorev, the dialogue on the Afghan issue is maintained at the level of special representatives of the two countries, as well as within the framework of regional and international formats",
+          "yayin_tarihi": "Tue, 22 Dec 2026 15:55:32 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-21T14:44:50.544706"
+      "taranma_zamani": "2026-12-22T13:46:15.995268"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-21T14:44:50.544708"
+      "taranma_zamani": "2026-12-22T13:46:15.995270"
     },
     "zh": {
       "dil": "Çince",
@@ -189,7 +189,7 @@
           "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-21T14:44:50.544715"
+      "taranma_zamani": "2026-12-22T13:46:15.995397"
     }
   }
 }
