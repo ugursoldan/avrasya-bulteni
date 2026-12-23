@@ -1,10 +1,34 @@
 {
-  "olusturma_tarihi": "2026-12-22",
-  "olusturma_zamani": "2026-12-22T13:46:15.995420",
+  "olusturma_tarihi": "2026-12-23",
+  "olusturma_zamani": "2026-12-23T13:28:00.298830",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Türkiyenin kara yolu verileri milli yazılıma emanet",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html",
+          "ozet": "Anadolu’nun dört bir yanı yerli/milli geliştirilen yazılımla tarandı ve 15 cm hassasiyetle bir veri tabanı oluşturuldu. Bu tür verilerin yurt içinde kalmasının ‘milli güvenlik’ meselesi olduğuna değinen uzmanlar, Türkiye’nin yakın gelecekte yapacağı yerli navigasyon sistemi için de eldeki görüntülerin önemli bir havuz olacağı görüşünde.",
+          "yayin_tarihi": "Wed, 23 Dec 2026 11:00:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "ASELSAN, GÖKBAĞI projesiyle 198 uyduluk haberleşme sistemi kuracak",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/savunma/aselsan-gokbagi-projesiyle-198-uyduluk-haberlesme-sistemi-kuracak-967625.html",
+          "ozet": "ASELSAN’ın haberleşme alanında yarım asra yaklaşan birikiminin uzay teknolojilerindeki yansıması olan GÖKBAĞI Haberleşme Uydu Takımı, yurt içinde ve dışında stratejik kazanımlar sağlayacak.",
+          "yayin_tarihi": "Wed, 23 Dec 2026 13:35:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html",
+          "ozet": "Cumhurbaşkanı Erdoğan, \"Bazı çevrelerin Amerikan sineması, İngiliz edebiyatı, Rus romanı, Alman sanatı, Fransız tiyatrosu gibi tabirleri rahatça kullanırken söz konusu Türk sineması, Türk edebiyatı olunca farklı bir tavır içine girmeleri kuşkusuz her yönüyle izaha muhtaçtır\" dedi.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 18:33:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
           "kaynak": "www.trthaber.com",
@@ -20,134 +44,118 @@
           "ozet": "1 Ocak sabahı binlerce kişi Filistin için Galata Köprüsü’nde buluşacak. TÜGVA Yüksek İstişare Kurulu Üyesi Necmeddin Bilal Erdoğan, \"1 Ocak'ta bütün dünyaya Türkiye'nin bu konudaki liderliğini, insanlık ittifakını genişletmek için gayret ettiğini göstereceğiz\" dedi.",
           "yayin_tarihi": "Mon, 21 Dec 2026 11:48:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "AB, Made in EU için yine uzlaşamadı",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/dunya/ab-made-in-eu-icin-yine-uzlasamadi-967330.html",
-          "ozet": "Avrupa Birliği üyesi ülkeler 'Made in EU' düzenlemesinde uzlaşamadı. Brüksel'deki AB Daimi Temsilciler Komitesi toplantısından da sonuç çıkmadı. Müzakerelerin Litvanya dönem başkanlığında 2027 yılına kalması bekleniyor.",
-          "yayin_tarihi": "Mon, 21 Dec 2026 13:02:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "ABDnin savaş gemisi ihtiyacı: Türk tersaneleri bu işi başarabilir",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-967290.html",
-          "ozet": "Türkiye-ABD hattında gözler her ne kadar F-35 meselesinde olsa da arka planda savaş gemileri için de ciddi bir süreç yürütülüyor… ABD’nin savaş gemisi ihtiyacına işaret eden uzmanlar gerek yeni inşa gerek bakım/onarım/donatım faaliyetleri için en doğru adresin Türk tersaneleri olabileceği görüşünde.",
-          "yayin_tarihi": "Mon, 21 Dec 2026 10:00:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html",
-          "ozet": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü.",
-          "yayin_tarihi": "Sat, 19 Dec 2026 22:21:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-22T13:46:15.995221"
+      "taranma_zamani": "2026-12-23T13:28:00.298634"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+          "baslik": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-          "ozet": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 13:04:17 +0000",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+          "ozet": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+          "yayin_tarihi": "Wed, 23 Dec 2026 11:21:00 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+          "baslik": "Russia Attacks Ukraine Ahead of Christmas Truce",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-          "ozet": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 08:46:11 +0000",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+          "ozet": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+          "yayin_tarihi": "Wed, 23 Dec 2026 13:18:18 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+          "baslik": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-          "ozet": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-          "yayin_tarihi": "Mon, 21 Dec 2026 10:01:18 +0000",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+          "ozet": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 19:28:05 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+          "baslik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-          "ozet": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 10:40:42 +0000",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+          "ozet": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 21:00:05 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "What We Know About Iran’s Military Budget",
+          "baslik": "What to Know About the Mysterious New MERS Cases in China",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-          "ozet": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 08:46:47 +0000",
+          "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+          "ozet": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 14:28:54 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-22T13:46:15.995246"
+      "taranma_zamani": "2026-12-23T13:28:00.298656"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Lavrov, Tunisian foreign minister discuss settlement in Middle East and North Africa",
+          "baslik": "Russian deputy foreign minister sees no prerequisites for returning to arms control issue",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2239393",
-          "ozet": "The sides also discussed \"current issues in traditionally friendly Russian-Tunisian relations and their further steady development,\" the Russian Foreign Ministry said",
-          "yayin_tarihi": "Tue, 22 Dec 2026 16:27:16 +0300",
+          "url": "https://tass.com/politics/2240069",
+          "ozet": "\"In the future, certain modified approaches to the task of arms control will likely be required, taking into account the numerous lessons of the current period,\" Sergey Ryabkov stated",
+          "yayin_tarihi": "Wed, 23 Dec 2026 16:09:32 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Deliveries of air defense missiles, EW systems to Russian troops increased — deputy PM",
+          "baslik": "Russia, China won’t give in to West’s 'foolish whims' in nuclear sphere — senior diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2239391",
-          "ozet": "According to Denis Manturov, individual body armor supplies have also grown significantly",
-          "yayin_tarihi": "Tue, 22 Dec 2026 16:18:38 +0300",
+          "url": "https://tass.com/politics/2240055",
+          "ozet": "According to Sergey Ryabkov, the West hasn't come up with anything better, compared to a joint draft document by Moscow and Beijing on restricting weapons in space",
+          "yayin_tarihi": "Wed, 23 Dec 2026 15:40:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+          "baslik": "Deputy defense chief names most sought-after weapons in special op area",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2239383",
-          "ozet": "Russia’s Battlegroup East inflicted more than 180 casualties on Ukrainian troops and destroyed four enemy motor vehicles in its area of responsibility over the past 24 hours, the Defense Ministry reported",
-          "yayin_tarihi": "Tue, 22 Dec 2026 16:09:14 +0300",
+          "url": "https://tass.com/defense/2240047",
+          "ozet": "According to Army General Alexander Sanchik, the Russian equipment deployed in the special military operation area has proven its effectiveness in combat",
+          "yayin_tarihi": "Wed, 23 Dec 2026 15:35:41 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian foreign minister, Arab League secretary general discuss situation in Persian Gulf",
+          "baslik": "West’s public denials of seeking strategic defeat for Russia are unconvincing — diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2239373",
-          "ozet": "The sides highly praised the progress in developing cooperation between Russia and Arab League member states",
-          "yayin_tarihi": "Tue, 22 Dec 2026 15:57:53 +0300",
+          "url": "https://tass.com/politics/2240045",
+          "ozet": "Russian Deputy Foreign Minister Sergey Ryabkov refrained from \"predicting the extent of the possible inadequacy of further steps taken by London and Paris\"",
+          "yayin_tarihi": "Wed, 23 Dec 2026 15:30:14 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Islamabad hails Moscow’s proposal to mediate in Pakistani-Afghani disputes — diplomat",
+          "baslik": "Russian Olympic figure skating gold medalist Zagitova retires from sport at age 24",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2239375",
-          "ozet": "According to Russian Ambassador to Pakistan Albert Khorev, the dialogue on the Afghan issue is maintained at the level of special representatives of the two countries, as well as within the framework of regional and international formats",
-          "yayin_tarihi": "Tue, 22 Dec 2026 15:55:32 +0300",
+          "url": "https://tass.com/sports/2240037",
+          "ozet": "Alina Zagitova said that she would continue participating in figure skating ice shows",
+          "yayin_tarihi": "Wed, 23 Dec 2026 15:22:04 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-22T13:46:15.995268"
+      "taranma_zamani": "2026-12-23T13:28:00.298683"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-22T13:46:15.995270"
+      "taranma_zamani": "2026-12-23T13:28:00.298685"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "中国五大经济强省投资失速　年轻人谋生难",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/2026/12/23/chinas-economy-livelihood-issues-private-sector-youth-unemployment/",
+          "ozet": "中国五个经济大省近日陆续公布的经济数据显示，今年前11个月，广东、江苏、山东、浙江及四川的固定资产投资全部出现负增长，其中四个省份降幅超过一成。与此同时，不少年轻人在社交平台上诉说求职困难，交流如何节省日常生活开支。",
+          "yayin_tarihi": "Wed, 23 Dec 2026 06:18:28 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "台湾网红在云南穿藏服拍照引发论战　学者：恐掩盖藏文化被抹灭事实",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "哈尔滨市一家定点屠宰企业被揭发长期违规屠宰濒死病猪，但该厂上报的每批肉品均取得检验合格证。中国食安办等四部门12月19日约谈哈尔滨市政府主要负责人。一名山东业内人士向本台披露，收购病死猪并跨省运往肉品加工厂的产业链已存在多年。",
           "yayin_tarihi": "Sat, 19 Dec 2026 16:31:47 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "效仿中国：越南使用人工智能摄像头分析全民行为  安全机构“中国化”进程仍在继续",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/18/vietnam-ai-cameras-monitor-public-behavior-china-model/",
-          "ozet": "据本台越南语组报道，越南首都河内是最早将集成于公共摄像头中的人工智能（AI）技术大规模应用于分析和识别市民各项行为的地方之一。",
-          "yayin_tarihi": "Fri, 18 Dec 2026 18:58:04 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-22T13:46:15.995397"
+      "taranma_zamani": "2026-12-23T13:28:00.298691"
     }
   }
 }
