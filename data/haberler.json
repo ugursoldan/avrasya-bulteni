@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-23",
-  "olusturma_zamani": "2026-12-23T13:28:00.298830",
+  "olusturma_tarihi": "2026-12-24",
+  "olusturma_zamani": "2026-12-24T13:34:54.597076",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "ABD'nin savaş gemileri Türk tersanelerinde inşa edilebilir",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir-967756.html",
+          "ozet": "Milli Savunma Bakanlığı, ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde inşa edilmesi konusunun Washington'daki temaslarda görüşüldüğünü, iki ülke arasında geliştirilecek iş birliğinin somut projelere dönüştürülmesi için temasların süreceğini aktardı.",
+          "yayin_tarihi": "Thu, 24 Dec 2026 12:00:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Bakan Kacır: Türkiye'nin otomotiv sektörü Made in EUya hazır",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-turkiyenin-otomotiv-sektoru-made-in-euya-hazir-967761.html",
+          "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in Europe (AB Sanayi Hızlandırıcı Yasası) düzenlemesinde, Türkiye'nin kapsam içinde olması için diplomatik girişimlerini sürdüreceklerini belirtti.",
+          "yayin_tarihi": "Thu, 24 Dec 2026 12:55:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Türkiyenin kara yolu verileri milli yazılıma emanet",
           "kaynak": "www.trthaber.com",
@@ -28,35 +44,19 @@
           "ozet": "Cumhurbaşkanı Erdoğan, \"Bazı çevrelerin Amerikan sineması, İngiliz edebiyatı, Rus romanı, Alman sanatı, Fransız tiyatrosu gibi tabirleri rahatça kullanırken söz konusu Türk sineması, Türk edebiyatı olunca farklı bir tavır içine girmeleri kuşkusuz her yönüyle izaha muhtaçtır\" dedi.",
           "yayin_tarihi": "Tue, 22 Dec 2026 18:33:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html",
-          "ozet": "Türkiye'de 2025 yılında 15-24 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı yüzde 14,8; 15-29 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı ise yüzde 22,5 olarak belirlendi.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 10:12:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "1 Ocak'ta Galata Köprüsü'nde tarihi buluşma",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html",
-          "ozet": "1 Ocak sabahı binlerce kişi Filistin için Galata Köprüsü’nde buluşacak. TÜGVA Yüksek İstişare Kurulu Üyesi Necmeddin Bilal Erdoğan, \"1 Ocak'ta bütün dünyaya Türkiye'nin bu konudaki liderliğini, insanlık ittifakını genişletmek için gayret ettiğini göstereceğiz\" dedi.",
-          "yayin_tarihi": "Mon, 21 Dec 2026 11:48:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-23T13:28:00.298634"
+      "taranma_zamani": "2026-12-24T13:34:54.596859"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+          "baslik": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-          "ozet": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-          "yayin_tarihi": "Wed, 23 Dec 2026 11:21:00 +0000",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+          "ozet": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+          "yayin_tarihi": "Thu, 24 Dec 2026 10:27:31 +0000",
           "dil": "İngilizce"
         },
         {
@@ -64,15 +64,15 @@
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
           "ozet": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-          "yayin_tarihi": "Wed, 23 Dec 2026 13:18:18 +0000",
+          "yayin_tarihi": "Thu, 24 Dec 2026 08:58:13 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+          "baslik": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-          "ozet": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 19:28:05 +0000",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+          "ozet": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+          "yayin_tarihi": "Wed, 23 Dec 2026 14:32:16 +0000",
           "dil": "İngilizce"
         },
         {
@@ -84,70 +84,94 @@
           "dil": "İngilizce"
         },
         {
-          "baslik": "What to Know About the Mysterious New MERS Cases in China",
+          "baslik": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-          "ozet": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 14:28:54 +0000",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+          "ozet": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 19:28:05 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-23T13:28:00.298656"
+      "taranma_zamani": "2026-12-24T13:34:54.596880"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russian deputy foreign minister sees no prerequisites for returning to arms control issue",
+          "baslik": "Russian judokas to wrestle at 2027 IJF Grand Prix in France under neutral status",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2240069",
-          "ozet": "\"In the future, certain modified approaches to the task of arms control will likely be required, taking into account the numerous lessons of the current period,\" Sergey Ryabkov stated",
-          "yayin_tarihi": "Wed, 23 Dec 2026 16:09:32 +0300",
+          "url": "https://tass.com/sports/2240625",
+          "ozet": "The 2027 Paris Grand Slam tournament will take place in the French capital on February 5-7",
+          "yayin_tarihi": "Thu, 24 Dec 2026 16:26:27 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia, China won’t give in to West’s 'foolish whims' in nuclear sphere — senior diplomat",
+          "baslik": "Kiev keeps 'meat grinder' running non-stop in 2026 — MFA",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2240055",
-          "ozet": "According to Sergey Ryabkov, the West hasn't come up with anything better, compared to a joint draft document by Moscow and Beijing on restricting weapons in space",
-          "yayin_tarihi": "Wed, 23 Dec 2026 15:40:00 +0300",
+          "url": "https://tass.com/politics/2240617",
+          "ozet": "Ukraine as a state and a society, and Ukrainians as a people, are facing existential challenges on an unprecedented scale, particularly on the demographic front, Maria Zakharova noted",
+          "yayin_tarihi": "Thu, 24 Dec 2026 16:24:06 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Deputy defense chief names most sought-after weapons in special op area",
+          "baslik": "Russia to respond in kind to tighter EU controls on diplomats’ travel — MFA",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2240047",
-          "ozet": "According to Army General Alexander Sanchik, the Russian equipment deployed in the special military operation area has proven its effectiveness in combat",
-          "yayin_tarihi": "Wed, 23 Dec 2026 15:35:41 +0300",
+          "url": "https://tass.com/politics/2240623",
+          "ozet": "Under its 22nd package of sanctions against Russia, the EU has authorized member states to require Russian diplomats and their family members to notify the authorities when crossing the borders of their country of accreditation starting March 19, 2027",
+          "yayin_tarihi": "Thu, 24 Dec 2026 16:24:03 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "West’s public denials of seeking strategic defeat for Russia are unconvincing — diplomat",
+          "baslik": "Russia vows response to Japan’s remilitarization push — diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2240045",
-          "ozet": "Russian Deputy Foreign Minister Sergey Ryabkov refrained from \"predicting the extent of the possible inadequacy of further steps taken by London and Paris\"",
-          "yayin_tarihi": "Wed, 23 Dec 2026 15:30:14 +0300",
+          "url": "https://tass.com/politics/2240619",
+          "ozet": "Moscow calls on the Japanese leadership not to ignore lessons from history, reject revanchist ambitions and return to the path of peaceful development, Maria Zakharova said",
+          "yayin_tarihi": "Thu, 24 Dec 2026 16:22:21 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian Olympic figure skating gold medalist Zagitova retires from sport at age 24",
+          "baslik": "Kiev directly involved in terrorist activities in Africa — Russian diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/sports/2240037",
-          "ozet": "Alina Zagitova said that she would continue participating in figure skating ice shows",
-          "yayin_tarihi": "Wed, 23 Dec 2026 15:22:04 +0300",
+          "url": "https://tass.com/politics/2240609",
+          "ozet": "This is now becoming something of an open secret, and some believe that it is no longer even a secret, but an absolutely proven fact, Maria Zakharova added",
+          "yayin_tarihi": "Thu, 24 Dec 2026 16:11:46 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-23T13:28:00.298683"
+      "taranma_zamani": "2026-12-24T13:34:54.596906"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-23T13:28:00.298685"
+      "taranma_zamani": "2026-12-24T13:34:54.596908"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "中国各地圣诞树频遭撤除　学者：打压宗教",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/china-ban-christmas-tree/",
+          "ozet": "圣诞节前夕中国各地发生圣诞树突然被火速拆除、圣诞装饰遭撤除的情况。各商家与学校近日也纷纷贴出的公告，表示将会遵守官方限制，不在圣诞节期间设置、悬挂圣诞节等有关“西方节日”元素的装饰，并宣导应竖立正确节日观念，弘扬中华优秀文化。",
+          "yayin_tarihi": "Thu, 24 Dec 2026 10:46:51 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "从地下到流媒体：中国独立电影另探生路",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2026/12/24/indie-film-cinema-china-ban-cathayplay/",
+          "ozet": "中国独立电影和影展频频被打压，公开放映已成奢梦，致力华语独立电影的流媒体CathayPlay问世后，中国独立电影人有了被看见的契机。",
+          "yayin_tarihi": "Thu, 24 Dec 2026 08:19:41 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "美中贸易休战延至2027年7月",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/",
+          "ozet": "美国财政部长斯科特·贝森特（Scott Bessent）12月23日宣布，美国与中国已同意将根据《釜山协议》达成的贸易休战协议延长六个月，将原定于2027年1月10日到期的期限，延至2027年7月10日。",
+          "yayin_tarihi": "Thu, 24 Dec 2026 07:10:59 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "中国五大经济强省投资失速　年轻人谋生难",
           "kaynak": "www.rfa.org",
@@ -163,33 +187,9 @@
           "ozet": "有台湾网红在云南穿藏族服饰拍照于社群平台发布，引发网民对于游客赴藏区穿藏服拍照的所谓“文化体验”的论战。学者指出，中国政府高度管控游客进入藏区，而且对于藏区实施汉化政策，所谓的文化体验”正是要掩盖藏人文化宗教和语言遭抹灭的事实。",
           "yayin_tarihi": "Mon, 21 Dec 2026 11:19:06 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "《沙丘3》“甜茶”戏服灵感源自达赖喇嘛 中国首映礼取消",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/21/dune-3-costume-for-timothee-chalamet-inspired-by-dalailama-china-premiere-cancelled/",
-          "ozet": "电影《沙丘3》官方微博12月19日宣布，原定于12月21日及22日举办的中国首映礼及相关观影活动，因活动安排调整，决定全部取消。官宣未说明具体原因，但此前，该片服装设计师在采访中透露，片中男主角穿的一件长袍戏服灵感源自达赖喇嘛。",
-          "yayin_tarihi": "Mon, 21 Dec 2026 06:45:02 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "四千公里飞到迈阿密  抗议习近平两秒钟 -- 一位G20场边抗议者的速写",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/20/g20-protester-chinademocracyparty/",
-          "ozet": "是什么原因，让姜晓明，连同他中国民主党的战友们，从美国西岸飞行四千公里，准备各种道具，在路边站等大半天，还要面对极可能是中国官方组织的”爱国侨胞”的干扰甚至暴力推挤，只为了习近平车队通过时对它喊两秒钟口号？",
-          "yayin_tarihi": "Sun, 20 Dec 2026 05:17:03 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "哈尔滨病猪案　业内人士揭跨省收购链",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/shehui/2026/12/19/china-harbin-dead-pigs-investigative-report-pork-food-safety/",
-          "ozet": "哈尔滨市一家定点屠宰企业被揭发长期违规屠宰濒死病猪，但该厂上报的每批肉品均取得检验合格证。中国食安办等四部门12月19日约谈哈尔滨市政府主要负责人。一名山东业内人士向本台披露，收购病死猪并跨省运往肉品加工厂的产业链已存在多年。",
-          "yayin_tarihi": "Sat, 19 Dec 2026 16:31:47 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-23T13:28:00.298691"
+      "taranma_zamani": "2026-12-24T13:34:54.596915"
     }
   }
 }
