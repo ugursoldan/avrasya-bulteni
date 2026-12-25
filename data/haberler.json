@@ -1,6 +1,6 @@
 {
-  "olusturma_tarihi": "2026-12-24",
-  "olusturma_zamani": "2026-12-24T13:34:54.597076",
+  "olusturma_tarihi": "2026-12-25",
+  "olusturma_zamani": "2026-12-25T13:26:11.093776",
   "diller": {
     "tr": {
       "dil": "Türkçe",
@@ -11,14 +11,6 @@
           "url": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir-967756.html",
           "ozet": "Milli Savunma Bakanlığı, ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde inşa edilmesi konusunun Washington'daki temaslarda görüşüldüğünü, iki ülke arasında geliştirilecek iş birliğinin somut projelere dönüştürülmesi için temasların süreceğini aktardı.",
           "yayin_tarihi": "Thu, 24 Dec 2026 12:00:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Bakan Kacır: Türkiye'nin otomotiv sektörü Made in EUya hazır",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-turkiyenin-otomotiv-sektoru-made-in-euya-hazir-967761.html",
-          "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in Europe (AB Sanayi Hızlandırıcı Yasası) düzenlemesinde, Türkiye'nin kapsam içinde olması için diplomatik girişimlerini sürdüreceklerini belirtti.",
-          "yayin_tarihi": "Thu, 24 Dec 2026 12:55:00 +0300",
           "dil": "Türkçe"
         },
         {
@@ -44,19 +36,51 @@
           "ozet": "Cumhurbaşkanı Erdoğan, \"Bazı çevrelerin Amerikan sineması, İngiliz edebiyatı, Rus romanı, Alman sanatı, Fransız tiyatrosu gibi tabirleri rahatça kullanırken söz konusu Türk sineması, Türk edebiyatı olunca farklı bir tavır içine girmeleri kuşkusuz her yönüyle izaha muhtaçtır\" dedi.",
           "yayin_tarihi": "Tue, 22 Dec 2026 18:33:00 +0300",
           "dil": "Türkçe"
+        },
+        {
+          "baslik": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html",
+          "ozet": "Türkiye'de 2025 yılında 15-24 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı yüzde 14,8; 15-29 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı ise yüzde 22,5 olarak belirlendi.",
+          "yayin_tarihi": "Tue, 22 Dec 2026 10:12:00 +0300",
+          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-24T13:34:54.596859"
+      "taranma_zamani": "2026-12-25T13:26:11.093601"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+          "ozet": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
+          "yayin_tarihi": "Fri, 25 Dec 2026 05:01:28 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+          "ozet": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
+          "yayin_tarihi": "Fri, 25 Dec 2026 05:01:20 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Christmas Truce in Ukraine Mostly Holds, So Far",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+          "ozet": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+          "yayin_tarihi": "Thu, 24 Dec 2026 18:10:23 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
           "ozet": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
-          "yayin_tarihi": "Thu, 24 Dec 2026 10:27:31 +0000",
+          "yayin_tarihi": "Thu, 24 Dec 2026 15:47:46 +0000",
           "dil": "İngilizce"
         },
         {
@@ -66,88 +90,72 @@
           "ozet": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
           "yayin_tarihi": "Thu, 24 Dec 2026 08:58:13 +0000",
           "dil": "İngilizce"
-        },
-        {
-          "baslik": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-          "ozet": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-          "yayin_tarihi": "Wed, 23 Dec 2026 14:32:16 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-          "ozet": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 21:00:05 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-          "ozet": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 19:28:05 +0000",
-          "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-24T13:34:54.596880"
+      "taranma_zamani": "2026-12-25T13:26:11.093614"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russian judokas to wrestle at 2027 IJF Grand Prix in France under neutral status",
+          "baslik": "Russia’s upper house passes more than 500 laws in 2026",
           "kaynak": "tass.com",
-          "url": "https://tass.com/sports/2240625",
-          "ozet": "The 2027 Paris Grand Slam tournament will take place in the French capital on February 5-7",
-          "yayin_tarihi": "Thu, 24 Dec 2026 16:26:27 +0300",
+          "url": "https://tass.com/politics/2241231",
+          "ozet": "During the year, senators introduced 192 bills",
+          "yayin_tarihi": "Fri, 25 Dec 2026 16:23:51 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Kiev keeps 'meat grinder' running non-stop in 2026 — MFA",
+          "baslik": "Israel's new government will not change policy toward Iran — foreign minister",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2240617",
-          "ozet": "Ukraine as a state and a society, and Ukrainians as a people, are facing existential challenges on an unprecedented scale, particularly on the demographic front, Maria Zakharova noted",
-          "yayin_tarihi": "Thu, 24 Dec 2026 16:24:06 +0300",
+          "url": "https://tass.com/world/2241227",
+          "ozet": "Israeli forces continue to attack the Gaza Strip and kill civilians, Abbas Araghchi said",
+          "yayin_tarihi": "Fri, 25 Dec 2026 16:20:21 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia to respond in kind to tighter EU controls on diplomats’ travel — MFA",
+          "baslik": "Putin praises government for ensuring full economic stability in 2026",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2240623",
-          "ozet": "Under its 22nd package of sanctions against Russia, the EU has authorized member states to require Russian diplomats and their family members to notify the authorities when crossing the borders of their country of accreditation starting March 19, 2027",
-          "yayin_tarihi": "Thu, 24 Dec 2026 16:24:03 +0300",
+          "url": "https://tass.com/economy/2241223",
+          "ozet": "That is the most important thing, the Russian president said",
+          "yayin_tarihi": "Fri, 25 Dec 2026 16:11:33 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia vows response to Japan’s remilitarization push — diplomat",
+          "baslik": "Russian economy standing firmly on its feet, growing 10% over past 3 years — Novak",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2240619",
-          "ozet": "Moscow calls on the Japanese leadership not to ignore lessons from history, reject revanchist ambitions and return to the path of peaceful development, Maria Zakharova said",
-          "yayin_tarihi": "Thu, 24 Dec 2026 16:22:21 +0300",
+          "url": "https://tass.com/economy/2241225",
+          "ozet": "Investments have increased by 36% over four years",
+          "yayin_tarihi": "Fri, 25 Dec 2026 16:11:23 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Kiev directly involved in terrorist activities in Africa — Russian diplomat",
+          "baslik": "Russia must become leading civilizational center of multipolar world — lawmaker",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2240609",
-          "ozet": "This is now becoming something of an open secret, and some believe that it is no longer even a secret, but an absolutely proven fact, Maria Zakharova added",
-          "yayin_tarihi": "Thu, 24 Dec 2026 16:11:46 +0300",
+          "url": "https://tass.com/politics/2241221",
+          "ozet": "According to Leonid Slutsky, Russia is the historical core of \"the Russian world,\" and its appeal beyond the country’s borders depends on Russia’s developmen",
+          "yayin_tarihi": "Fri, 25 Dec 2026 16:09:06 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-24T13:34:54.596906"
+      "taranma_zamani": "2026-12-25T13:26:11.093641"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-24T13:34:54.596908"
+      "taranma_zamani": "2026-12-25T13:26:11.093643"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "（独家） 中国国防科技大学遭美列管12年本月仍採購英伟达管制產品",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/nudt-nvdia-rtx4090/",
+          "ozet": "自由亚洲电台查阅公开采购记录，發現中国人民解放军国防科技大学11月首次招标搭载英伟达RTX 4090显卡的工作站，之後由中瑞博信项目管理集团有限公司，以人民币4万8000元获列为“预成交供应商”。",
+          "yayin_tarihi": "Thu, 24 Dec 2026 19:02:44 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "中国各地圣诞树频遭撤除　学者：打压宗教",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "中国五个经济大省近日陆续公布的经济数据显示，今年前11个月，广东、江苏、山东、浙江及四川的固定资产投资全部出现负增长，其中四个省份降幅超过一成。与此同时，不少年轻人在社交平台上诉说求职困难，交流如何节省日常生活开支。",
           "yayin_tarihi": "Wed, 23 Dec 2026 06:18:28 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "台湾网红在云南穿藏服拍照引发论战　学者：恐掩盖藏文化被抹灭事实",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/21/tibet-costume-dispute/",
-          "ozet": "有台湾网红在云南穿藏族服饰拍照于社群平台发布，引发网民对于游客赴藏区穿藏服拍照的所谓“文化体验”的论战。学者指出，中国政府高度管控游客进入藏区，而且对于藏区实施汉化政策，所谓的文化体验”正是要掩盖藏人文化宗教和语言遭抹灭的事实。",
-          "yayin_tarihi": "Mon, 21 Dec 2026 11:19:06 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-24T13:34:54.596915"
+      "taranma_zamani": "2026-12-25T13:26:11.093648"
     }
   }
 }
