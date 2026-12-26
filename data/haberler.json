@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-25",
-  "olusturma_zamani": "2026-12-25T13:26:11.093776",
+  "olusturma_tarihi": "2026-12-26",
+  "olusturma_zamani": "2026-12-26T12:44:21.677708",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
+          "ozet": "İzmir'de yürütülecek kentsel dönüşüm uygulamaları kapsamında hak sahiplerine bir konut için 875 bin liraya kadar hibe, 875 bin liraya kadar kredi ve tek seferlik 125 bin lira tahliye desteği verilebilecek.",
+          "yayin_tarihi": "Sat, 26 Dec 2026 09:22:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html",
+          "ozet": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona erdi.",
+          "yayin_tarihi": "Sat, 26 Dec 2026 00:50:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "ABD'nin savaş gemileri Türk tersanelerinde inşa edilebilir",
           "kaynak": "www.trthaber.com",
@@ -28,29 +44,37 @@
           "ozet": "ASELSAN’ın haberleşme alanında yarım asra yaklaşan birikiminin uzay teknolojilerindeki yansıması olan GÖKBAĞI Haberleşme Uydu Takımı, yurt içinde ve dışında stratejik kazanımlar sağlayacak.",
           "yayin_tarihi": "Wed, 23 Dec 2026 13:35:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html",
-          "ozet": "Cumhurbaşkanı Erdoğan, \"Bazı çevrelerin Amerikan sineması, İngiliz edebiyatı, Rus romanı, Alman sanatı, Fransız tiyatrosu gibi tabirleri rahatça kullanırken söz konusu Türk sineması, Türk edebiyatı olunca farklı bir tavır içine girmeleri kuşkusuz her yönüyle izaha muhtaçtır\" dedi.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 18:33:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html",
-          "ozet": "Türkiye'de 2025 yılında 15-24 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı yüzde 14,8; 15-29 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı ise yüzde 22,5 olarak belirlendi.",
-          "yayin_tarihi": "Tue, 22 Dec 2026 10:12:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-25T13:26:11.093601"
+      "taranma_zamani": "2026-12-26T12:44:21.677381"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
+        {
+          "baslik": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "ozet": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+          "yayin_tarihi": "Sat, 26 Dec 2026 11:36:11 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+          "ozet": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+          "yayin_tarihi": "Sat, 26 Dec 2026 10:01:33 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "ozet": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+          "yayin_tarihi": "Fri, 25 Dec 2026 17:47:16 +0000",
+          "dil": "İngilizce"
+        },
         {
           "baslik": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
           "kaynak": "rss.nytimes.com",
@@ -66,90 +90,82 @@
           "ozet": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
           "yayin_tarihi": "Fri, 25 Dec 2026 05:01:20 +0000",
           "dil": "İngilizce"
-        },
-        {
-          "baslik": "Christmas Truce in Ukraine Mostly Holds, So Far",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-          "ozet": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-          "yayin_tarihi": "Thu, 24 Dec 2026 18:10:23 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-          "ozet": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
-          "yayin_tarihi": "Thu, 24 Dec 2026 15:47:46 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Russia Attacks Ukraine Ahead of Christmas Truce",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-          "ozet": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-          "yayin_tarihi": "Thu, 24 Dec 2026 08:58:13 +0000",
-          "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-25T13:26:11.093614"
+      "taranma_zamani": "2026-12-26T12:44:21.677398"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russia’s upper house passes more than 500 laws in 2026",
+          "baslik": "Russian forces strictly observed ceasefire regime on December 24-26 — top brass",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2241231",
-          "ozet": "During the year, senators introduced 192 bills",
-          "yayin_tarihi": "Fri, 25 Dec 2026 16:23:51 +0300",
+          "url": "https://tass.com/defense/2241503",
+          "ozet": "Missile troops, aviation, all types of long-range high-precision weapons, and unmanned aerial vehicles of Russia and Ukraine did not produced strikes",
+          "yayin_tarihi": "Sat, 26 Dec 2026 14:25:27 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Israel's new government will not change policy toward Iran — foreign minister",
+          "baslik": "Russian military satellite delivered into target orbit - Defense Ministry",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2241227",
-          "ozet": "Israeli forces continue to attack the Gaza Strip and kill civilians, Abbas Araghchi said",
-          "yayin_tarihi": "Fri, 25 Dec 2026 16:20:21 +0300",
+          "url": "https://tass.com/defense/2241501",
+          "ozet": "he ministry reported earlier that a combat team of the Aerospace Forces’ Space Troops had successfully launched a Soyuz-2.1b medium-class carrier rocket with a military satellite from the Plesetsk spaceport in northwestern Russia on December 26",
+          "yayin_tarihi": "Sat, 26 Dec 2026 14:24:31 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Putin praises government for ensuring full economic stability in 2026",
+          "baslik": "Russian air defenses intercept 248 Ukrainian UAVs over past day — top brass",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2241223",
-          "ozet": "That is the most important thing, the Russian president said",
-          "yayin_tarihi": "Fri, 25 Dec 2026 16:11:33 +0300",
+          "url": "https://tass.com/defense/2241499",
+          "ozet": "Air defense capabilities shot down fixed-wing unmanned aerial vehicles over the past 24 hours",
+          "yayin_tarihi": "Sat, 26 Dec 2026 13:16:33 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian economy standing firmly on its feet, growing 10% over past 3 years — Novak",
+          "baslik": "Air defenses down 87 Ukrainian drones over Russian regions overnight — top brass",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2241225",
-          "ozet": "Investments have increased by 36% over four years",
-          "yayin_tarihi": "Fri, 25 Dec 2026 16:11:23 +0300",
+          "url": "https://tass.com/defense/2241473",
+          "ozet": "Air defense units destroyed fixed-wing unmanned aerial vehicles over the territories of the Astrakhan, Belgorod, Bryansk, Voronezh, Saratov, Nizhny Novgorod, Penza and Rostov Regions, the Republic of Chuvashia, the Republics of Mari El and Crimea",
+          "yayin_tarihi": "Sat, 26 Dec 2026 10:08:14 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia must become leading civilizational center of multipolar world — lawmaker",
+          "baslik": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2241221",
-          "ozet": "According to Leonid Slutsky, Russia is the historical core of \"the Russian world,\" and its appeal beyond the country’s borders depends on Russia’s developmen",
-          "yayin_tarihi": "Fri, 25 Dec 2026 16:09:06 +0300",
+          "url": "https://tass.com/defense/2241477",
+          "ozet": "The Russian Armed Forces carried out a massive strike",
+          "yayin_tarihi": "Sat, 26 Dec 2026 10:06:42 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-25T13:26:11.093641"
+      "taranma_zamani": "2026-12-26T12:44:21.677448"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-25T13:26:11.093643"
+      "taranma_zamani": "2026-12-26T12:44:21.677450"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
         {
-          "baslik": "（独家） 中国国防科技大学遭美列管12年本月仍採購英伟达管制產品",
+          "baslik": "毛泽东诞辰133周年 民众聚集湖南韶山喊“革命无罪、造反有理” ",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/26/crowds-gather-in-shaoshan-hunan-for-133rd-anniversary-mao-zedong-birth/",
+          "ozet": "12月26日是中国已故领导人毛泽东诞辰133周年纪念日。在毛泽东故乡湖南韶山的毛泽东广场，25日晚涌入大量人潮，群众高喊“革命无罪、造反有理”等口号。",
+          "yayin_tarihi": "Sat, 26 Dec 2026 08:22:27 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "中国年末“欠薪维权”频发 官媒称“经济寒冬论”是流感病毒",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/26/china-economic-downturn/",
+          "ozet": "根据X平台帐号“李老师不是你老师”近日发布的贴文可看到，光是12月该平台转发的“欠薪维权”事件就超过十起，工资拖欠时常从数月到数年不等，让网民哀号：“临聘的是机器人不用吃饭、不用生活吗？”",
+          "yayin_tarihi": "Sat, 26 Dec 2026 07:19:45 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "（独家） 中国国防科技大学遭美列管12年  本月仍採購英伟达管制產品",
           "kaynak": "www.rfa.org",
           "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/nudt-nvdia-rtx4090/",
           "ozet": "自由亚洲电台查阅公开采购记录，發現中国人民解放军国防科技大学11月首次招标搭载英伟达RTX 4090显卡的工作站，之後由中瑞博信项目管理集团有限公司，以人民币4万8000元获列为“预成交供应商”。",
@@ -171,25 +187,9 @@
           "ozet": "中国独立电影和影展频频被打压，公开放映已成奢梦，致力华语独立电影的流媒体CathayPlay问世后，中国独立电影人有了被看见的契机。",
           "yayin_tarihi": "Thu, 24 Dec 2026 08:19:41 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "美中贸易休战延至2027年7月",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/",
-          "ozet": "美国财政部长斯科特·贝森特（Scott Bessent）12月23日宣布，美国与中国已同意将根据《釜山协议》达成的贸易休战协议延长六个月，将原定于2027年1月10日到期的期限，延至2027年7月10日。",
-          "yayin_tarihi": "Thu, 24 Dec 2026 07:10:59 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "中国五大经济强省投资失速　年轻人谋生难",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/2026/12/23/chinas-economy-livelihood-issues-private-sector-youth-unemployment/",
-          "ozet": "中国五个经济大省近日陆续公布的经济数据显示，今年前11个月，广东、江苏、山东、浙江及四川的固定资产投资全部出现负增长，其中四个省份降幅超过一成。与此同时，不少年轻人在社交平台上诉说求职困难，交流如何节省日常生活开支。",
-          "yayin_tarihi": "Wed, 23 Dec 2026 06:18:28 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-25T13:26:11.093648"
+      "taranma_zamani": "2026-12-26T12:44:21.677458"
     }
   }
 }
