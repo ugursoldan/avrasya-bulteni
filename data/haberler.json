@@ -1,10 +1,26 @@
 {
-  "olusturma_tarihi": "2026-12-26",
-  "olusturma_zamani": "2026-12-26T12:44:21.677708",
+  "olusturma_tarihi": "2026-12-27",
+  "olusturma_zamani": "2026-12-27T12:55:42.413650",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html",
+          "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Cumhurbaşkanı Recep Tayyip Erdoğan'ın İzmir için açıkladığı \"Yarısı Bizden\" kampanyasının detaylarını paylaştı.",
+          "yayin_tarihi": "Sat, 26 Dec 2026 15:39:00 +0300",
+          "dil": "Türkçe"
+        },
+        {
+          "baslik": "Ramazan imsakiyeleri erişime açıldı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/ramazan-imsakiyeleri-erisime-acildi-967996.html",
+          "ozet": "Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını duyurdu.",
+          "yayin_tarihi": "Sat, 26 Dec 2026 22:09:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
           "kaynak": "www.trthaber.com",
@@ -28,122 +44,106 @@
           "ozet": "Milli Savunma Bakanlığı, ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde inşa edilmesi konusunun Washington'daki temaslarda görüşüldüğünü, iki ülke arasında geliştirilecek iş birliğinin somut projelere dönüştürülmesi için temasların süreceğini aktardı.",
           "yayin_tarihi": "Thu, 24 Dec 2026 12:00:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Türkiyenin kara yolu verileri milli yazılıma emanet",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html",
-          "ozet": "Anadolu’nun dört bir yanı yerli/milli geliştirilen yazılımla tarandı ve 15 cm hassasiyetle bir veri tabanı oluşturuldu. Bu tür verilerin yurt içinde kalmasının ‘milli güvenlik’ meselesi olduğuna değinen uzmanlar, Türkiye’nin yakın gelecekte yapacağı yerli navigasyon sistemi için de eldeki görüntülerin önemli bir havuz olacağı görüşünde.",
-          "yayin_tarihi": "Wed, 23 Dec 2026 11:00:00 +0300",
-          "dil": "Türkçe"
-        },
-        {
-          "baslik": "ASELSAN, GÖKBAĞI projesiyle 198 uyduluk haberleşme sistemi kuracak",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/savunma/aselsan-gokbagi-projesiyle-198-uyduluk-haberlesme-sistemi-kuracak-967625.html",
-          "ozet": "ASELSAN’ın haberleşme alanında yarım asra yaklaşan birikiminin uzay teknolojilerindeki yansıması olan GÖKBAĞI Haberleşme Uydu Takımı, yurt içinde ve dışında stratejik kazanımlar sağlayacak.",
-          "yayin_tarihi": "Wed, 23 Dec 2026 13:35:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-26T12:44:21.677381"
+      "taranma_zamani": "2026-12-27T12:55:42.413542"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "How Ukraine Is Fighting Russia Around the World",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+          "ozet": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+          "yayin_tarihi": "Sun, 27 Dec 2026 10:00:59 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "In Yemen, an Ancient Port City Girds for War",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+          "ozet": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
+          "yayin_tarihi": "Sun, 27 Dec 2026 10:01:02 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Will Serbia’s New Government Take On Russia?",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+          "ozet": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+          "yayin_tarihi": "Sun, 27 Dec 2026 05:01:22 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+          "ozet": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
+          "yayin_tarihi": "Sun, 27 Dec 2026 05:01:10 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
           "ozet": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-          "yayin_tarihi": "Sat, 26 Dec 2026 11:36:11 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-          "ozet": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-          "yayin_tarihi": "Sat, 26 Dec 2026 10:01:33 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-          "ozet": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-          "yayin_tarihi": "Fri, 25 Dec 2026 17:47:16 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-          "ozet": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
-          "yayin_tarihi": "Fri, 25 Dec 2026 05:01:28 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-          "ozet": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
-          "yayin_tarihi": "Fri, 25 Dec 2026 05:01:20 +0000",
+          "yayin_tarihi": "Sat, 26 Dec 2026 17:51:00 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-26T12:44:21.677398"
+      "taranma_zamani": "2026-12-27T12:55:42.413559"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Russian forces strictly observed ceasefire regime on December 24-26 — top brass",
+          "baslik": "Ukraine says say Starlink’s speed restrictions hinder its ability to fight — newspaper",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2241503",
-          "ozet": "Missile troops, aviation, all types of long-range high-precision weapons, and unmanned aerial vehicles of Russia and Ukraine did not produced strikes",
-          "yayin_tarihi": "Sat, 26 Dec 2026 14:25:27 +0300",
+          "url": "https://tass.com/world/2241671",
+          "ozet": "The situation has not returned to normal, the Sunday Times reported, citing 225th assault regiment commander Oleg Shyriayev",
+          "yayin_tarihi": "Sun, 27 Dec 2026 15:23:59 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian military satellite delivered into target orbit - Defense Ministry",
+          "baslik": "Russia’s relations with its allies developing steadily — Putin",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2241501",
-          "ozet": "he ministry reported earlier that a combat team of the Aerospace Forces’ Space Troops had successfully launched a Soyuz-2.1b medium-class carrier rocket with a military satellite from the Plesetsk spaceport in northwestern Russia on December 26",
-          "yayin_tarihi": "Sat, 26 Dec 2026 14:24:31 +0300",
+          "url": "https://tass.com/politics/2241669",
+          "ozet": "Оur trade is growing rapidly, as are our economic ties with China, India, virtually all countries on the African continent, Southeast Asia, and Latin America, the Russian leader told",
+          "yayin_tarihi": "Sun, 27 Dec 2026 14:49:33 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian air defenses intercept 248 Ukrainian UAVs over past day — top brass",
+          "baslik": "Putin hopes for peace in Ukraine as soon as possible",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2241499",
-          "ozet": "Air defense capabilities shot down fixed-wing unmanned aerial vehicles over the past 24 hours",
-          "yayin_tarihi": "Sat, 26 Dec 2026 13:16:33 +0300",
+          "url": "https://tass.com/politics/2241667",
+          "ozet": "\"I hope that peace will also be achieved in Ukraine, and the sooner, the better,\" Russian President told",
+          "yayin_tarihi": "Sun, 27 Dec 2026 14:36:24 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Air defenses down 87 Ukrainian drones over Russian regions overnight — top brass",
+          "baslik": "Russia ready to restore full-fledged relations with Europe — Putin",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2241473",
-          "ozet": "Air defense units destroyed fixed-wing unmanned aerial vehicles over the territories of the Astrakhan, Belgorod, Bryansk, Voronezh, Saratov, Nizhny Novgorod, Penza and Rostov Regions, the Republic of Chuvashia, the Republics of Mari El and Crimea",
-          "yayin_tarihi": "Sat, 26 Dec 2026 10:08:14 +0300",
+          "url": "https://tass.com/politics/2241663",
+          "ozet": "\"We are ready to restore our full-fledged relations with Europe to the extent and at the time that they are ready to do so,\" the Russian leader noted",
+          "yayin_tarihi": "Sun, 27 Dec 2026 14:30:36 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
+          "baslik": "Putin reveals he and Trump have ‘certain chemistry’",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2241477",
-          "ozet": "The Russian Armed Forces carried out a massive strike",
-          "yayin_tarihi": "Sat, 26 Dec 2026 10:06:42 +0300",
+          "url": "https://tass.com/politics/2241665",
+          "ozet": "Russian President declined to publicly reveal what Trump whispered in his ear at the start of their bilateral meeting in China’s Shenzhen",
+          "yayin_tarihi": "Sun, 27 Dec 2026 14:28:54 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-26T12:44:21.677448"
+      "taranma_zamani": "2026-12-27T12:55:42.413568"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-26T12:44:21.677450"
+      "taranma_zamani": "2026-12-27T12:55:42.413570"
     },
     "zh": {
       "dil": "Çince",
@@ -189,7 +189,7 @@
           "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-26T12:44:21.677458"
+      "taranma_zamani": "2026-12-27T12:55:42.413627"
     }
   }
 }
