@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-27",
-  "olusturma_zamani": "2026-12-27T12:55:42.413650",
+  "olusturma_tarihi": "2026-12-28",
+  "olusturma_zamani": "2026-12-28T16:00:42.958252",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi-968093.html",
+          "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, yeni yıla sayılı günler kala sofraların güvenilirliği için 81 ilde eş zamanlı gıda denetimlerinin sürdüğünü belirterek, \"Vatandaşlarımızın sağlığını tehdit eden hiçbir olumsuzluğa geçit vermiyor, sıfır tolerans anlayışımızla sahada olmaya devam ediyoruz.\" ifadesini kullandı.",
+          "yayin_tarihi": "Mon, 28 Dec 2026 10:12:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
           "kaynak": "www.trthaber.com",
@@ -36,27 +44,35 @@
           "ozet": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona erdi.",
           "yayin_tarihi": "Sat, 26 Dec 2026 00:50:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "ABD'nin savaş gemileri Türk tersanelerinde inşa edilebilir",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir-967756.html",
-          "ozet": "Milli Savunma Bakanlığı, ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde inşa edilmesi konusunun Washington'daki temaslarda görüşüldüğünü, iki ülke arasında geliştirilecek iş birliğinin somut projelere dönüştürülmesi için temasların süreceğini aktardı.",
-          "yayin_tarihi": "Thu, 24 Dec 2026 12:00:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-27T12:55:42.413542"
+      "taranma_zamani": "2026-12-28T16:00:42.958180"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+          "ozet": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+          "yayin_tarihi": "Mon, 28 Dec 2026 08:31:14 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "How Ukraine Is Fighting Russia Around the World",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
           "ozet": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-          "yayin_tarihi": "Sun, 27 Dec 2026 10:00:59 +0000",
+          "yayin_tarihi": "Sun, 27 Dec 2026 10:01:00 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+          "ozet": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+          "yayin_tarihi": "Sun, 27 Dec 2026 18:07:13 +0000",
           "dil": "İngilizce"
         },
         {
@@ -64,90 +80,90 @@
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
           "ozet": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
-          "yayin_tarihi": "Sun, 27 Dec 2026 10:01:02 +0000",
+          "yayin_tarihi": "Sun, 27 Dec 2026 13:35:15 +0000",
           "dil": "İngilizce"
         },
         {
           "baslik": "Will Serbia’s New Government Take On Russia?",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "ozet": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-          "yayin_tarihi": "Sun, 27 Dec 2026 05:01:22 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
-          "ozet": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
-          "yayin_tarihi": "Sun, 27 Dec 2026 05:01:10 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-          "ozet": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-          "yayin_tarihi": "Sat, 26 Dec 2026 17:51:00 +0000",
+          "ozet": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+          "yayin_tarihi": "Mon, 28 Dec 2026 10:13:06 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-27T12:55:42.413559"
+      "taranma_zamani": "2026-12-28T16:00:42.958198"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Ukraine says say Starlink’s speed restrictions hinder its ability to fight — newspaper",
+          "baslik": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2241671",
-          "ozet": "The situation has not returned to normal, the Sunday Times reported, citing 225th assault regiment commander Oleg Shyriayev",
-          "yayin_tarihi": "Sun, 27 Dec 2026 15:23:59 +0300",
+          "url": "https://tass.com/defense/2242361",
+          "ozet": "The focus was on production and supplies of items that are in particular demand for needs of the Special Military Operation, Denis Manturov said",
+          "yayin_tarihi": "Mon, 28 Dec 2026 18:25:33 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia’s relations with its allies developing steadily — Putin",
+          "baslik": "SPK-64150 self-propelled floating crane commissioned into Russian Navy",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2241669",
-          "ozet": "Оur trade is growing rapidly, as are our economic ties with China, India, virtually all countries on the African continent, Southeast Asia, and Latin America, the Russian leader told",
-          "yayin_tarihi": "Sun, 27 Dec 2026 14:49:33 +0300",
+          "url": "https://tass.com/defense/2242335",
+          "ozet": "The vessel will serve with the Pacific Fleet",
+          "yayin_tarihi": "Mon, 28 Dec 2026 17:59:11 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Putin hopes for peace in Ukraine as soon as possible",
+          "baslik": "Russia to retain status as key energy supplier to India — ambassador",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2241667",
-          "ozet": "\"I hope that peace will also be achieved in Ukraine, and the sooner, the better,\" Russian President told",
-          "yayin_tarihi": "Sun, 27 Dec 2026 14:36:24 +0300",
+          "url": "https://tass.com/politics/2242327",
+          "ozet": "Despite sanctions pressure, Russia is the largest supplier of oil to India with a market share exceeding 30%, Denis Alipov stressed",
+          "yayin_tarihi": "Mon, 28 Dec 2026 17:48:40 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia ready to restore full-fledged relations with Europe — Putin",
+          "baslik": "Russia-India trade exceeds $70 bln in first 10 months of 2026 — Russian ambassador",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2241663",
-          "ozet": "\"We are ready to restore our full-fledged relations with Europe to the extent and at the time that they are ready to do so,\" the Russian leader noted",
-          "yayin_tarihi": "Sun, 27 Dec 2026 14:30:36 +0300",
+          "url": "https://tass.com/politics/2242317",
+          "ozet": "According to Denis Alipov, Russia is currently among India’s top four trading partners",
+          "yayin_tarihi": "Mon, 28 Dec 2026 17:43:19 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Putin reveals he and Trump have ‘certain chemistry’",
+          "baslik": "Russia, India preparing package of agreements for annual bilateral summit — ambassador",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2241665",
-          "ozet": "Russian President declined to publicly reveal what Trump whispered in his ear at the start of their bilateral meeting in China’s Shenzhen",
-          "yayin_tarihi": "Sun, 27 Dec 2026 14:28:54 +0300",
+          "url": "https://tass.com/politics/2242289",
+          "ozet": "The sides are currently working on specific dates for this next centerpiece event in Russia-India relations, Russian Ambassador to New Delhi Denis Alipov said",
+          "yayin_tarihi": "Mon, 28 Dec 2026 17:32:04 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-27T12:55:42.413568"
+      "taranma_zamani": "2026-12-28T16:00:42.958217"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-27T12:55:42.413570"
+      "taranma_zamani": "2026-12-28T16:00:42.958219"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "特朗普称不会签署芯片管制法案  再称台湾为中国一部分",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/28/trump-chip-control-act/",
+          "ozet": "美国总统特朗普于美东时间12月27日宣布，他不会签署国会通过的《2026年出口管制现代化法案》，但会让法案继续推进。他并在社媒发文声称，几乎所有芯片都在“中国（台湾！）”制造。",
+          "yayin_tarihi": "Mon, 28 Dec 2026 08:33:42 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "网民发布中国翻墙难度榜　新疆西藏同列“地狱级”",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/shehui/2026/12/28/china-internet-xinjiang-tibet-henan-internet-surveillance-circumvention-software/",
+          "ozet": "中国多地网民近期反映，访问部分境外网站受阻，一些翻墙软件相继失效。一份近日在社交平台流传的中国大陆翻墙难度排行榜，将新疆、西藏列为翻墙难度最高的地区，河南、福建及江苏紧随其后。",
+          "yayin_tarihi": "Mon, 28 Dec 2026 06:41:44 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "毛泽东诞辰133周年 民众聚集湖南韶山喊“革命无罪、造反有理” ",
           "kaynak": "www.rfa.org",
@@ -171,25 +187,9 @@
           "ozet": "自由亚洲电台查阅公开采购记录，發現中国人民解放军国防科技大学11月首次招标搭载英伟达RTX 4090显卡的工作站，之後由中瑞博信项目管理集团有限公司，以人民币4万8000元获列为“预成交供应商”。",
           "yayin_tarihi": "Thu, 24 Dec 2026 19:02:44 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "中国各地圣诞树频遭撤除　学者：打压宗教",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/china-ban-christmas-tree/",
-          "ozet": "圣诞节前夕中国各地发生圣诞树突然被火速拆除、圣诞装饰遭撤除的情况。各商家与学校近日也纷纷贴出的公告，表示将会遵守官方限制，不在圣诞节期间设置、悬挂圣诞节等有关“西方节日”元素的装饰，并宣导应竖立正确节日观念，弘扬中华优秀文化。",
-          "yayin_tarihi": "Thu, 24 Dec 2026 10:46:51 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "从地下到流媒体：中国独立电影另探生路",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2026/12/24/indie-film-cinema-china-ban-cathayplay/",
-          "ozet": "中国独立电影和影展频频被打压，公开放映已成奢梦，致力华语独立电影的流媒体CathayPlay问世后，中国独立电影人有了被看见的契机。",
-          "yayin_tarihi": "Thu, 24 Dec 2026 08:19:41 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-27T12:55:42.413627"
+      "taranma_zamani": "2026-12-28T16:00:42.958226"
     }
   }
 }
