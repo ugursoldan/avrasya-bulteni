@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-28",
-  "olusturma_zamani": "2026-12-28T16:00:42.958252",
+  "olusturma_tarihi": "2026-12-29",
+  "olusturma_zamani": "2026-12-29T14:48:22.826916",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html",
+          "ozet": "TUSAŞ tarafından geliştirilen T129 ATAK'ın yerli ve milli silah sistemleriyle Bangladeş Hava Kuvvetlerine tedarikine ilişkin nihai sözleşmenin Dakka'da imzalanmasıyla, Nijerya ve Filipinler'in ardından helikopterin ihraç edildiği ülke sayısı üçe yükseldi.",
+          "yayin_tarihi": "Tue, 29 Dec 2026 11:15:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
           "kaynak": "www.trthaber.com",
@@ -36,118 +44,118 @@
           "ozet": "İzmir'de yürütülecek kentsel dönüşüm uygulamaları kapsamında hak sahiplerine bir konut için 875 bin liraya kadar hibe, 875 bin liraya kadar kredi ve tek seferlik 125 bin lira tahliye desteği verilebilecek.",
           "yayin_tarihi": "Sat, 26 Dec 2026 09:22:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html",
-          "ozet": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona erdi.",
-          "yayin_tarihi": "Sat, 26 Dec 2026 00:50:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-28T16:00:42.958180"
+      "taranma_zamani": "2026-12-29T14:48:22.826701"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+          "ozet": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+          "yayin_tarihi": "Tue, 29 Dec 2026 10:04:29 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+          "ozet": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
+          "yayin_tarihi": "Tue, 29 Dec 2026 10:01:46 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+          "ozet": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+          "yayin_tarihi": "Tue, 29 Dec 2026 11:55:34 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+          "ozet": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+          "yayin_tarihi": "Mon, 28 Dec 2026 22:50:08 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Taiwan Rejects Trump’s Claim that Island is Part of China",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
           "ozet": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-          "yayin_tarihi": "Mon, 28 Dec 2026 08:31:14 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "How Ukraine Is Fighting Russia Around the World",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-          "ozet": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-          "yayin_tarihi": "Sun, 27 Dec 2026 10:01:00 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-          "ozet": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
-          "yayin_tarihi": "Sun, 27 Dec 2026 18:07:13 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "In Yemen, an Ancient Port City Girds for War",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-          "ozet": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
-          "yayin_tarihi": "Sun, 27 Dec 2026 13:35:15 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Will Serbia’s New Government Take On Russia?",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "ozet": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-          "yayin_tarihi": "Mon, 28 Dec 2026 10:13:06 +0000",
+          "yayin_tarihi": "Mon, 28 Dec 2026 22:09:52 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-28T16:00:42.958198"
+      "taranma_zamani": "2026-12-29T14:48:22.826716"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
+          "baslik": "French presidential candidate reiterates stance against Ukraine aid",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2242361",
-          "ozet": "The focus was on production and supplies of items that are in particular demand for needs of the Special Military Operation, Denis Manturov said",
-          "yayin_tarihi": "Mon, 28 Dec 2026 18:25:33 +0300",
+          "url": "https://tass.com/world/2242953",
+          "ozet": "Florian Philippot said earlier that Ukraine’s Vladimir Zelensky and his corrupt circle could bankrupt France completely",
+          "yayin_tarihi": "Tue, 29 Dec 2026 17:35:59 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "SPK-64150 self-propelled floating crane commissioned into Russian Navy",
+          "baslik": "AK74M-M replica awarded top prize at '100 Best Products of Russia' competition",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2242335",
-          "ozet": "The vessel will serve with the Pacific Fleet",
-          "yayin_tarihi": "Mon, 28 Dec 2026 17:59:11 +0300",
+          "url": "https://tass.com/defense/2242951",
+          "ozet": "The product allows users to engage and disengage the safety, arm and release the firing mechanism, and perform partial disassembly and reassembly of the weapon",
+          "yayin_tarihi": "Tue, 29 Dec 2026 17:34:38 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia to retain status as key energy supplier to India — ambassador",
+          "baslik": "Ukraine’s military ramped up strikes on Russian regions before Christmas truce — diplomat",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2242327",
-          "ozet": "Despite sanctions pressure, Russia is the largest supplier of oil to India with a market share exceeding 30%, Denis Alipov stressed",
-          "yayin_tarihi": "Mon, 28 Dec 2026 17:48:40 +0300",
+          "url": "https://tass.com/politics/2242949",
+          "ozet": "According to the data of the Russian Defense Ministry, over the ceasefire period, the Ukrainian military carried out 244 bombardments using multiple launch rocket systems and mortars, Rodion Miroshnik said",
+          "yayin_tarihi": "Tue, 29 Dec 2026 17:32:51 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia-India trade exceeds $70 bln in first 10 months of 2026 — Russian ambassador",
+          "baslik": "Truth about root causes of crisis in Ukraine uncomfortable reality for the West — MFA",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2242317",
-          "ozet": "According to Denis Alipov, Russia is currently among India’s top four trading partners",
-          "yayin_tarihi": "Mon, 28 Dec 2026 17:43:19 +0300",
+          "url": "https://tass.com/politics/2242945",
+          "ozet": "Russian Foreign Ministry officials have repeatedly reminded their Western counterparts of what Moscow considers the crisis’s underlying causes, Deputy Foreign Minister Sergey Ryabkov said",
+          "yayin_tarihi": "Tue, 29 Dec 2026 17:28:59 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia, India preparing package of agreements for annual bilateral summit — ambassador",
+          "baslik": "Russia maintains working channels with Trump administration — deputy foreign minister",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2242289",
-          "ozet": "The sides are currently working on specific dates for this next centerpiece event in Russia-India relations, Russian Ambassador to New Delhi Denis Alipov said",
-          "yayin_tarihi": "Mon, 28 Dec 2026 17:32:04 +0300",
+          "url": "https://tass.com/politics/2242931",
+          "ozet": "Sergey Ryabkov stressed that it is \"essential not to replace dialogue between states with assessments of the US domestic political struggle\"",
+          "yayin_tarihi": "Tue, 29 Dec 2026 16:58:50 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-28T16:00:42.958217"
+      "taranma_zamani": "2026-12-29T14:48:22.826743"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-28T16:00:42.958219"
+      "taranma_zamani": "2026-12-29T14:48:22.826745"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "压迫第一岛链中國公務船取代軍机、舰成主力",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/29/china-governmentvessel-taiwan/",
+          "ozet": "“台灣國防研究院”的報告統計顯示，今年一月到十一月，出現在台灣周邊海域的中国公务船达到881艘次，约为去年同期的3.4倍。專家指出，过去多在大型军演或部署前后才出现的公务船规模，已在平日反复出现。",
+          "yayin_tarihi": "Tue, 29 Dec 2026 07:17:28 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "特朗普称不会签署芯片管制法案  再称台湾为中国一部分",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "根据X平台帐号“李老师不是你老师”近日发布的贴文可看到，光是12月该平台转发的“欠薪维权”事件就超过十起，工资拖欠时常从数月到数年不等，让网民哀号：“临聘的是机器人不用吃饭、不用生活吗？”",
           "yayin_tarihi": "Sat, 26 Dec 2026 07:19:45 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "（独家） 中国国防科技大学遭美列管12年  本月仍採購英伟达管制產品",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/nudt-nvdia-rtx4090/",
-          "ozet": "自由亚洲电台查阅公开采购记录，發現中国人民解放军国防科技大学11月首次招标搭载英伟达RTX 4090显卡的工作站，之後由中瑞博信项目管理集团有限公司，以人民币4万8000元获列为“预成交供应商”。",
-          "yayin_tarihi": "Thu, 24 Dec 2026 19:02:44 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-28T16:00:42.958226"
+      "taranma_zamani": "2026-12-29T14:48:22.826751"
     }
   }
 }
