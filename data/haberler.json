@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-29",
-  "olusturma_zamani": "2026-12-29T14:48:22.826916",
+  "olusturma_tarihi": "2026-12-30",
+  "olusturma_zamani": "2026-12-30T13:56:20.007871",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html",
+          "ozet": "İçişleri Bakanı Mustafa Çiftçi, vatandaşların 2027 yılına huzur ve güven içinde girmesi amacıyla 81 ilde yılbaşı tedbirlerinin alındığını belirterek, 30 Aralık 2026-1 Ocak 2027 tarihleri arasında 18 bin 204 uygulama noktasında 310 bin 548 personelin görev yapacağını duyurdu.",
+          "yayin_tarihi": "Wed, 30 Dec 2026 10:47:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
           "kaynak": "www.trthaber.com",
@@ -36,118 +44,142 @@
           "ozet": "Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını duyurdu.",
           "yayin_tarihi": "Sat, 26 Dec 2026 22:09:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-          "ozet": "İzmir'de yürütülecek kentsel dönüşüm uygulamaları kapsamında hak sahiplerine bir konut için 875 bin liraya kadar hibe, 875 bin liraya kadar kredi ve tek seferlik 125 bin lira tahliye desteği verilebilecek.",
-          "yayin_tarihi": "Sat, 26 Dec 2026 09:22:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-29T14:48:22.826701"
+      "taranma_zamani": "2026-12-30T13:56:20.007715"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
+          "baslik": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+          "ozet": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+          "yayin_tarihi": "Wed, 30 Dec 2026 13:02:18 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
           "ozet": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-          "yayin_tarihi": "Tue, 29 Dec 2026 10:04:29 +0000",
+          "yayin_tarihi": "Tue, 29 Dec 2026 15:51:46 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+          "baslik": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-          "ozet": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
-          "yayin_tarihi": "Tue, 29 Dec 2026 10:01:46 +0000",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+          "ozet": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
+          "yayin_tarihi": "Tue, 29 Dec 2026 16:47:43 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+          "baslik": "Putin Apologized For Missile Over Finland. Here’s What We Know",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-          "ozet": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
-          "yayin_tarihi": "Tue, 29 Dec 2026 11:55:34 +0000",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+          "ozet": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+          "yayin_tarihi": "Tue, 29 Dec 2026 19:39:46 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+          "baslik": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-          "ozet": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-          "yayin_tarihi": "Mon, 28 Dec 2026 22:50:08 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-          "ozet": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-          "yayin_tarihi": "Mon, 28 Dec 2026 22:09:52 +0000",
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+          "ozet": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+          "yayin_tarihi": "Wed, 30 Dec 2026 01:13:03 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-29T14:48:22.826716"
+      "taranma_zamani": "2026-12-30T13:56:20.007731"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "French presidential candidate reiterates stance against Ukraine aid",
+          "baslik": "Lada Iskra sales in Russia to exceed record 4,000 vehicles in December",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2242953",
-          "ozet": "Florian Philippot said earlier that Ukraine’s Vladimir Zelensky and his corrupt circle could bankrupt France completely",
-          "yayin_tarihi": "Tue, 29 Dec 2026 17:35:59 +0300",
+          "url": "https://tass.com/economy/2243511",
+          "ozet": "According to the agency, a total of 40,395 Lada Iskra vehicles were sold between the model family’s launch on the Russian market in July 2025 and December 27, 2026",
+          "yayin_tarihi": "Wed, 30 Dec 2026 16:50:42 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "AK74M-M replica awarded top prize at '100 Best Products of Russia' competition",
+          "baslik": "Russia, Ukraine each exchange 350 prisoners of war",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2242951",
-          "ozet": "The product allows users to engage and disengage the safety, arm and release the firing mechanism, and perform partial disassembly and reassembly of the weapon",
-          "yayin_tarihi": "Tue, 29 Dec 2026 17:34:38 +0300",
+          "url": "https://tass.com/politics/2243493",
+          "ozet": "The repatriated Russian soldiers are currently staying in Belarus where Russian Human Rights Commissioner Yana Lantratova is working with them",
+          "yayin_tarihi": "Wed, 30 Dec 2026 16:39:20 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Ukraine’s military ramped up strikes on Russian regions before Christmas truce — diplomat",
+          "baslik": "Wave of power outages sweeps through Ukraine — expert",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2242949",
-          "ozet": "According to the data of the Russian Defense Ministry, over the ceasefire period, the Ukrainian military carried out 244 bombardments using multiple launch rocket systems and mortars, Rodion Miroshnik said",
-          "yayin_tarihi": "Tue, 29 Dec 2026 17:32:51 +0300",
+          "url": "https://tass.com/society/2243491",
+          "ozet": "Oleg Popenko said that the Kremenchug and Kanev hydroelectric power plants, along with key power substations, were damaged, causing a power deficit in the grid",
+          "yayin_tarihi": "Wed, 30 Dec 2026 16:35:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Truth about root causes of crisis in Ukraine uncomfortable reality for the West — MFA",
+          "baslik": "Ukraine continues to terrorize Zaporozhye population, ZNPP staff — MFA",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2242945",
-          "ozet": "Russian Foreign Ministry officials have repeatedly reminded their Western counterparts of what Moscow considers the crisis’s underlying causes, Deputy Foreign Minister Sergey Ryabkov said",
-          "yayin_tarihi": "Tue, 29 Dec 2026 17:28:59 +0300",
+          "url": "https://tass.com/politics/2243477",
+          "ozet": "On December 26, three people, including a ZNPP employee, were killed when a Ukrainian drone struck a passenger bus, Maria Zakharova said",
+          "yayin_tarihi": "Wed, 30 Dec 2026 16:28:00 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia maintains working channels with Trump administration — deputy foreign minister",
+          "baslik": "Russian investigators uncover details about drones used in Ukrainian attack on Starobelsk",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2242931",
-          "ozet": "Sergey Ryabkov stressed that it is \"essential not to replace dialogue between states with assessments of the US domestic political struggle\"",
-          "yayin_tarihi": "Tue, 29 Dec 2026 16:58:50 +0300",
+          "url": "https://tass.com/society/2243471",
+          "ozet": "According to Russian Investigative Committee Spokeswoman Svetlana Petrenko, at least seven types of unmanned aerial vehicles were used in the attack, including the Fire Point 1, Fire Point 2, Sichen, and RZ-100, carrying a payload of between 15-99 kg",
+          "yayin_tarihi": "Wed, 30 Dec 2026 16:22:06 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-29T14:48:22.826743"
+      "taranma_zamani": "2026-12-30T13:56:20.007754"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-29T14:48:22.826745"
+      "taranma_zamani": "2026-12-30T13:56:20.007756"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "回应特朗普近期言论 台外交官员：涉台措辞偏离以往",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/30/taiwan-reacts-to-trump-remarks/",
+          "ozet": "美国总统特朗普近日在社媒谈及芯片出口管制时，将台湾制造的芯片称为在“中国（台湾！）”制造。一名台湾资深外交官员告诉自由亚洲电台，特朗普这次的措辞明显偏离历任美国总统谈论台湾的方式，台方已要求美方澄清。",
+          "yayin_tarihi": "Wed, 30 Dec 2026 08:38:44 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "异议人士季风遭羁押四个多月　突发心脏病一度送医",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/30/china-1989-student-movement-leader-ji-feng-inciting-subversion-criminal-detention/",
+          "ozet": "中国异议人士、八九学运领袖之一季风今年8月在河北燕郊被贵州遵义警方带走，至今已被羁押四个多月。季风的多位友人近日披露，该案仍处于公安机关侦查阶段，尚未移送检察院审查起诉。友人还透露，季风在看守所突发心脏病，一度被送往医院救治。",
+          "yayin_tarihi": "Wed, 30 Dec 2026 05:17:53 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "美国发布2026年度《中国军力报告》指北京持续推进武统台湾",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/30/us-publishes-2026-china-military-power-report/",
+          "ozet": "美国五角大楼发布2026年度《中国军力报告》指出，北京持续推进武统台湾的军事选项。报告强调，美国不寻求与中国对抗，但五角大楼有责任维护美国利益，守护太平洋地区的和平与繁荣。",
+          "yayin_tarihi": "Wed, 30 Dec 2026 04:51:13 +0000",
+          "dil": "Çince"
+        },
+        {
+          "baslik": "回应特朗普“中国台湾”言谈   赖清德：“台湾就是台湾”　",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/29/lai-trump-china-policy/",
+          "ozet": "特朗普向共和党议员发出讯息，称台湾是中国的一部分，并警告限制芯片出口可能引发台海战争。对于特朗普的谈话，台湾总统赖清德12月29日公开回应：“台湾就是台湾”。",
+          "yayin_tarihi": "Tue, 29 Dec 2026 17:21:02 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "压迫第一岛链中國公務船取代軍机、舰成主力",
           "kaynak": "www.rfa.org",
@@ -155,41 +187,9 @@
           "ozet": "“台灣國防研究院”的報告統計顯示，今年一月到十一月，出現在台灣周邊海域的中国公务船达到881艘次，约为去年同期的3.4倍。專家指出，过去多在大型军演或部署前后才出现的公务船规模，已在平日反复出现。",
           "yayin_tarihi": "Tue, 29 Dec 2026 07:17:28 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "特朗普称不会签署芯片管制法案  再称台湾为中国一部分",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/28/trump-chip-control-act/",
-          "ozet": "美国总统特朗普于美东时间12月27日宣布，他不会签署国会通过的《2026年出口管制现代化法案》，但会让法案继续推进。他并在社媒发文声称，几乎所有芯片都在“中国（台湾！）”制造。",
-          "yayin_tarihi": "Mon, 28 Dec 2026 08:33:42 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "网民发布中国翻墙难度榜　新疆西藏同列“地狱级”",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/shehui/2026/12/28/china-internet-xinjiang-tibet-henan-internet-surveillance-circumvention-software/",
-          "ozet": "中国多地网民近期反映，访问部分境外网站受阻，一些翻墙软件相继失效。一份近日在社交平台流传的中国大陆翻墙难度排行榜，将新疆、西藏列为翻墙难度最高的地区，河南、福建及江苏紧随其后。",
-          "yayin_tarihi": "Mon, 28 Dec 2026 06:41:44 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "毛泽东诞辰133周年 民众聚集湖南韶山喊“革命无罪、造反有理” ",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/26/crowds-gather-in-shaoshan-hunan-for-133rd-anniversary-mao-zedong-birth/",
-          "ozet": "12月26日是中国已故领导人毛泽东诞辰133周年纪念日。在毛泽东故乡湖南韶山的毛泽东广场，25日晚涌入大量人潮，群众高喊“革命无罪、造反有理”等口号。",
-          "yayin_tarihi": "Sat, 26 Dec 2026 08:22:27 +0000",
-          "dil": "Çince"
-        },
-        {
-          "baslik": "中国年末“欠薪维权”频发 官媒称“经济寒冬论”是流感病毒",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/yataibaodao/2026/12/26/china-economic-downturn/",
-          "ozet": "根据X平台帐号“李老师不是你老师”近日发布的贴文可看到，光是12月该平台转发的“欠薪维权”事件就超过十起，工资拖欠时常从数月到数年不等，让网民哀号：“临聘的是机器人不用吃饭、不用生活吗？”",
-          "yayin_tarihi": "Sat, 26 Dec 2026 07:19:45 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-29T14:48:22.826751"
+      "taranma_zamani": "2026-12-30T13:56:20.007853"
     }
   }
 }
