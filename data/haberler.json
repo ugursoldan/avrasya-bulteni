@@ -1,10 +1,18 @@
 {
-  "olusturma_tarihi": "2026-12-31",
-  "olusturma_zamani": "2026-12-31T14:10:52.290981",
+  "olusturma_tarihi": "2027-01-01",
+  "olusturma_zamani": "2027-01-01T14:46:13.830174",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
+        {
+          "baslik": "Galata Köprüsü'nden dünyaya Gazze mesajı",
+          "kaynak": "www.trthaber.com",
+          "url": "https://www.trthaber.com/haber/gundem/galata-koprusunden-dunyaya-gazze-mesaji-968728.html",
+          "ozet": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Galata Köprüsü'nde yüz binlerce kişi bir araya geldi.",
+          "yayin_tarihi": "Fri, 01 Jan 2027 08:12:00 +0300",
+          "dil": "Türkçe"
+        },
         {
           "baslik": "TAYFUN füzesinde seri üretimin ikinci dönemi için imzalar atıldı",
           "kaynak": "www.trthaber.com",
@@ -36,27 +44,35 @@
           "ozet": "TUSAŞ tarafından geliştirilen T129 ATAK'ın yerli ve milli silah sistemleriyle Bangladeş Hava Kuvvetlerine tedarikine ilişkin nihai sözleşmenin Dakka'da imzalanmasıyla, Nijerya ve Filipinler'in ardından helikopterin ihraç edildiği ülke sayısı üçe yükseldi.",
           "yayin_tarihi": "Tue, 29 Dec 2026 11:15:00 +0300",
           "dil": "Türkçe"
-        },
-        {
-          "baslik": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
-          "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi-968093.html",
-          "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, yeni yıla sayılı günler kala sofraların güvenilirliği için 81 ilde eş zamanlı gıda denetimlerinin sürdüğünü belirterek, \"Vatandaşlarımızın sağlığını tehdit eden hiçbir olumsuzluğa geçit vermiyor, sıfır tolerans anlayışımızla sahada olmaya devam ediyoruz.\" ifadesini kullandı.",
-          "yayin_tarihi": "Mon, 28 Dec 2026 10:12:00 +0300",
-          "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2026-12-31T14:10:52.290747"
+      "taranma_zamani": "2027-01-01T14:46:13.830005"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
         {
-          "baslik": "The Year When Ukraine Went Back on the Offensive",
+          "baslik": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+          "ozet": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+          "yayin_tarihi": "Fri, 01 Jan 2027 14:22:17 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+          "ozet": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+          "yayin_tarihi": "Fri, 01 Jan 2027 14:16:10 +0000",
+          "dil": "İngilizce"
+        },
+        {
+          "baslik": "Inside Ukraine’s Largest Counteroffensive of the Year",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-          "ozet": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 10:01:26 +0000",
+          "ozet": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+          "yayin_tarihi": "Thu, 31 Dec 2026 15:44:07 +0000",
           "dil": "İngilizce"
         },
         {
@@ -64,90 +80,82 @@
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
           "ozet": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 11:01:54 +0000",
+          "yayin_tarihi": "Thu, 31 Dec 2026 20:51:03 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "baslik": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-          "ozet": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 12:18:58 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Tour Bus Crash in Turkey Kills at Least 23",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-          "ozet": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 13:00:22 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-          "ozet": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-          "yayin_tarihi": "Wed, 30 Dec 2026 21:07:10 +0000",
+          "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+          "ozet": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
+          "yayin_tarihi": "Thu, 31 Dec 2026 20:02:29 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2026-12-31T14:10:52.290767"
+      "taranma_zamani": "2027-01-01T14:46:13.830029"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "At turn of year, everyone is inclined toward good deeds, believes in best — Putin",
+          "baslik": "Finland suffers major economic losses from severing ties with Russia — embassy",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2243951",
-          "ozet": "According to the Russian President, \"in the warm atmosphere of New Year's Eve, cherished since childhood, we think about what is most cherished, make wishes, and believe that they will definitely come true\"",
-          "yayin_tarihi": "Thu, 31 Dec 2026 15:59:47 +0300",
+          "url": "https://tass.com/politics/2244099",
+          "ozet": "Finnish businesses that maintained strong ties with Russia were also significantly affected, the Russian Embassy in Helsinki said",
+          "yayin_tarihi": "Fri, 01 Jan 2027 16:01:02 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Patriarch of Jerusalem hopes to continue facilitating Russia-Ukraine dialogue in 2027",
+          "baslik": "Russia warns Netherlands of risk of becoming party to Ukraine conflict — envoy",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2243953",
-          "ozet": "The Patriarch noted that in 2026 he held meetings with a number of world leaders, including Russian President Vladimir Putin, US President Donald Trump, King Abdullah II of Jordan, and Greek Prime Minister Kyriakos Mitsotakis",
-          "yayin_tarihi": "Thu, 31 Dec 2026 15:58:26 +0300",
+          "url": "https://tass.com/politics/2244097",
+          "ozet": "Commenting on the potential involvement of employees from the Dutch defense manufacturer Destinus in attacks on Russian territory, the envoy said that \"it is telling that Dutch prosecutors found nothing illegal in the activities of the company's personnel\"",
+          "yayin_tarihi": "Fri, 01 Jan 2027 15:34:26 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia returns nearly 6,000 servicemen from Ukrainian captivity in 18 months — envoy",
+          "baslik": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2243905",
-          "ozet": "According to Rodion Miroshnik, the agreements reached made it possible to \"free the guys from Ukrainian prisons, give them a chance to survive, be saved and return to their families, to their homeland\"",
-          "yayin_tarihi": "Thu, 31 Dec 2026 15:08:55 +0300",
+          "url": "https://tass.com/economy/2244091",
+          "ozet": "It is 18.06 billion cubic meters",
+          "yayin_tarihi": "Fri, 01 Jan 2027 14:38:06 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russian Armed Forces hit two cargo ships with Ukrainian military cargo",
+          "baslik": "Top diplomats from five countries to visit Iran for talks — journalist",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2243893",
-          "ozet": "It was prior to the start of the ceasefire",
-          "yayin_tarihi": "Thu, 31 Dec 2026 13:25:48 +0300",
+          "url": "https://tass.com/world/2244027",
+          "ozet": "They are Qatar, Turkey, Saudi Arabia, Egypt and Pakistan",
+          "yayin_tarihi": "Fri, 01 Jan 2027 11:43:33 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia, Ukraine completed prisoner swap",
+          "baslik": "Trump says no imminent plans to strike Iran",
           "kaynak": "tass.com",
-          "url": "https://tass.com/defense/2243891",
-          "ozet": "350 Russian servicemen were returned from territory controlled by the Kiev regime",
-          "yayin_tarihi": "Thu, 31 Dec 2026 13:21:18 +0300",
+          "url": "https://tass.com/world/2244019",
+          "ozet": "But 'Iran is misbehaving\", the US President said",
+          "yayin_tarihi": "Fri, 01 Jan 2027 09:22:21 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2026-12-31T14:10:52.290785"
+      "taranma_zamani": "2027-01-01T14:46:13.830040"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2026-12-31T14:10:52.290787"
+      "taranma_zamani": "2027-01-01T14:46:13.830041"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "鱿鱼极光：一个艺术家在马祖、福建上岸之后",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2027/01/01/china-squid-jigging-vessel-light-pollution-environment/",
+          "ozet": "每年6至10月，中国捕鱿船的集鱼灯将台海夜空染绿，台湾艺术家苏长庆透过摄影、录像、光装置，以及两岸田野调查，集结成《沉眠之梦》生态艺术计划，追问光害污染、权力结构、地缘政治和生态冲击。",
+          "yayin_tarihi": "Fri, 01 Jan 2027 03:52:41 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "中国查抓VPN经营者　学者：既堵信息也防资金外流",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "中国异议人士、八九学运领袖之一季风今年8月在河北燕郊被贵州遵义警方带走，至今已被羁押四个多月。季风的多位友人近日披露，该案仍处于公安机关侦查阶段，尚未移送检察院审查起诉。友人还透露，季风在看守所突发心脏病，一度被送往医院救治。",
           "yayin_tarihi": "Wed, 30 Dec 2026 05:17:53 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "美国发布2026年度《中国军力报告》指北京持续推进武统台湾",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/30/us-publishes-2026-china-military-power-report/",
-          "ozet": "美国五角大楼发布2026年度《中国军力报告》指出，北京持续推进武统台湾的军事选项。报告强调，美国不寻求与中国对抗，但五角大楼有责任维护美国利益，守护太平洋地区的和平与繁荣。",
-          "yayin_tarihi": "Wed, 30 Dec 2026 04:51:13 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2026-12-31T14:10:52.290796"
+      "taranma_zamani": "2027-01-01T14:46:13.830149"
     }
   }
 }
