@@ -1,56 +1,64 @@
 {
-  "olusturma_tarihi": "2027-01-01",
-  "olusturma_zamani": "2027-01-01T14:46:13.830174",
+  "olusturma_tarihi": "2027-01-02",
+  "olusturma_zamani": "2027-01-02T13:21:17.949442",
   "diller": {
     "tr": {
       "dil": "Türkçe",
       "haberler": [
         {
-          "baslik": "Galata Köprüsü'nden dünyaya Gazze mesajı",
+          "baslik": "İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/galata-koprusunden-dunyaya-gazze-mesaji-968728.html",
-          "ozet": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Galata Köprüsü'nde yüz binlerce kişi bir araya geldi.",
-          "yayin_tarihi": "Fri, 01 Jan 2027 08:12:00 +0300",
+          "url": "https://www.trthaber.com/haber/dunya/iran-saglik-bakanligi-abd-ve-israilin-duzenledigi-saldirilarda-97-kisi-hayatini-kaybetti-968978.html",
+          "ozet": "İran Sağlık Bakanlığı sözcüsü Hüseyin Kirmanpur, ABD ve İsrail'in gece saatlerinden bu yana ülkesine düzenlediği saldırılarda 97 kişinin hayatını kaybettiğini, 389 kişinin yaralandığını bildirdi.",
+          "yayin_tarihi": "Sat, 02 Jan 2027 14:28:00 +0300",
           "dil": "Türkçe"
         },
         {
-          "baslik": "TAYFUN füzesinde seri üretimin ikinci dönemi için imzalar atıldı",
+          "baslik": "Dışişleri Bakanı Fidan, İranlı mevkidaşı Arakçi ile görüştü",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/savunma/tayfun-fuzesinde-seri-uretimin-ikinci-donemi-icin-imzalar-atildi-968632.html",
-          "ozet": "Savunma Sanayii Başkanı Haluk Görgün, milli balistik füze TAYFUN için ROKETSAN ile Seri Üretim Dönem-2 Sözleşmesi'nin imzalandığını belirtti.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 15:59:00 +0300",
+          "url": "https://www.trthaber.com/haber/gundem/disisleri-bakani-fidan-iranli-mevkidasi-arakci-ile-gorustu-968981.html",
+          "ozet": "Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile yaptığı telefon görüşmesinde, çatışmaların daha geniş bir coğrafyaya yayılmasından derin endişe duyulduğunu vurgulayarak, diplomatik sürecin yeniden başlatılması için Türkiye'nin her türlü desteği sunmaya hazır olduğunu belirtti.",
+          "yayin_tarihi": "Sat, 02 Jan 2027 14:43:00 +0300",
           "dil": "Türkçe"
         },
         {
-          "baslik": "Soykırımcı Netanyahu başbakanlık konutunu da işgal etti",
+          "baslik": "Bakan Uraloğlu: Hava ulaşımında gerekli tüm tedbirleri aldık",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti-968542.html",
-          "ozet": "İsrail'in yeni başbakanı, katil Netanyahu başbakanlık konutu olarak kullanılan daireden çıkmadığı için otelde kalıyor",
-          "yayin_tarihi": "Thu, 31 Dec 2026 07:14:00 +0300",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-uraloglu-hava-ulasiminda-gerekli-tum-tedbirleri-aldik-968991.html",
+          "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından bölgedeki hava yolu ulaşımının emniyetli şekilde sürdürülmesi için tüm tedbirlerin hızlıca alındığını belirterek, İran, Irak ve İsrail hava sahalarının kapalı olduğunu, bölgede 12 Türk uçağının yerde bulunduğunu bildirdi.",
+          "yayin_tarihi": "Sat, 02 Jan 2027 15:03:00 +0300",
           "dil": "Türkçe"
         },
         {
-          "baslik": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+          "baslik": "Irak Savunma Bakanlığı: Karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html",
-          "ozet": "İçişleri Bakanı Mustafa Çiftçi, vatandaşların 2027 yılına huzur ve güven içinde girmesi amacıyla 81 ilde yılbaşı tedbirlerinin alındığını belirterek, 30 Aralık 2026-1 Ocak 2027 tarihleri arasında 18 bin 204 uygulama noktasında 310 bin 548 personelin görev yapacağını duyurdu.",
-          "yayin_tarihi": "Wed, 30 Dec 2026 10:47:00 +0300",
+          "url": "https://www.trthaber.com/haber/dunya/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-4-asker-hayatini-kaybetti-968882.html",
+          "ozet": "Irak Savunma Bakanlığı: Rutba bölgesinde orduya ait bir karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti, 14 asker yaralandı. Irak Sivil Havacılık Kurumu \"Hava sahası 24 saat boyunca tüm uçuşlar için kapatıldı\" açıklaması yaptı.",
+          "yayin_tarihi": "Sat, 02 Jan 2027 10:12:00 +0300",
           "dil": "Türkçe"
         },
         {
-          "baslik": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
+          "baslik": "NYT: İran'a yönelik saldırılarda üst düzey yetkililerin konutları da hedef alındı",
           "kaynak": "www.trthaber.com",
-          "url": "https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html",
-          "ozet": "TUSAŞ tarafından geliştirilen T129 ATAK'ın yerli ve milli silah sistemleriyle Bangladeş Hava Kuvvetlerine tedarikine ilişkin nihai sözleşmenin Dakka'da imzalanmasıyla, Nijerya ve Filipinler'in ardından helikopterin ihraç edildiği ülke sayısı üçe yükseldi.",
-          "yayin_tarihi": "Tue, 29 Dec 2026 11:15:00 +0300",
+          "url": "https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html",
+          "ozet": "ABD ve İsrail’in İran’a yönelik saldırılarında İran Cumhurbaşkanı Birinci Yardımcısı Muhammed Rıza Arif, Meclis Başkanı General Muhammed Bakır Galibaf, İran Yargı Erki Başkanı Gulamhüseyin Muhseni Ejei ve İçişleri Bakanı İskender Mümini'nin evlerinin de hedef alındığı öne sürüldü.",
+          "yayin_tarihi": "Sat, 02 Jan 2027 03:55:00 +0300",
           "dil": "Türkçe"
         }
       ],
-      "taranma_zamani": "2027-01-01T14:46:13.830005"
+      "taranma_zamani": "2027-01-02T13:21:17.949345"
     },
     "en": {
       "dil": "İngilizce",
       "haberler": [
+        {
+          "baslik": "Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+          "ozet": "Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes. There was no immediate comment from the Iranian government about Ayatollah Khamenei’s fate.",
+          "yayin_tarihi": "Sat, 02 Jan 2027 13:16:39 +0000",
+          "dil": "İngilizce"
+        },
         {
           "baslik": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
           "kaynak": "rss.nytimes.com",
@@ -60,94 +68,94 @@
           "dil": "İngilizce"
         },
         {
+          "baslik": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+          "kaynak": "rss.nytimes.com",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+          "ozet": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+          "yayin_tarihi": "Fri, 01 Jan 2027 18:40:56 +0000",
+          "dil": "İngilizce"
+        },
+        {
           "baslik": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
           "kaynak": "rss.nytimes.com",
           "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
           "ozet": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-          "yayin_tarihi": "Fri, 01 Jan 2027 14:16:10 +0000",
+          "yayin_tarihi": "Fri, 01 Jan 2027 20:11:27 +0000",
           "dil": "İngilizce"
         },
         {
-          "baslik": "Inside Ukraine’s Largest Counteroffensive of the Year",
+          "baslik": "What to know about some of Iran’s nuclear sites.",
           "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-          "ozet": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 15:44:07 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-          "ozet": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 20:51:03 +0000",
-          "dil": "İngilizce"
-        },
-        {
-          "baslik": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-          "kaynak": "rss.nytimes.com",
-          "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-          "ozet": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
-          "yayin_tarihi": "Thu, 31 Dec 2026 20:02:29 +0000",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+          "ozet": "Özet oluşturulamadı.",
+          "yayin_tarihi": "Sat, 02 Jan 2027 12:15:47 +0000",
           "dil": "İngilizce"
         }
       ],
-      "taranma_zamani": "2027-01-01T14:46:13.830029"
+      "taranma_zamani": "2027-01-02T13:21:17.949381"
     },
     "ru": {
       "dil": "Rusça",
       "haberler": [
         {
-          "baslik": "Finland suffers major economic losses from severing ties with Russia — embassy",
+          "baslik": "First unit of Bushehr nuclear plant energized — Rosatom CEO",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2244099",
-          "ozet": "Finnish businesses that maintained strong ties with Russia were also significantly affected, the Russian Embassy in Helsinki said",
-          "yayin_tarihi": "Fri, 01 Jan 2027 16:01:02 +0300",
+          "url": "https://tass.com/economy/2244417",
+          "ozet": "Most Rosatom employees in Iran are currently staying in residential compounds and their movement outside is restricted, CEO Alexey Likhachev said",
+          "yayin_tarihi": "Sat, 02 Jan 2027 15:59:01 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia warns Netherlands of risk of becoming party to Ukraine conflict — envoy",
+          "baslik": "Israel’s TV Channel 12 claims Iran’s Supreme Leader Khamenei killed in airstrikes",
           "kaynak": "tass.com",
-          "url": "https://tass.com/politics/2244097",
-          "ozet": "Commenting on the potential involvement of employees from the Dutch defense manufacturer Destinus in attacks on Russian territory, the envoy said that \"it is telling that Dutch prosecutors found nothing illegal in the activities of the company's personnel\"",
-          "yayin_tarihi": "Fri, 01 Jan 2027 15:34:26 +0300",
+          "url": "https://tass.com/world/2244423",
+          "ozet": "The TV Channel referred to Israeli sources, however",
+          "yayin_tarihi": "Sat, 02 Jan 2027 15:56:45 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
+          "baslik": "EU air regulator advised airlines against flights in Middle East airspace until January 4",
           "kaynak": "tass.com",
-          "url": "https://tass.com/economy/2244091",
-          "ozet": "It is 18.06 billion cubic meters",
-          "yayin_tarihi": "Fri, 01 Jan 2027 14:38:06 +0300",
+          "url": "https://tass.com/world/2244407",
+          "ozet": "The warning issued covers the airspace of Bahrain, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Oman, Qatar, the United Arab Emirates, Saudi Arabia, and Syria",
+          "yayin_tarihi": "Sat, 02 Jan 2027 15:54:18 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Top diplomats from five countries to visit Iran for talks — journalist",
+          "baslik": "Iran says Supreme Leader Khamenei alive after US-Israeli strikes — Guardian newspaper",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2244027",
-          "ozet": "They are Qatar, Turkey, Saudi Arabia, Egypt and Pakistan",
-          "yayin_tarihi": "Fri, 01 Jan 2027 11:43:33 +0300",
+          "url": "https://tass.com/world/2244403",
+          "ozet": "The paper said it had no confirmation of these reports from independent sources",
+          "yayin_tarihi": "Sat, 02 Jan 2027 15:05:21 +0300",
           "dil": "Rusça"
         },
         {
-          "baslik": "Trump says no imminent plans to strike Iran",
+          "baslik": "Bitcoin lost more than 6% amid strikes on Iran",
           "kaynak": "tass.com",
-          "url": "https://tass.com/world/2244019",
-          "ozet": "But 'Iran is misbehaving\", the US President said",
-          "yayin_tarihi": "Fri, 01 Jan 2027 09:22:21 +0300",
+          "url": "https://tass.com/economy/2244401",
+          "ozet": "The cryptocurrency plunged by 6.1% to $46,411",
+          "yayin_tarihi": "Sat, 02 Jan 2027 15:03:15 +0300",
           "dil": "Rusça"
         }
       ],
-      "taranma_zamani": "2027-01-01T14:46:13.830040"
+      "taranma_zamani": "2027-01-02T13:21:17.949407"
     },
     "fa": {
       "dil": "Farsça",
       "haberler": [],
-      "taranma_zamani": "2027-01-01T14:46:13.830041"
+      "taranma_zamani": "2027-01-02T13:21:17.949408"
     },
     "zh": {
       "dil": "Çince",
       "haberler": [
+        {
+          "baslik": "无前路，没退路：有感于华为员工之死的中国年轻人",
+          "kaynak": "www.rfa.org",
+          "url": "https://rfa.org/mandarin/yataibaodao/2027/01/02/china-huawei-suicide/",
+          "ozet": "华为财经一名22岁女员工许艺馨疑遭霸凌，12月21日坠楼轻生引起网民热议。死者父亲控诉，许艺馨在华为三个月培训期内遭到带教老师冷暴力与恶意刁难。网传华为否认霸凌指控，并表示已就谣言报警，然而相关声明并未透过正式管道发布。",
+          "yayin_tarihi": "Sat, 02 Jan 2027 02:21:22 +0000",
+          "dil": "Çince"
+        },
         {
           "baslik": "鱿鱼极光：一个艺术家在马祖、福建上岸之后",
           "kaynak": "www.rfa.org",
@@ -179,17 +187,9 @@
           "ozet": "美国总统特朗普近日在社媒谈及芯片出口管制时，将台湾制造的芯片称为在“中国（台湾！）”制造。一名台湾资深外交官员告诉自由亚洲电台，特朗普这次的措辞明显偏离历任美国总统谈论台湾的方式，台方已要求美方澄清。",
           "yayin_tarihi": "Wed, 30 Dec 2026 08:38:44 +0000",
           "dil": "Çince"
-        },
-        {
-          "baslik": "异议人士季风遭羁押四个多月　突发心脏病一度送医",
-          "kaynak": "www.rfa.org",
-          "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/30/china-1989-student-movement-leader-ji-feng-inciting-subversion-criminal-detention/",
-          "ozet": "中国异议人士、八九学运领袖之一季风今年8月在河北燕郊被贵州遵义警方带走，至今已被羁押四个多月。季风的多位友人近日披露，该案仍处于公安机关侦查阶段，尚未移送检察院审查起诉。友人还透露，季风在看守所突发心脏病，一度被送往医院救治。",
-          "yayin_tarihi": "Wed, 30 Dec 2026 05:17:53 +0000",
-          "dil": "Çince"
         }
       ],
-      "taranma_zamani": "2027-01-01T14:46:13.830149"
+      "taranma_zamani": "2027-01-02T13:21:17.949415"
     }
   }
 }
